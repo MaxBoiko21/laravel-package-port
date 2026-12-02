@@ -4,5 +4,10 @@
     "description": "Generate a new Laravel database seed file based on data from the existing database table.",
     "repository": "https://github.com/orangehill/iseed",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Rust equivalent yet. Nice-to-have for turning existing data into seeders."
+        }
+    }
 }

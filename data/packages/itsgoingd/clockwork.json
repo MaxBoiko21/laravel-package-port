@@ -4,5 +4,18 @@
     "description": "php dev tools in your browser",
     "repository": "https://github.com/itsgoingd/clockwork",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-studio",
+            "url": "https://github.com/n7olkachev/laravel-rust-studio",
+            "notes": "Equivalent package, not a direct port. Shows requests, queries, errors, mail, jobs and workflows in the browser.",
+            "alternatives": [
+                {
+                    "name": "laravel-rs-toolbar",
+                    "url": "https://github.com/CodeWithDennis/laravel-rs-toolbar"
+                }
+            ]
+        }
+    }
 }

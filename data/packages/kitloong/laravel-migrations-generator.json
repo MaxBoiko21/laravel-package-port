@@ -4,5 +4,10 @@
     "description": "Generates Laravel Migrations from an existing database",
     "repository": "https://github.com/kitloong/laravel-migrations-generator",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Rust equivalent yet. Useful when adopting an existing database, but not essential."
+        }
+    }
 }

@@ -4,5 +4,10 @@
     "description": "Reliese Components for Laravel Framework code generation.",
     "repository": "https://github.com/reliese/laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No generator yet for `#[model]` structs from an existing database. Nice-to-have."
+        }
+    }
 }

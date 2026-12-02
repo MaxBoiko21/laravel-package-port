@@ -4,5 +4,10 @@
     "description": "Laravel Module management",
     "repository": "https://github.com/nWidart/laravel-modules",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Rust has modules and Cargo workspaces built in for splitting an app into parts."
+        }
+    }
 }

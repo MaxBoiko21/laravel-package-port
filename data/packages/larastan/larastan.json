@@ -4,5 +4,10 @@
     "description": "Larastan - Discover bugs in your code without running it. A phpstan/phpstan extension for Laravel",
     "repository": "https://github.com/larastan/larastan",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Rust is type-checked at compile time, and Clippy covers lint-style analysis."
+        }
+    }
 }

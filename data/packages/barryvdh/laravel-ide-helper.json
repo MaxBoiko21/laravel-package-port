@@ -4,5 +4,10 @@
     "description": "Laravel IDE Helper, generates correct PHPDocs for all Facade classes, to improve auto-completion.",
     "repository": "https://github.com/barryvdh/laravel-ide-helper",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "This generates PHPDoc so editors understand facades and models. Rust types already give rust-analyzer full autocomplete."
+        }
+    }
 }

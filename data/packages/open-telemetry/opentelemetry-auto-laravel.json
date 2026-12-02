@@ -4,5 +4,12 @@
     "description": "OpenTelemetry auto-instrumentation for Laravel",
     "repository": "https://github.com/opentelemetry-php/contrib-auto-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Turn on the `opentelemetry` feature to trace requests, queries, cache calls and HTTP calls."
+        }
+    }
 }
