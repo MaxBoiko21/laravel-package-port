@@ -4,5 +4,10 @@
     "description": "Easily generate model trends",
     "repository": "https://github.com/Flowframe/laravel-trend",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "The query builder can group by `col(\"created_at\").date()` and extract `year`/`month`/`day`, but nothing fills in empty periods or builds trend series for you."
+        }
+    }
 }

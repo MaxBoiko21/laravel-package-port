@@ -4,5 +4,10 @@
     "description": "Rollbar error monitoring integration for Laravel projects",
     "repository": "https://github.com/rollbar/rollbar-php-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No maintained Rollbar SDK for Rust. The `rollbar` crate hasn't been released since 2020. A custom error reporter could call Rollbar's API."
+        }
+    }
 }

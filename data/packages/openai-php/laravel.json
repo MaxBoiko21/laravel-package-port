@@ -4,5 +4,18 @@
     "description": "OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with the Open AI API",
     "repository": "https://github.com/openai-php/laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "async-openai",
+            "url": "https://github.com/64bit/async-openai",
+            "notes": "Equivalent, not a Laravel package. A full OpenAI API client; for agents across several providers, see laravel-ai.",
+            "alternatives": [
+                {
+                    "name": "laravel-ai",
+                    "url": "https://github.com/rivervo/laravel-ai"
+                }
+            ]
+        }
+    }
 }

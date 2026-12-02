@@ -4,5 +4,10 @@
     "description": "Turn name, email, and any other string into initial-based avatar or gravatar.",
     "repository": "https://github.com/laravolt/avatar",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No maintained Rust equivalent. The `initials` crates haven't been updated since 2022."
+        }
+    }
 }

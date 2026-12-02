@@ -4,5 +4,18 @@
     "description": "Laravel 5/6/7/8/9/10/11/12 Captcha Package",
     "repository": "https://github.com/mewebstudio/captcha",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "captcha",
+            "url": "https://github.com/daniel-e/captcha",
+            "notes": "Equivalent, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you. For Turnstile or reCAPTCHA, see laravel-captcha.",
+            "alternatives": [
+                {
+                    "name": "laravel-captcha",
+                    "url": "https://github.com/ozkanozcan/laravel-captcha-rust"
+                }
+            ]
+        }
+    }
 }

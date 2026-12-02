@@ -5,5 +5,12 @@
     "repository": "https://github.com/beyondcode/laravel-websockets",
     "first_party": false,
     "abandoned": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Abandoned upstream in favor of Reverb, which ships with Laravel for Rust (`reverb:start`). Laravel's docs pitch it for local development, with managed Reverb on Laravel Cloud in production."
+        }
+    }
 }

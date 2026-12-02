@@ -4,5 +4,10 @@
     "description": "Laravel relationships with support for composite/multiple keys",
     "repository": "https://github.com/topclaudy/compoships",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "Relationship attributes take a single `foreign_key` and `local_key`, so relationships over composite keys aren't supported."
+        }
+    }
 }

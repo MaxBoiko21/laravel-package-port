@@ -4,5 +4,10 @@
     "description": "A file upload/editor intended for use with Laravel 5 to 10 and CKEditor / TinyMCE",
     "repository": "https://github.com/UniSharp/laravel-filemanager",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Rust equivalent yet. Nice-to-have for apps using CKEditor or TinyMCE."
+        }
+    }
 }

@@ -4,5 +4,18 @@
     "description": "Keep a revision history for your models without thinking, created as a package for use with Laravel",
     "repository": "https://github.com/VentureCraft/revisionable",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-auditing",
+            "url": "https://github.com/rivervo/laravel-auditing",
+            "notes": "Equivalent package, not a direct port. Records old and new values when models change.",
+            "alternatives": [
+                {
+                    "name": "spatie-laravel-activitylog",
+                    "url": "https://github.com/spatie/laravel-activitylog-rust"
+                }
+            ]
+        }
+    }
 }

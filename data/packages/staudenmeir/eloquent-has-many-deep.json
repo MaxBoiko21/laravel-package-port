@@ -4,5 +4,10 @@
     "description": "Laravel Eloquent HasManyThrough relationships with unlimited levels",
     "repository": "https://github.com/staudenmeir/eloquent-has-many-deep",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "`#[has_many_through]` chains exactly two relationships, and each step must be has-one, has-many or morph. Deeper chains aren't supported."
+        }
+    }
 }

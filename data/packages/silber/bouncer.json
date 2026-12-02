@@ -4,5 +4,22 @@
     "description": "Eloquent roles and abilities.",
     "repository": "https://github.com/JosephSilber/bouncer",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-permission",
+            "url": "https://github.com/spatie/laravel-permission-rust",
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-permission",
+                    "url": "https://github.com/rivervo/laravel-permission"
+                },
+                {
+                    "name": "laravel-rust-pbac",
+                    "url": "https://github.com/kirchDev/laravel-rust-pbac"
+                }
+            ]
+        }
+    }
 }

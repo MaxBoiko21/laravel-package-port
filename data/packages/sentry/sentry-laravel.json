@@ -4,5 +4,12 @@
     "description": "Laravel SDK for Sentry (https://sentry.io)",
     "repository": "https://github.com/getsentry/sentry-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "sentry",
+            "url": "https://github.com/getsentry/sentry-rust",
+            "notes": "Sentry's official Rust SDK. Laravel for Rust's logging docs show how to add its `tracing` layer so every server failure reaches Sentry."
+        }
+    }
 }

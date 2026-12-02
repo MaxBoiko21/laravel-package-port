@@ -4,5 +4,22 @@
     "description": "A powerful Laravel package for integrating Large Language Models (LLMs) into your applications.",
     "repository": "https://github.com/prism-php/prism",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-ai",
+            "url": "https://github.com/rivervo/laravel-ai",
+            "notes": "Equivalent package, not a direct port. Talks to OpenAI, Anthropic and Gemini with tools, structured output and streaming.",
+            "alternatives": [
+                {
+                    "name": "rig-core",
+                    "url": "https://github.com/0xPlaygrounds/rig"
+                },
+                {
+                    "name": "genai",
+                    "url": "https://github.com/jeremychone/rust-genai"
+                }
+            ]
+        }
+    }
 }

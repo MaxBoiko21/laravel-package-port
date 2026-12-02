@@ -4,5 +4,22 @@
     "description": "This package provides a flexible way to add Role-based Permissions to Laravel",
     "repository": "https://github.com/santigarcor/laratrust",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-permission",
+            "url": "https://github.com/spatie/laravel-permission-rust",
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-permission",
+                    "url": "https://github.com/rivervo/laravel-permission"
+                },
+                {
+                    "name": "laravel-rust-pbac",
+                    "url": "https://github.com/kirchDev/laravel-rust-pbac"
+                }
+            ]
+        }
+    }
 }

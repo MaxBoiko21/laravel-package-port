@@ -4,5 +4,18 @@
     "description": "Generate slugs when saving Eloquent models",
     "repository": "https://github.com/spatie/laravel-sluggable",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sluggable",
+            "url": "https://github.com/rivervo/laravel-sluggable",
+            "notes": "Equivalent package, not a direct port. Ports cviebrock/eloquent-sluggable; Spatie hasn't released a Rust version.",
+            "alternatives": [
+                {
+                    "name": "laravel-slug",
+                    "url": "https://github.com/ozkanozcan/laravel-slug-rust"
+                }
+            ]
+        }
+    }
 }

@@ -4,5 +4,12 @@
     "description": "Query caching for Laravel",
     "repository": "https://github.com/dwightwatson/rememberable",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Wrap any query in `cache::remember` to cache its results. There's no `remember()` method on the query builder itself."
+        }
+    }
 }

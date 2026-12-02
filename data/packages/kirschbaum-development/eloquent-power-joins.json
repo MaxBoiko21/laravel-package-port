@@ -4,5 +4,10 @@
     "description": "The Laravel magic applied to joins.",
     "repository": "https://github.com/kirschbaum-development/eloquent-power-joins",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "The query builder has `join`/`left_join` on tables and `has`/`has_where` on relationships, but no joining through a relationship by name."
+        }
+    }
 }

@@ -4,5 +4,18 @@
     "description": "Mollie API client wrapper for Laravel & Mollie Connect provider for Laravel Socialite",
     "repository": "https://github.com/mollie/laravel-mollie",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "mollie-rs",
+            "url": "https://github.com/SuitsFinance/mollie-rs",
+            "notes": "Equivalent, not a Laravel package. A community SDK for the payments API; it doesn't include the Mollie Connect social login provider.",
+            "alternatives": [
+                {
+                    "name": "mollie",
+                    "url": "https://github.com/brainpodnl/mollie-api-rust"
+                }
+            ]
+        }
+    }
 }

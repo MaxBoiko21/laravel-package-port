@@ -4,5 +4,10 @@
     "description": "Store your language lines in the database, yaml or other sources",
     "repository": "https://github.com/spatie/laravel-translation-loader",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "Laravel for Rust has no translator built in, and the community translators (laravel-lang, laravel-localization) read JSON files in `lang/`. None load translations from the database."
+        }
+    }
 }

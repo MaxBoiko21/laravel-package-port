@@ -4,5 +4,18 @@
     "description": "Google Sheets API v4",
     "repository": "https://github.com/invokable/laravel-google-sheets",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "google-sheets4",
+            "url": "https://github.com/Byron/google-apis-rs/tree/main/gen/sheets4",
+            "notes": "Equivalent, not a Laravel package. A generated client for the Sheets v4 API.",
+            "alternatives": [
+                {
+                    "name": "sheets",
+                    "url": "https://github.com/oxidecomputer/third-party-api-clients/tree/main/google/sheets"
+                }
+            ]
+        }
+    }
 }

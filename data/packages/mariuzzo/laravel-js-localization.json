@@ -4,5 +4,22 @@
     "description": "Laravel Localization in JavaScript",
     "repository": "https://github.com/rmariuzzo/laravel-js-localization",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-i18n",
+            "url": "https://github.com/WentTheFox/laravel-rust-i18n",
+            "notes": "Equivalent package, not a direct port. Laravel for Rust has no translator built in; this shares translation catalogs with the frontend through Inertia and an npm package.",
+            "alternatives": [
+                {
+                    "name": "laravel-localization",
+                    "url": "https://github.com/RanaMoizHaider/laravel-localization"
+                },
+                {
+                    "name": "laratext",
+                    "url": "https://github.com/edulazaro/laratext-rust"
+                }
+            ]
+        }
+    }
 }

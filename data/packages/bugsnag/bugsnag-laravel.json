@@ -4,5 +4,10 @@
     "description": "Official Bugsnag notifier for Laravel applications.",
     "repository": "https://github.com/bugsnag/bugsnag-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No maintained Bugsnag SDK for Rust. The `bugsnag` crate hasn't been released since 2018 and its repository is gone. A custom error reporter could call Bugsnag's API."
+        }
+    }
 }

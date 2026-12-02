@@ -4,5 +4,12 @@
     "description": "Eloquent model validating trait.",
     "repository": "https://github.com/dwightwatson/validating",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Rules live on fill structs that derive `Validate`, and fill structs are validated before `create!`/`insert` write. Outside a request, call `validate()` yourself."
+        }
+    }
 }

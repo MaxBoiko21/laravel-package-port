@@ -4,5 +4,10 @@
     "description": "Add Cloudflare ip addresses to trusted proxies for Laravel.",
     "repository": "https://github.com/monicahq/laravel-cloudflare",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "Partly covered: `trust_proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."
+        }
+    }
 }

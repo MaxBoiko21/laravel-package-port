@@ -4,5 +4,10 @@
     "description": "Laravel 8|9|10|11|12|13 - Repositories to the database layer",
     "repository": "https://github.com/andersao/l5-repository",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "A repository is a plain Rust trait over your models. Typed queries and reusable scopes (`.scope(Post::trending)`) cover what its criteria add."
+        }
+    }
 }

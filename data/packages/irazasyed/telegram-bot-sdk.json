@@ -4,5 +4,22 @@
     "description": "The Unofficial Telegram Bot API PHP SDK",
     "repository": "https://github.com/irazasyed/telegram-bot-sdk",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "teloxide",
+            "url": "https://github.com/teloxide/teloxide",
+            "notes": "Equivalent, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
+            "alternatives": [
+                {
+                    "name": "frankenstein",
+                    "url": "https://github.com/ayrat555/frankenstein"
+                },
+                {
+                    "name": "laravel-telegram",
+                    "url": "https://github.com/ozkanozcan/laravel-telegram-rust"
+                }
+            ]
+        }
+    }
 }

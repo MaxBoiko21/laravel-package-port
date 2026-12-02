@@ -4,5 +4,18 @@
     "description": "A Laravel library for Salesforce",
     "repository": "https://github.com/omniphx/forrest",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "salesforce_core",
+            "url": "https://github.com/connve/salesforce-rs",
+            "notes": "Equivalent, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "alternatives": [
+                {
+                    "name": "salesforce-client",
+                    "url": "https://github.com/Alkaness/salesforce-client"
+                }
+            ]
+        }
+    }
 }

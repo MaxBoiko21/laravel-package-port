@@ -4,5 +4,10 @@
     "description": "Nested Set Model for Laravel 5.7 and up",
     "repository": "https://github.com/lazychaser/laravel-nestedset",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Rust equivalent yet. Trees can be stored with a parent ID and queried with raw SQL (`db::raw!`), but nothing manages nested-set columns."
+        }
+    }
 }

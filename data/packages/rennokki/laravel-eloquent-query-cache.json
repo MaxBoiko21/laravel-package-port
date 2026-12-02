@@ -4,5 +4,10 @@
     "description": "Adding cache on your Laravel Eloquent queries' results is now a breeze.",
     "repository": "https://github.com/renoki-co/laravel-eloquent-query-cache",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "Partly covered: `cache::remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
+        }
+    }
 }

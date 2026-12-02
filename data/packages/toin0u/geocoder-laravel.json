@@ -4,5 +4,10 @@
     "description": "Geocoder Service Provider for Laravel",
     "repository": "https://github.com/geocoder-php/GeocoderLaravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "georust's `geocoding` crate supports a few providers but hasn't had a release since 2022, and nothing integrates it with Laravel for Rust."
+        }
+    }
 }

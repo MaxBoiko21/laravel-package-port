@@ -4,5 +4,18 @@
     "description": "An Eloquent way to filter Eloquent Models",
     "repository": "https://github.com/Tucker-Eric/EloquentFilter",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-query-builder",
+            "url": "https://github.com/spatie/laravel-query-builder-rust",
+            "notes": "Equivalent package, not a direct port. Filters queries from request input with allowlisted filters and sorts.",
+            "alternatives": [
+                {
+                    "name": "laravel-query-builder",
+                    "url": "https://github.com/rivervo/laravel-query-builder"
+                }
+            ]
+        }
+    }
 }

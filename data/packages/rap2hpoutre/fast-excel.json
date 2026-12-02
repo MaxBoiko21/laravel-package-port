@@ -4,5 +4,22 @@
     "description": "Fast Excel import/export for Laravel",
     "repository": "https://github.com/rap2hpoutre/fast-excel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-simple-excel",
+            "url": "https://github.com/spatie/simple-excel-rust",
+            "notes": "Equivalent package, not a direct port. Reads and writes Excel, CSV and ODS files.",
+            "alternatives": [
+                {
+                    "name": "laravel-excel",
+                    "url": "https://github.com/rivervo/laravel-excel"
+                },
+                {
+                    "name": "kolay-xlsx-stream-laravel",
+                    "url": "https://github.com/turgutahmet/kolay-xlsx-stream-rs"
+                }
+            ]
+        }
+    }
 }

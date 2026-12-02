@@ -4,5 +4,18 @@
     "description": "A Laravel package for multilingual models",
     "repository": "https://github.com/Astrotomic/laravel-translatable",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-translatable",
+            "url": "https://github.com/spatie/laravel-translatable-rust",
+            "notes": "Equivalent package, not a direct port. Stores translations in a JSON column rather than separate translation tables.",
+            "alternatives": [
+                {
+                    "name": "laravel-translatable",
+                    "url": "https://github.com/rivervo/laravel-translatable"
+                }
+            ]
+        }
+    }
 }

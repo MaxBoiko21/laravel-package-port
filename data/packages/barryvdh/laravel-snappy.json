@@ -4,5 +4,22 @@
     "description": "Snappy PDF/Image for Laravel",
     "repository": "https://github.com/barryvdh/laravel-snappy",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-pdf",
+            "url": "https://github.com/spatie/laravel-pdf-rust",
+            "notes": "Equivalent package, not a direct port. Snappy wraps wkhtmltopdf, which is archived; use spatie-laravel-pdf for PDFs and spatie-browsershot for images.",
+            "alternatives": [
+                {
+                    "name": "spatie-browsershot",
+                    "url": "https://github.com/spatie/browsershot-rust"
+                },
+                {
+                    "name": "laravel-pdf",
+                    "url": "https://github.com/rivervo/laravel-pdf"
+                }
+            ]
+        }
+    }
 }
