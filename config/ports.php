@@ -24,7 +24,7 @@ return [
     |
     */
 
-    'repository_url' => env('PORTS_REPOSITORY_URL', 'https://github.com/tighten/laravel-package-ports'),
+    'repository_url' => env('PORTS_REPOSITORY_URL', 'https://github.com/tighten/laravel-package-port'),
 
     'repository_branch' => env('PORTS_REPOSITORY_BRANCH', 'main'),
 
