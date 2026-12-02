@@ -4,5 +4,10 @@
     "description": "An easy to use Fractal integration for Laravel applications",
     "repository": "https://github.com/spatie/laravel-fractal",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Fractal's transformers shape API output, which plain `Serialize` structs and `Json` already do in Rust; paginators serialize and `map` items too. For `?include=` handling, see the spatie-laravel-query-builder port."
+        }
+    }
 }

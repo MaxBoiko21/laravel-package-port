@@ -4,5 +4,10 @@
     "description": "PayPal REST API client for Laravel and standalone PHP.",
     "repository": "https://github.com/blendbyte/laravel-paypal",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "PayPal has no official Rust SDK. The most-used community client, `paypal-rs`, has had no commits since June 2024, and nothing integrates PayPal with Laravel for Rust."
+        }
+    }
 }

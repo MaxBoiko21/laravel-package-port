@@ -4,5 +4,10 @@
     "description": "Simple, extensible and powerful enumeration implementation for Laravel.",
     "repository": "https://github.com/BenSampo/laravel-enum",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Its README no longer recommends it now that PHP has native enums. Laravel for Rust uses native Rust enums with `#[derive(Enum)]` for model columns and validation; `laravel-rust-enums` adds translated labels."
+        }
+    }
 }

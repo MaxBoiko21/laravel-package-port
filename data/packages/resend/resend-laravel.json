@@ -4,5 +4,12 @@
     "description": "Resend for Laravel",
     "repository": "https://github.com/resend/resend-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Resend is a built-in mail transport; set `MAIL_MAILER=resend`."
+        }
+    }
 }

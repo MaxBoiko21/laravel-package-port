@@ -4,5 +4,10 @@
     "description": "Adds the power of Twig to Laravel",
     "repository": "https://github.com/rcrowe/TwigBridge",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Laravel for Rust views already use MiniJinja, whose Jinja syntax is close to Twig."
+        }
+    }
 }

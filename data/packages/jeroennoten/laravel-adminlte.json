@@ -4,5 +4,10 @@
     "description": "Easy AdminLTE v4 integration with Laravel",
     "repository": "https://github.com/JeroenNoten/Laravel-AdminLTE",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "This is a Blade theme, and Laravel for Rust has no Blade. AdminLTE itself can still be used from MiniJinja or Inertia views."
+        }
+    }
 }

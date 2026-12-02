@@ -6,8 +6,8 @@
     "first_party": true,
     "ports": {
         "rust": {
-            "status": "not-applicable",
-            "notes": "Built on Livewire; Laravel for Rust uses Inertia instead."
+            "status": "needs-port",
+            "notes": "Depends on a Livewire port."
         }
     }
 }

@@ -8,8 +8,8 @@
         "rust": {
             "status": "in-progress",
             "name": "laravel-rust-graphql",
-            "url": "https://github.com/n7olkachev/laravel-rust-graphql",
-            "notes": "Early (0.0.x) GraphQL integration."
+            "url": "https://crates.io/crates/laravel-rust-graphql",
+            "notes": "Early (0.0.1) and its GitHub repo is gone. `async-graphql` works for code-first schemas, but nothing offers Lighthouse-style SDL-first schemas with Laravel directives yet."
         }
     }
 }

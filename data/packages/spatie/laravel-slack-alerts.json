@@ -4,5 +4,12 @@
     "description": "Send a message to Slack",
     "repository": "https://github.com/spatie/laravel-slack-alerts",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Slack notifications can post to an incoming webhook with no bot token. There are no on-demand notifications, so route through a small notifiable struct, or just `client::post(webhook_url).json(...)`."
+        }
+    }
 }

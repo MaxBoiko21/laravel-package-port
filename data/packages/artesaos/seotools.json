@@ -4,5 +4,12 @@
     "description": "SEO Tools for Laravel and Lumen",
     "repository": "https://github.com/artesaos/seotools",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "`laravel::head` covers titles and title templates, descriptions, canonical URLs, robots, Open Graph, Twitter cards and JSON-LD, in views and Inertia pages."
+        }
+    }
 }
