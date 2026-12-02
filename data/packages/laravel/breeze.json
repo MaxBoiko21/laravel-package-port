@@ -4,5 +4,10 @@
     "description": "Minimal Laravel authentication scaffolding with Blade and Tailwind.",
     "repository": "https://github.com/laravel/breeze",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "New apps come with Inertia and React but no login, registration or password reset pages. An auth starter kit is a real gap."
+        }
+    }
 }

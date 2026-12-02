@@ -4,5 +4,10 @@
     "description": "A front-end framework for Laravel.",
     "repository": "https://github.com/livewire/livewire",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Inertia + React is the frontend stack for Laravel for Rust."
+        }
+    }
 }

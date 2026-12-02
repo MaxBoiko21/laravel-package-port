@@ -4,5 +4,10 @@
     "description": "Elegant SSH tasks for PHP.",
     "repository": "https://github.com/laravel/envoy",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Envoy is a standalone CLI that runs shell tasks over SSH, so it works the same whatever language the app is written in."
+        }
+    }
 }

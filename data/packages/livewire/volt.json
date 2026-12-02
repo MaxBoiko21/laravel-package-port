@@ -4,5 +4,10 @@
     "description": "An elegantly crafted functional API for Laravel Livewire.",
     "repository": "https://github.com/livewire/volt",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Built on Livewire; Laravel for Rust uses Inertia instead."
+        }
+    }
 }

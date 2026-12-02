@@ -4,5 +4,10 @@
     "description": "Page based routing for Laravel.",
     "repository": "https://github.com/laravel/folio",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "Routes are declared in src/routes; there is no file-based page routing yet. Nice-to-have rather than essential."
+        }
+    }
 }

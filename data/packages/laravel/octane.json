@@ -4,5 +4,10 @@
     "description": "Supercharge your Laravel application's performance.",
     "repository": "https://github.com/laravel/octane",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Laravel for Rust apps already run as a long-lived, compiled async server, which is what Octane gives PHP apps."
+        }
+    }
 }

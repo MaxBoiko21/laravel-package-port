@@ -4,5 +4,10 @@
     "description": "Tailwind scaffolding for the Laravel framework.",
     "repository": "https://github.com/laravel/jetstream",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Superseded by the starter kits in PHP Laravel too. The real gap is an auth starter kit, tracked on laravel/breeze."
+        }
+    }
 }

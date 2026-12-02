@@ -4,5 +4,12 @@
     "description": "Vonage Notification Channel for laravel.",
     "repository": "https://github.com/laravel/vonage-notification-channel",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "swissecho",
+            "url": "https://github.com/tekkenking/swissecho-rust",
+            "notes": "Equivalent package, not a direct port: SMS through Vonage, Twilio and other gateways. Built-in SMS only supports Telnyx."
+        }
+    }
 }

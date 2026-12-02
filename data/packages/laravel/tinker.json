@@ -4,5 +4,10 @@
     "description": "Powerful REPL for the Laravel framework.",
     "repository": "https://github.com/laravel/tinker",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
+        }
+    }
 }

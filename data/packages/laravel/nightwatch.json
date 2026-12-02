@@ -4,5 +4,10 @@
     "description": "The official Laravel Nightwatch package.",
     "repository": "https://github.com/laravel/nightwatch",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "OpenTelemetry tracing is built in, but there is no Nightwatch agent for Rust yet."
+        }
+    }
 }

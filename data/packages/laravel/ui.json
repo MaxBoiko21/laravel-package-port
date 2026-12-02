@@ -4,5 +4,10 @@
     "description": "Laravel UI utilities and presets.",
     "repository": "https://github.com/laravel/ui",
     "first_party": true,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Legacy scaffolding, superseded by the starter kits. New Laravel for Rust apps ship with Inertia, React and Tailwind."
+        }
+    }
 }
