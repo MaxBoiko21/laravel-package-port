@@ -5,6 +5,12 @@
     "repository": "https://github.com/blendbyte/laravel-paypal",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/plutov/paypal/v4",
+            "url": "https://github.com/plutov/paypal",
+            "notes": "Equivalent, not a Laravel package. A community SDK; PayPal has no official Go SDK."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "PayPal has no official Rust SDK. The most-used community client, `paypal-rs`, has had no commits since June 2024, and nothing integrates PayPal with Laravel for Rust."

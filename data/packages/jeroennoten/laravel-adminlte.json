@@ -5,6 +5,10 @@
     "repository": "https://github.com/JeroenNoten/Laravel-AdminLTE",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "This is a Blade theme, and Laravel for Go has no Blade. AdminLTE itself can still be used from `html/template` or Inertia views."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "This is a Blade theme, and Laravel for Rust has no Blade. AdminLTE itself can still be used from MiniJinja or Inertia views."

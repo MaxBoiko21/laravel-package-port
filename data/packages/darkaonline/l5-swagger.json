@@ -5,6 +5,12 @@
     "repository": "https://github.com/DarkaOnLine/L5-Swagger",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/swaggo/swag",
+            "url": "https://github.com/swaggo/swag",
+            "notes": "Equivalent, not a Laravel package. Generates OpenAPI docs from comment annotations, much like swagger-php's; `http-swagger` serves the UI as a standard handler."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-openapi",

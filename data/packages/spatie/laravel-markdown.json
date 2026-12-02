@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-markdown",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/yuin/goldmark/v2",
+            "url": "https://github.com/yuin/goldmark",
+            "notes": "Equivalent, not a Laravel package. A CommonMark parser with extensions."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-markdown",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-query-builder",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. The query builder and `r.Query` cover the pieces, but nothing builds allowlisted filters, sorts and includes from the request."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-query-builder",

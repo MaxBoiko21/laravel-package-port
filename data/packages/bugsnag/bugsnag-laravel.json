@@ -5,6 +5,12 @@
     "repository": "https://github.com/bugsnag/bugsnag-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/bugsnag/bugsnag-go/v2",
+            "url": "https://github.com/bugsnag/bugsnag-go",
+            "notes": "Equivalent, not a Laravel package. Bugsnag's official Go notifier; it can wrap your app's `http.Handler` to report panics."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No maintained Bugsnag SDK for Rust. The `bugsnag` crate hasn't been released since 2018 and its repository is gone. A custom error reporter could call Bugsnag's API."

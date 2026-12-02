@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-medialibrary",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Storage disks and temporary URLs are built in, but nothing attaches files to models or makes conversions."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-medialibrary",

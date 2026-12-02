@@ -5,6 +5,10 @@
     "repository": "https://github.com/anhskohbo/no-captcha",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No reCAPTCHA package yet. Verifying a token is one POST with the built-in HTTP client."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-captcha",

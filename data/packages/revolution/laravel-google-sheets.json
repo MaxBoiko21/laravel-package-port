@@ -5,6 +5,12 @@
     "repository": "https://github.com/invokable/laravel-google-sheets",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "google.golang.org/api/sheets/v4",
+            "url": "https://github.com/googleapis/google-api-go-client/tree/main/sheets/v4",
+            "notes": "Equivalent, not a Laravel package. Google's generated client for the Sheets v4 API."
+        },
         "rust": {
             "status": "ported",
             "name": "google-sheets4",

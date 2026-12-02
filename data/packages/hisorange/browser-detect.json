@@ -5,6 +5,12 @@
     "repository": "https://github.com/hisorange/browser-detect",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/ua-parser/uap-go",
+            "url": "https://github.com/ua-parser/uap-go",
+            "notes": "Equivalent, not a Laravel package. The Go implementation of ua-parser, for browser, OS and device detection."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-user-agent-rust",

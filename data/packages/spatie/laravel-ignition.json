@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-ignition",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "In debug mode, server errors render a page with the message, source, wrapped errors and stack. There is no Flare client for Go to report them."
+        },
         "rust": {
             "status": "ported",
             "name": "flareapp-laravel",

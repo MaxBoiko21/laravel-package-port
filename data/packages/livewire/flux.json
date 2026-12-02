@@ -5,9 +5,23 @@
     "repository": "https://github.com/livewire/flux",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "Flux for React",
+            "url": "https://fluxui.dev/react/docs/installation",
+            "notes": "Flux's React edition works with Laravel for Go's Inertia + React stack."
+        },
         "rust": {
-            "status": "needs-port",
-            "notes": "Depends on a Livewire port."
+            "status": "ported",
+            "name": "Flux for React",
+            "url": "https://fluxui.dev/react/docs/installation",
+            "notes": "Flux's React edition works with Laravel for Rust's Inertia + React stack; the official laravel-rust-flux-react starter kit uses it.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-flux-react",
+                    "url": "https://github.com/laravel/laravel-rust-flux-react"
+                }
+            ]
         }
     }
 }

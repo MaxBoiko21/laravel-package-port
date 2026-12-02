@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-fractal",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Fractal's transformers shape API output, which plain structs with `json` tags already do in Go; paginators serialize to JSON too."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Fractal's transformers shape API output, which plain `Serialize` structs and `Json` already do in Rust; paginators serialize and `map` items too. For `?include=` handling, see the spatie-laravel-query-builder port."

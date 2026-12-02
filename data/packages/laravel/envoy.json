@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/envoy",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Envoy is a standalone CLI that runs shell tasks over SSH, so it works the same whatever language the app is written in."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Envoy is a standalone CLI that runs shell tasks over SSH, so it works the same whatever language the app is written in."

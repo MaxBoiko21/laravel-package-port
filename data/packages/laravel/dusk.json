@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/dusk",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. You can point playwright-go or chromedp at `laravel dev` in the meantime."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. You can point Playwright at `laravel dev` in the meantime."

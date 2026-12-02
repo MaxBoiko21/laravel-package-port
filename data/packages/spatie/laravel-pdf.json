@@ -5,6 +5,16 @@
     "repository": "https://github.com/spatie/laravel-pdf",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. chromedp can print a rendered view to PDF through headless Chrome, but nothing wraps this for Laravel for Go.",
+            "alternatives": [
+                {
+                    "name": "github.com/chromedp/chromedp",
+                    "url": "https://github.com/chromedp/chromedp"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-pdf",

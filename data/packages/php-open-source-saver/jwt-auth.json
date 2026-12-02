@@ -5,6 +5,16 @@
     "repository": "https://github.com/PHP-Open-Source-Saver/jwt-auth",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No JWT guard yet. `golang-jwt/jwt` can sign and parse tokens inside a request guard (`auth.Via`).",
+            "alternatives": [
+                {
+                    "name": "github.com/golang-jwt/jwt",
+                    "url": "https://github.com/golang-jwt/jwt"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-jwt-auth",

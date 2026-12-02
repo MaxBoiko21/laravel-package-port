@@ -5,6 +5,16 @@
     "repository": "https://github.com/s-ichikawa/laravel-sendgrid-driver",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has Resend and SES mailers but no SMTP or SendGrid mailer. The mail docs show how to write a transport, and `sendgrid-go` is SendGrid's official SDK.",
+            "alternatives": [
+                {
+                    "name": "github.com/sendgrid/sendgrid-go",
+                    "url": "https://github.com/sendgrid/sendgrid-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-sendgrid",

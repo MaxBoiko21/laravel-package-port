@@ -5,6 +5,12 @@
     "repository": "https://github.com/mewebstudio/Purifier",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/microcosm-cc/bluemonday",
+            "url": "https://github.com/microcosm-cc/bluemonday",
+            "notes": "Equivalent, not a Laravel package. An allowlist HTML sanitizer."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-purifier",

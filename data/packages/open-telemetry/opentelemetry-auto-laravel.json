@@ -5,6 +5,12 @@
     "repository": "https://github.com/opentelemetry-php/contrib-auto-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Set `OTEL_EXPORTER_OTLP_ENDPOINT` to trace requests, queries, cache calls, outgoing HTTP calls, jobs and commands."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

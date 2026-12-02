@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel-notification-channels/twilio",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Built-in SMS only supports Telnyx. Twilio's official Go SDK could back a package channel.",
+            "alternatives": [
+                {
+                    "name": "github.com/twilio/twilio-go",
+                    "url": "https://github.com/twilio/twilio-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-notification-channels",

@@ -5,6 +5,22 @@
     "repository": "https://github.com/laravel/ai",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/firebase/genkit/go",
+            "url": "https://github.com/genkit-ai/genkit",
+            "notes": "Equivalent, not a Laravel package. Google's Genkit talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
+            "alternatives": [
+                {
+                    "name": "github.com/tmc/langchaingo",
+                    "url": "https://github.com/tmc/langchaingo"
+                },
+                {
+                    "name": "github.com/cloudwego/eino",
+                    "url": "https://github.com/cloudwego/eino"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-ai",

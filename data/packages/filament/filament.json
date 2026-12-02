@@ -5,6 +5,10 @@
     "repository": "https://github.com/filamentphp/panels",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No admin panel for Laravel for Go yet."
+        },
         "rust": {
             "status": "in-progress",
             "name": "laravel-rust-admin",

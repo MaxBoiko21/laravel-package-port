@@ -5,6 +5,12 @@
     "repository": "https://github.com/laravel/scout",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Full-text and semantic search over models ships with Laravel for Go, with database, Meilisearch, Typesense and Turbopuffer engines."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust-search",

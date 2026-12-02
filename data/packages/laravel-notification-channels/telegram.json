@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel-notification-channels/telegram",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Telegram notification channel yet. `go-telegram/bot` could send the messages from a package channel.",
+            "alternatives": [
+                {
+                    "name": "github.com/go-telegram/bot",
+                    "url": "https://github.com/go-telegram/bot"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-notification-channels",

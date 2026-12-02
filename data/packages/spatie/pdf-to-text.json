@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/pdf-to-text",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/ledongthuc/pdf",
+            "url": "https://github.com/ledongthuc/pdf",
+            "notes": "Equivalent, not a Laravel package. Extracts plain text in pure Go, without the pdftotext binary."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-pdf-to-text",

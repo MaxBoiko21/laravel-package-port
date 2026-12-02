@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-schemaless-attributes",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Wrap a map or struct in `db.JSON[T]`, and arrow notation (`extra->color`) reads, filters and updates single keys."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-schemaless-attributes",

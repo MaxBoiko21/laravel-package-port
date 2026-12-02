@@ -5,6 +5,16 @@
     "repository": "https://github.com/knuckleswtf/scribe",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Nothing generates API docs from Laravel for Go routes yet. `swag` generates OpenAPI docs from comment annotations instead.",
+            "alternatives": [
+                {
+                    "name": "github.com/swaggo/swag",
+                    "url": "https://github.com/swaggo/swag"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-docs",

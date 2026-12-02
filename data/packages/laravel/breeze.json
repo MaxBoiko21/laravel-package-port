@@ -5,9 +5,15 @@
     "repository": "https://github.com/laravel/breeze",
     "first_party": true,
     "ports": {
-        "rust": {
+        "go": {
             "status": "needs-port",
-            "notes": "New apps come with Inertia and React but no login, registration or password reset pages. An auth starter kit is a real gap."
+            "notes": "New apps come with Inertia and React but no login, registration or password reset pages. The auth functions are built in, but an auth starter kit is a real gap."
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-flux-react",
+            "url": "https://github.com/laravel/laravel-rust-flux-react",
+            "notes": "Official starter kit with registration, login, logout and password reset, built with Inertia, React and Flux for React."
         }
     }
 }

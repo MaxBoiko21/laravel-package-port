@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/robots-txt",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/temoto/robotstxt",
+            "url": "https://github.com/temoto/robotstxt",
+            "notes": "Equivalent, not a Laravel package. Parses robots.txt files; it doesn't read robots meta tags or headers."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-robots-txt",

@@ -5,6 +5,18 @@
     "repository": "https://github.com/irazasyed/telegram-bot-sdk",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/go-telegram/bot",
+            "url": "https://github.com/go-telegram/bot",
+            "notes": "Equivalent, not a Laravel package. A Telegram Bot API client with webhook support.",
+            "alternatives": [
+                {
+                    "name": "github.com/mymmrac/telego",
+                    "url": "https://github.com/mymmrac/telego"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "teloxide",

@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel-notification-channels/webpush",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Web Push notification channel yet. `webpush-go` could send the pushes from a package channel.",
+            "alternatives": [
+                {
+                    "name": "github.com/SherClockHolmes/webpush-go",
+                    "url": "https://github.com/SherClockHolmes/webpush-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-notification-channels",

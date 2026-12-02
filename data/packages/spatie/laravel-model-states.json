@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-model-states",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Named string types with constants cover the states themselves, but not transitions."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-model-states",

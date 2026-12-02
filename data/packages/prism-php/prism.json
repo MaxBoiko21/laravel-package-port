@@ -5,6 +5,18 @@
     "repository": "https://github.com/prism-php/prism",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/firebase/genkit/go",
+            "url": "https://github.com/genkit-ai/genkit",
+            "notes": "Equivalent, not a Laravel package. Talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
+            "alternatives": [
+                {
+                    "name": "github.com/tmc/langchaingo",
+                    "url": "https://github.com/tmc/langchaingo"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-ai",

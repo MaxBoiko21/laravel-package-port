@@ -5,6 +5,10 @@
     "repository": "https://github.com/rap2hpoutre/laravel-log-viewer",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No log viewer yet. Logs go to stderr by default; the `daily` channel writes files to `storage/logs`."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-log-viewer",

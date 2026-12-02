@@ -5,6 +5,10 @@
     "repository": "https://github.com/andersao/l5-repository",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "A repository is a plain Go interface over your models. Typed queries and reusable scopes cover what its criteria add."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "A repository is a plain Rust trait over your models. Typed queries and reusable scopes (`.scope(Post::trending)`) cover what its criteria add."

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/image-optimizer",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. The `process` package can run jpegoptim, optipng and friends yourself."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-image-optimizer",

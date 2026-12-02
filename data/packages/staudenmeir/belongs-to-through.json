@@ -5,6 +5,10 @@
     "repository": "https://github.com/staudenmeir/belongs-to-through",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Through relationships only follow has-one, has-many and morph steps, so there's no way to reach a grandparent through `belongs_to` links."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "Through relationships only follow has-one, has-many and morph steps, so there's no way to reach a grandparent through `#[belongs_to]` links."

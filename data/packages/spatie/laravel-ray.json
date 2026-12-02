@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-ray",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No maintained Ray client for Go. `octoper/go-ray` hasn't changed since 2022."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-ray",

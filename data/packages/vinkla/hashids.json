@@ -5,6 +5,10 @@
     "repository": "https://github.com/vinkla/laravel-hashids",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No maintained Go Hashids library. `speps/go-hashids` hasn't changed since 2022, and Sqids (`sqids-go`) makes different IDs."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-hashids",

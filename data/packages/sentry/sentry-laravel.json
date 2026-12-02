@@ -5,6 +5,12 @@
     "repository": "https://github.com/getsentry/sentry-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/getsentry/sentry-go",
+            "url": "https://github.com/getsentry/sentry-go",
+            "notes": "Sentry's official Go SDK. Laravel for Go's logging docs show how to add its `slog` handler so errors reach Sentry, and traces can go to Sentry over OTLP."
+        },
         "rust": {
             "status": "ported",
             "name": "sentry",

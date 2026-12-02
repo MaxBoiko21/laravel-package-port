@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/tinker",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Go is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."

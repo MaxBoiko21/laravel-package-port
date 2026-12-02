@@ -5,6 +5,12 @@
     "repository": "https://github.com/rollbar/rollbar-php-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/rollbar/rollbar-go",
+            "url": "https://github.com/rollbar/rollbar-go",
+            "notes": "Equivalent, not a Laravel package. Rollbar's official Go SDK."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No maintained Rollbar SDK for Rust. The `rollbar` crate hasn't been released since 2020. A custom error reporter could call Rollbar's API."

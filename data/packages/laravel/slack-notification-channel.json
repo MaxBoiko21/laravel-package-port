@@ -5,6 +5,12 @@
     "repository": "https://github.com/laravel/slack-notification-channel",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Slack notifications ship with Laravel for Go."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust-notifications",

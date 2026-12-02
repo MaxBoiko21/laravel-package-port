@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/octane",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go apps already run as a long-lived, compiled `net/http` server, which is what Octane gives PHP apps."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Laravel for Rust apps already run as a long-lived, compiled async server, which is what Octane gives PHP apps."

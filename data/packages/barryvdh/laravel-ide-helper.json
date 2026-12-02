@@ -5,6 +5,10 @@
     "repository": "https://github.com/barryvdh/laravel-ide-helper",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "This generates PHPDoc so editors understand facades and models. Go types already give gopls full autocomplete."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "This generates PHPDoc so editors understand facades and models. Rust types already give rust-analyzer full autocomplete."

@@ -5,6 +5,12 @@
     "repository": "https://github.com/Propaganistas/Laravel-Disposable-Email",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/AfterShip/email-verifier",
+            "url": "https://github.com/AfterShip/email-verifier",
+            "notes": "Equivalent, not a Laravel package. Its `IsDisposable` check keeps an updatable list of disposable domains; wrap it in a custom validation rule."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-rust-disposable-email",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-mailcoach-mailer",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Mailcoach mailer yet. The mail docs show how to write a transport."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-mailcoach-mailer",

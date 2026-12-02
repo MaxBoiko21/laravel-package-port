@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/wayfinder",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Nothing generates TypeScript route functions or types from Go handlers yet."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-rust-typegen",

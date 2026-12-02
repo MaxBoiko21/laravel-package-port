@@ -5,6 +5,12 @@
     "repository": "https://github.com/artesaos/seotools",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "The `head` package covers titles, descriptions, canonical URLs, robots, Open Graph, Twitter cards and JSON-LD, in views and Inertia pages."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

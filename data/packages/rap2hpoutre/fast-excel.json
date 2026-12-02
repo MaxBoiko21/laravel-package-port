@@ -5,6 +5,12 @@
     "repository": "https://github.com/rap2hpoutre/fast-excel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/xuri/excelize/v2",
+            "url": "https://github.com/qax-os/excelize",
+            "notes": "Equivalent, not a Laravel package. Reads and writes Excel files; Go's `encoding/csv` covers CSV."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-simple-excel",

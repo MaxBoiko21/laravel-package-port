@@ -5,6 +5,12 @@
     "repository": "https://github.com/shiftonelabs/laravel-sqs-fifo-queue",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "The `sqs` queue driver treats any queue ending in `.fifo` as a FIFO queue, with `OnGroup` for message groups and `DeduplicationID`."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

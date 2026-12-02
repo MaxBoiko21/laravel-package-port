@@ -5,6 +5,10 @@
     "repository": "https://github.com/pestphp/pest-plugin-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Go has testing built in (`go test`), and Laravel for Go adds `laraveltest` with HTTP, JSON, Inertia, view and database assertions. The one real gap, browser testing, is tracked on laravel/dusk."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Rust has testing built in (`cargo test`), and Laravel for Rust adds `#[laravel::test]` with HTTP, JSON, Inertia and database assertions. The one real gap, browser testing, is tracked on laravel/dusk."

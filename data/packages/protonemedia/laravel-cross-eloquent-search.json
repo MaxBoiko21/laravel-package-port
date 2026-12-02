@@ -5,6 +5,10 @@
     "repository": "https://github.com/protonemedia/laravel-cross-eloquent-search",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. The `search` package searches one model at a time."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-cross-model-search",

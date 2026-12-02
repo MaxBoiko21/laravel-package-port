@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-slack-alerts",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Slack notifications can post to an incoming webhook with no bot token, and on-demand notifications send to a `slack.Route` without a model."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

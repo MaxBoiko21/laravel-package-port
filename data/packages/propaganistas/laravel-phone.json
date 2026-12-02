@@ -5,6 +5,12 @@
     "repository": "https://github.com/Propaganistas/Laravel-Phone",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/nyaruka/phonenumbers/v2",
+            "url": "https://github.com/nyaruka/phonenumbers",
+            "notes": "Equivalent, not a Laravel package. A Go port of libphonenumber; wrap it in a custom validation rule."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-phone-rust",

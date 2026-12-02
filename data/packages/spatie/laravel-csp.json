@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-csp",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "The Vite docs show a middleware that sets a nonce-based Content-Security-Policy, and Vite tags and `cspNonce` in views carry the nonce. There are no policy presets or reporting helpers."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-csp",

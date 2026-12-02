@@ -5,6 +5,18 @@
     "repository": "https://github.com/rebing/graphql-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/99designs/gqlgen",
+            "url": "https://github.com/99designs/gqlgen",
+            "notes": "Equivalent, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you.",
+            "alternatives": [
+                {
+                    "name": "github.com/graph-gophers/graphql-go",
+                    "url": "https://github.com/graph-gophers/graphql-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "async-graphql",

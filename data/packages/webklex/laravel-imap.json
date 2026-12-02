@@ -5,6 +5,12 @@
     "repository": "https://github.com/Webklex/laravel-imap",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/emersion/go-imap/v2",
+            "url": "https://github.com/emersion/go-imap",
+            "notes": "Equivalent, not a Laravel package. An IMAP client library."
+        },
         "rust": {
             "status": "ported",
             "name": "async-imap",

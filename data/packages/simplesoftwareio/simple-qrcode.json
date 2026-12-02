@@ -5,6 +5,12 @@
     "repository": "https://github.com/SimpleSoftwareIO/simple-qrcode",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/yeqown/go-qrcode/v2",
+            "url": "https://github.com/yeqown/go-qrcode",
+            "notes": "Equivalent, not a Laravel package."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-qrcode",

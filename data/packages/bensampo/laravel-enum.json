@@ -5,6 +5,10 @@
     "repository": "https://github.com/BenSampo/laravel-enum",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Its README no longer recommends it now that PHP has native enums. Laravel for Go stores named string types with constants in enum columns, and `rule.In` validates them."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Its README no longer recommends it now that PHP has native enums. Laravel for Rust uses native Rust enums with `#[derive(Enum)]` for model columns and validation; `laravel-rust-enums` adds translated labels."

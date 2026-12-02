@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/laravel-package-tools",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Package support ships with Laravel for Go: a package's `Register` method adds settings, services, routes, views, assets, migrations and commands."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-package-tools",

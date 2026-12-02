@@ -5,6 +5,12 @@
     "repository": "https://github.com/prologuephp/alerts",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Session flash data covers this. Flash any value, such as a list of `{level, message}` alerts, and share it with Inertia pages."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

@@ -5,6 +5,12 @@
     "repository": "https://github.com/dwightwatson/rememberable",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Wrap any query in `cache.Remember` to cache its results. There's no `Remember` method on the query builder itself."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

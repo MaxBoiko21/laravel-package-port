@@ -5,6 +5,18 @@
     "repository": "https://github.com/spatie/browsershot",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/chromedp/chromedp",
+            "url": "https://github.com/chromedp/chromedp",
+            "notes": "Equivalent, not a Laravel package. Drives headless Chrome to take screenshots and print PDFs.",
+            "alternatives": [
+                {
+                    "name": "github.com/go-rod/rod",
+                    "url": "https://github.com/go-rod/rod"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-browsershot",

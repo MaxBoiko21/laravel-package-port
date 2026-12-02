@@ -5,6 +5,12 @@
     "repository": "https://github.com/resend/resend-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Resend is a built-in mailer; set `MAIL_MAILER=resend`."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

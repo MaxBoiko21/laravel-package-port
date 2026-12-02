@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-feed",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No maintained Go feed generator; `gorilla/feeds` hasn't changed since 2024."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-feed",

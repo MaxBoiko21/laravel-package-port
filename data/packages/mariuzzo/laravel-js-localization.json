@@ -5,6 +5,10 @@
     "repository": "https://github.com/rmariuzzo/laravel-js-localization",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has no translator built in, and nothing shares translations with the frontend yet."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-rust-i18n",

@@ -5,6 +5,12 @@
     "repository": "https://github.com/spatie/crawler",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/gocolly/colly/v2",
+            "url": "https://github.com/gocolly/colly",
+            "notes": "Equivalent, not a Laravel package."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-crawler",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/driesvints/blade-icons",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Inertia + React apps use icon packages from npm, and `html/template` views can inline SVGs."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Laravel for Rust has no Blade. Inertia + React apps use icon packages from npm, and MiniJinja views can inline SVGs or use the `heroicons` crate."

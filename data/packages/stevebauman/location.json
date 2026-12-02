@@ -5,6 +5,12 @@
     "repository": "https://github.com/stevebauman/location",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/oschwald/geoip2-golang/v2",
+            "url": "https://github.com/oschwald/geoip2-golang",
+            "notes": "Equivalent, not a Laravel package. Reads MaxMind's GeoIP2 and GeoLite2 databases; it doesn't call IP lookup APIs."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-geoip",

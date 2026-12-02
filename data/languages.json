@@ -8,7 +8,7 @@
     {
         "key": "go",
         "name": "Go",
-        "framework": null,
-        "framework_url": null
+        "framework": "Laravel for Go",
+        "framework_url": "https://github.com/laravel/go-framework"
     }
 ]

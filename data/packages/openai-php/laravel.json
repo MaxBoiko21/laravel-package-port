@@ -5,6 +5,12 @@
     "repository": "https://github.com/openai-php/laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/openai/openai-go/v4",
+            "url": "https://github.com/openai/openai-go",
+            "notes": "Equivalent, not a Laravel package. OpenAI's official Go SDK; for agents across several providers, see laravel/ai."
+        },
         "rust": {
             "status": "ported",
             "name": "async-openai",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-sitemap",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No maintained Go sitemap generator plugs into Laravel for Go yet."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-sitemap",

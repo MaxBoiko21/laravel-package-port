@@ -5,6 +5,12 @@
     "repository": "https://github.com/laravel/reverb",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "The Reverb WebSocket server ships with Laravel for Go (`reverb:start`) for local development; production uses managed Reverb on Laravel Cloud."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust-reverb",

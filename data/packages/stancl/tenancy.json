@@ -5,6 +5,10 @@
     "repository": "https://github.com/archtechx/tenancy",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-tenancy",

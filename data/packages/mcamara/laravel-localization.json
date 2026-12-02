@@ -5,6 +5,16 @@
     "repository": "https://github.com/mcamara/laravel-localization",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has no translator or locale routing built in. `go-i18n` handles translations in your own code.",
+            "alternatives": [
+                {
+                    "name": "github.com/nicksnyder/go-i18n",
+                    "url": "https://github.com/nicksnyder/go-i18n"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laralang",

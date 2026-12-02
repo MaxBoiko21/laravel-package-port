@@ -5,6 +5,12 @@
     "repository": "https://github.com/laracasts/PHP-Vars-To-Js-Transformer",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Inertia shared props pass server values to JavaScript."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

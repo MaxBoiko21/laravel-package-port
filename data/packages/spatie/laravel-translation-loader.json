@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-translation-loader",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has no translator built in, and nothing loads translations from the database."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "Laravel for Rust has no translator built in, and the community translators (laravel-lang, laravel-localization) read JSON files in `lang/`. None load translations from the database."

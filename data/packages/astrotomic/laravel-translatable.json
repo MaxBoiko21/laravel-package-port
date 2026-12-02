@@ -5,6 +5,10 @@
     "repository": "https://github.com/Astrotomic/laravel-translatable",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has no translator built in, and nothing stores model translations in separate tables yet."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-translatable",

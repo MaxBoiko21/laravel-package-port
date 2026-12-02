@@ -5,6 +5,10 @@
     "repository": "https://github.com/timacdonald/log-fake",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No log fake in the testing helpers. Logs go through Go's `log/slog`, so a recording `slog.Handler` can capture them."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Laravel for Rust logs through `tracing`, so standard crates like `tracing-test` capture and assert on logs in tests."

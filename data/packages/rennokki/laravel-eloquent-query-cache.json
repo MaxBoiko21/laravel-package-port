@@ -5,6 +5,10 @@
     "repository": "https://github.com/renoki-co/laravel-eloquent-query-cache",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: `cache.Remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "Partly covered: `cache::remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."

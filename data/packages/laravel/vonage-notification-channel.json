@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/vonage-notification-channel",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Built-in SMS only supports Telnyx, and Vonage's Go SDK is archived."
+        },
         "rust": {
             "status": "ported",
             "name": "swissecho",

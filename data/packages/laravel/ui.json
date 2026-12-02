@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/ui",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Legacy scaffolding, superseded by the starter kits. New Laravel for Go apps ship with Inertia, React and Tailwind."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Legacy scaffolding, superseded by the starter kits. New Laravel for Rust apps ship with Inertia, React and Tailwind."

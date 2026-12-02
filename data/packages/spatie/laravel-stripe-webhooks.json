@@ -5,6 +5,16 @@
     "repository": "https://github.com/spatie/laravel-stripe-webhooks",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. `stripe-go` verifies webhook signatures, but nothing turns events into jobs for you.",
+            "alternatives": [
+                {
+                    "name": "github.com/stripe/stripe-go",
+                    "url": "https://github.com/stripe/stripe-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-stripe-webhooks",

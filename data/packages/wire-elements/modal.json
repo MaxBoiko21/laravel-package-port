@@ -5,6 +5,10 @@
     "repository": "https://github.com/wire-elements/modal",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Depends on a Livewire port."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "Depends on a Livewire port."

@@ -5,6 +5,10 @@
     "repository": "https://github.com/orangehill/iseed",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Nice-to-have for turning existing data into seeders."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No Rust equivalent yet. Nice-to-have for turning existing data into seeders."

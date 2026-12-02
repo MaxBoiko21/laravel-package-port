@@ -5,6 +5,16 @@
     "repository": "https://github.com/spatie/laravel-health",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: `/up` answers once the app starts. `alexliesenfeld/health` can serve custom checks, but nothing ships Laravel-aware checks or failure notifications.",
+            "alternatives": [
+                {
+                    "name": "github.com/alexliesenfeld/health",
+                    "url": "https://github.com/alexliesenfeld/health"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-health",

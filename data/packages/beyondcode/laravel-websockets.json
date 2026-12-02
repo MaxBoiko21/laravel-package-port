@@ -6,6 +6,12 @@
     "first_party": false,
     "abandoned": true,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Abandoned upstream in favor of Reverb, which ships with Laravel for Go (`reverb:start`) for local development, with managed Reverb on Laravel Cloud in production."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

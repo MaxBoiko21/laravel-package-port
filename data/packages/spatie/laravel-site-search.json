@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-site-search",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. colly can crawl a site, and the `search` package indexes models, but nothing ties them together."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-site-search",

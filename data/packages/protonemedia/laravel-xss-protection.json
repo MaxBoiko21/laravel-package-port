@@ -5,6 +5,16 @@
     "repository": "https://github.com/protonemedia/laravel-xss-protection",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No input-sanitizing middleware yet. `bluemonday` can sanitize HTML input yourself.",
+            "alternatives": [
+                {
+                    "name": "github.com/microcosm-cc/bluemonday",
+                    "url": "https://github.com/microcosm-cc/bluemonday"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-xss-protection",

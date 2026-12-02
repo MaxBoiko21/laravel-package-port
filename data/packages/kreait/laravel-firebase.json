@@ -5,6 +5,12 @@
     "repository": "https://github.com/beste/laravel-firebase",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "firebase.google.com/go/v4",
+            "url": "https://github.com/firebase/firebase-admin-go",
+            "notes": "Equivalent, not a Laravel package. Firebase's official Admin SDK for Go."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-firebase",

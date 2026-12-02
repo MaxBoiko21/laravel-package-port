@@ -5,6 +5,12 @@
     "repository": "https://github.com/SpartnerNL/Laravel-Excel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/xuri/excelize/v2",
+            "url": "https://github.com/qax-os/excelize",
+            "notes": "Equivalent, not a Laravel package. Reads and writes Excel files; exporting queries or queuing exports is up to you."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-excel",

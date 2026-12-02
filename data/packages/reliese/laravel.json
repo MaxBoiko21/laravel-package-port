@@ -5,6 +5,10 @@
     "repository": "https://github.com/reliese/laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No generator yet for model structs from an existing database. Nice-to-have."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No generator yet for `#[model]` structs from an existing database. Nice-to-have."

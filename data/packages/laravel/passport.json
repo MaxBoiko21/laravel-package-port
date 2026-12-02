@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel/passport",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No OAuth2 server for Laravel for Go yet. `ory/fosite` is a Go library for building one.",
+            "alternatives": [
+                {
+                    "name": "github.com/ory/fosite",
+                    "url": "https://github.com/ory/fosite"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-passport",

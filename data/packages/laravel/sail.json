@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/sail",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Apps compile to a single binary with the Go toolchain; the install guide points to DBngin or Postgres.app for databases instead of Docker."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Apps compile to a single binary with the Rust toolchain; the install guide points to DBngin or Postgres.app for databases instead of Docker."

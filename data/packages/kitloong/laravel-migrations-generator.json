@@ -5,6 +5,10 @@
     "repository": "https://github.com/kitloong/laravel-migrations-generator",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Useful when adopting an existing database, but not essential."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No Rust equivalent yet. Useful when adopting an existing database, but not essential."

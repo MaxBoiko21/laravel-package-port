@@ -5,6 +5,10 @@
     "repository": "https://github.com/rcrowe/TwigBridge",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Twig is a PHP template engine. Laravel for Go views use Go's `html/template`."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Laravel for Rust views already use MiniJinja, whose Jinja syntax is close to Twig."

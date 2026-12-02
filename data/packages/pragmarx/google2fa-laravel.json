@@ -5,6 +5,12 @@
     "repository": "https://github.com/antonioribeiro/google2fa-laravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/pquerna/otp",
+            "url": "https://github.com/pquerna/otp",
+            "notes": "Equivalent, not a Laravel package. Generates and checks TOTP codes and provisioning URLs."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-two-factor-rust",

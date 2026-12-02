@@ -5,6 +5,12 @@
     "repository": "https://github.com/inertiajs/inertia-laravel",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "Inertia support ships with Laravel for Go, and new apps use Inertia with React."
+        },
         "rust": {
             "status": "built-in",
             "name": "laravel-rust",

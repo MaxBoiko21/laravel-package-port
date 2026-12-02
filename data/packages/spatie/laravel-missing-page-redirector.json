@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-missing-page-redirector",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. A fallback route can redirect by hand."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-missing-page-redirector",

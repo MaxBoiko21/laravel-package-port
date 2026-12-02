@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-newsletter",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "`spatie-laravel-mailcoach-sdk` covers Mailcoach's API, but nothing wraps Mailchimp, MailerLite and Brevo behind one newsletter API."

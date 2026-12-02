@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/nightwatch",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "OpenTelemetry tracing is built in, but there is no Nightwatch agent for Go yet."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "OpenTelemetry tracing is built in, but there is no Nightwatch agent for Rust yet."

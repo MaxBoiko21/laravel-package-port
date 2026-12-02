@@ -5,6 +5,10 @@
     "repository": "https://github.com/Tucker-Eric/EloquentFilter",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. `r.QueryInto` reads filters into a struct, but applying them to queries is up to you."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-query-builder",

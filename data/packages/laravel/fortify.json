@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/fortify",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: login, password resets and email verification are built in, but your app writes the routes, and there is no two-factor authentication."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-fortify",

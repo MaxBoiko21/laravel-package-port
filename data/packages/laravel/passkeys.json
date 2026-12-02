@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel/passkeys-server",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No passkey support yet. `go-webauthn` handles the WebAuthn ceremonies, but nothing wires up routes and storage for Laravel for Go.",
+            "alternatives": [
+                {
+                    "name": "github.com/go-webauthn/webauthn",
+                    "url": "https://github.com/go-webauthn/webauthn"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-passkey",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-activitylog",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Model events are built in, so changes can be logged by hand."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-activitylog",

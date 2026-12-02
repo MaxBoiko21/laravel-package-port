@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-schedule-monitor",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Scheduler events are built in, so you can log or report task runs yourself."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-schedule-monitor",

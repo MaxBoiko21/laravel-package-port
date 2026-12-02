@@ -5,6 +5,10 @@
     "repository": "https://github.com/fruitcake/laravel-debugbar",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No debug toolbar yet. Tracing exports requests, queries and cache calls over OpenTelemetry, which you can browse in Jaeger."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-debugbar",

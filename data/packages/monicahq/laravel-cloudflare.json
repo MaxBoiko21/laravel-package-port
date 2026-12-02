@@ -5,6 +5,10 @@
     "repository": "https://github.com/monicahq/laravel-cloudflare",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: `m.Proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "Partly covered: `trust_proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."

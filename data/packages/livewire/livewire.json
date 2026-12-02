@@ -5,6 +5,10 @@
     "repository": "https://github.com/livewire/livewire",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Go."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Rust."

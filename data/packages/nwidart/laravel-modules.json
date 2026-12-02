@@ -5,6 +5,10 @@
     "repository": "https://github.com/nWidart/laravel-modules",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Go packages already split an app into parts, and Laravel for Go packages can add their own routes, views and migrations."
+        },
         "rust": {
             "status": "not-applicable",
             "notes": "Rust has modules and Cargo workspaces built in for splitting an app into parts."

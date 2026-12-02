@@ -5,6 +5,10 @@
     "repository": "https://github.com/VentureCraft/revisionable",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. Model events are built in, so changes can be recorded by hand."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-auditing",

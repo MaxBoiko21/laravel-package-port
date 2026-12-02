@@ -5,6 +5,12 @@
     "repository": "https://github.com/milon/barcode",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/boombuler/barcode",
+            "url": "https://github.com/boombuler/barcode",
+            "notes": "Equivalent, not a Laravel package."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-barcode",

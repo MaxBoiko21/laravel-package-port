@@ -5,6 +5,10 @@
     "repository": "https://github.com/404labfr/laravel-impersonate",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "`auth.Login` can switch the logged-in user, but nothing remembers the original user or switches back."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-impersonate",

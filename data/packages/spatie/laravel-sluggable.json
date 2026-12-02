@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/laravel-sluggable",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: `str.Slug` makes slugs, but nothing generates unique slugs on models automatically."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-sluggable",

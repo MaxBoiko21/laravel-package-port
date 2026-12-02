@@ -5,6 +5,10 @@
     "repository": "https://github.com/protonemedia/laravel-ffmpeg",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No maintained Go wrapper. `u2takey/ffmpeg-go` hasn't changed since 2024; the `process` package can run ffmpeg yourself."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-ffmpeg",

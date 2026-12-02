@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/sanctum",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Partly covered: session auth works for SPAs, and the docs show a request guard that checks a hashed bearer token. There is no personal access token table with abilities."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-sanctum",

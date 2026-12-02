@@ -5,6 +5,16 @@
     "repository": "https://github.com/laravel/cashier-stripe",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No billing integration yet. Stripe's official Go SDK covers the API, but not subscriptions on your models.",
+            "alternatives": [
+                {
+                    "name": "github.com/stripe/stripe-go",
+                    "url": "https://github.com/stripe/stripe-go"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-cashier",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/kirschbaum-development/eloquent-power-joins",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "The query builder has `Join`/`LeftJoin` on tables and `Has`/`WhereHas` on relationships, but no joining through a relationship by name."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "The query builder has `join`/`left_join` on tables and `has`/`has_where` on relationships, but no joining through a relationship by name."

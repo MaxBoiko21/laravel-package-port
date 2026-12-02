@@ -5,6 +5,16 @@
     "repository": "https://github.com/barryvdh/laravel-snappy",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Snappy wraps wkhtmltopdf, which is archived. chromedp can make PDFs and screenshots through headless Chrome instead, but nothing wraps it for Laravel for Go.",
+            "alternatives": [
+                {
+                    "name": "github.com/chromedp/chromedp",
+                    "url": "https://github.com/chromedp/chromedp"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-pdf",

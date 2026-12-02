@@ -5,6 +5,10 @@
     "repository": "https://github.com/itsgoingd/clockwork",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No request inspector yet. Tracing exports requests, queries and jobs over OpenTelemetry, which you can browse in Jaeger."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-rust-studio",

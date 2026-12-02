@@ -5,6 +5,12 @@
     "repository": "https://github.com/omniphx/forrest",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/k-capehart/go-salesforce/v3",
+            "url": "https://github.com/k-capehart/go-salesforce",
+            "notes": "Equivalent, not a Laravel package. A young community SDK for Salesforce's REST APIs."
+        },
         "rust": {
             "status": "ported",
             "name": "salesforce_core",

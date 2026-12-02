@@ -5,6 +5,12 @@
     "repository": "https://github.com/geocoder-php/GeocoderLaravel",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/codingsince1985/geo-golang",
+            "url": "https://github.com/codingsince1985/geo-golang",
+            "notes": "Equivalent, not a Laravel package. Geocoding and reverse geocoding across many providers."
+        },
         "rust": {
             "status": "needs-port",
             "notes": "georust's `geocoding` crate supports a few providers but hasn't had a release since 2022, and nothing integrates it with Laravel for Rust."

@@ -5,6 +5,10 @@
     "repository": "https://github.com/spatie/db-dumper",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go equivalent yet. The `process` package can run `pg_dump` or `mysqldump` yourself."
+        },
         "rust": {
             "status": "ported",
             "name": "spatie-db-dumper",

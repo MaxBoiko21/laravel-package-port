@@ -5,6 +5,12 @@
     "repository": "https://github.com/mollie/laravel-mollie",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/VictorAvelar/mollie-api-go/v4",
+            "url": "https://github.com/VictorAvelar/mollie-api-go",
+            "notes": "Equivalent, not a Laravel package. A community SDK for Mollie's API."
+        },
         "rust": {
             "status": "ported",
             "name": "mollie-rs",

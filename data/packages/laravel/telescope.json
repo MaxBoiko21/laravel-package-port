@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/telescope",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No dashboard yet. Tracing exports requests, queries, cache calls, jobs and outgoing HTTP calls over OpenTelemetry, which you can browse in Jaeger."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-telescope",

@@ -5,6 +5,10 @@
     "repository": "https://github.com/lorisleiva/laravel-actions",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "New apps' agent skills put reusable actions in plain functions in `actions/`, which a handler, job, listener or command can call directly."
+        },
         "rust": {
             "status": "ported",
             "name": "laractions",

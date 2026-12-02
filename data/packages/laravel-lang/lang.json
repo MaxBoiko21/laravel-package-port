@@ -5,6 +5,16 @@
     "repository": "https://github.com/Laravel-Lang/lang",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "Laravel for Go has no translator built in, so framework messages are English only. `go-i18n` handles translations in your own code.",
+            "alternatives": [
+                {
+                    "name": "github.com/nicksnyder/go-i18n",
+                    "url": "https://github.com/nicksnyder/go-i18n"
+                }
+            ]
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-lang",

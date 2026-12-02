@@ -5,6 +5,10 @@
     "repository": "https://github.com/laravel/pulse",
     "first_party": true,
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No dashboard yet. OpenTelemetry tracing is built in for performance data."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-pulse",

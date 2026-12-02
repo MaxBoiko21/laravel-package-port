@@ -5,6 +5,11 @@
     "repository": "https://github.com/tighten/ziggy",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/tighten/ziggy-go",
+            "url": "https://github.com/tighten/ziggy-go"
+        },
         "rust": {
             "status": "ported",
             "name": "tighten-ziggy",
