@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "shiftonelabs/laravel-sqs-fifo-queue",
+    "description": "Adds a Laravel queue driver for Amazon SQS FIFO queues.",
+    "repository": "https://github.com/shiftonelabs/laravel-sqs-fifo-queue",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "simplesoftwareio/simple-qrcode",
+    "description": "Simple QrCode is a QR code generator made for Laravel.",
+    "repository": "https://github.com/SimpleSoftwareIO/simple-qrcode",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-qrcode",
+            "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

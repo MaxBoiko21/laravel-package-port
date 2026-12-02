@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/calendar-links",
+    "description": "Generate add to calendar links for Google, iCal and other calendar systems",
+    "repository": "https://github.com/spatie/calendar-links",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-calendar-links",
+            "url": "https://github.com/spatie/calendar-links-rust"
+        }
+    }
+}

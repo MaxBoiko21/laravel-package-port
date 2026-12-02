@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/telescope",
+    "description": "An elegant debug assistant for the Laravel framework.",
+    "repository": "https://github.com/laravel/telescope",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-telescope",
+            "url": "https://github.com/rivervo/laravel-telescope",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-studio",
+                    "url": "https://github.com/n7olkachev/laravel-rust-studio"
+                }
+            ]
+        }
+    }
+}

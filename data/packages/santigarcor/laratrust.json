@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "santigarcor/laratrust",
+    "description": "This package provides a flexible way to add Role-based Permissions to Laravel",
+    "repository": "https://github.com/santigarcor/laratrust",
+    "first_party": false,
+    "ports": {}
+}

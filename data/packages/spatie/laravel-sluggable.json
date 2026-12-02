@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-sluggable",
+    "description": "Generate slugs when saving Eloquent models",
+    "repository": "https://github.com/spatie/laravel-sluggable",
+    "first_party": false,
+    "ports": {}
+}

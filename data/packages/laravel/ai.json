@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/ai",
+    "description": "The official AI SDK for Laravel.",
+    "repository": "https://github.com/laravel/ai",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-ai",
+            "url": "https://github.com/rivervo/laravel-ai"
+        }
+    }
+}

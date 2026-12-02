@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-analytics",
+    "description": "A Laravel package to retrieve Google Analytics data.",
+    "repository": "https://github.com/spatie/laravel-analytics",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-analytics",
+            "url": "https://github.com/spatie/laravel-analytics-rust"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "nwidart/laravel-modules",
+    "description": "Laravel Module management",
+    "repository": "https://github.com/nWidart/laravel-modules",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "propaganistas/laravel-disposable-email",
+    "description": "Disposable email validator",
+    "repository": "https://github.com/Propaganistas/Laravel-Disposable-Email",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-disposable-email",
+            "url": "https://github.com/eramitgupta/laravel-rust-disposable-email",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-email-validator",
+                    "url": "https://github.com/harungecit/rust-email-validator"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rcrowe/twigbridge",
+    "description": "Adds the power of Twig to Laravel",
+    "repository": "https://github.com/rcrowe/TwigBridge",
+    "first_party": false,
+    "ports": {}
+}

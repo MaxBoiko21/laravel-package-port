@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/pdf-to-text",
+    "description": "Extract text from a pdf",
+    "repository": "https://github.com/spatie/pdf-to-text",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-pdf-to-text",
+            "url": "https://github.com/spatie/pdf-to-text-rust"
+        }
+    }
+}

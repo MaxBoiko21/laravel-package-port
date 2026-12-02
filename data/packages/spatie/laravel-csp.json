@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-csp",
+    "description": "Add CSP headers to the responses of a Laravel app",
+    "repository": "https://github.com/spatie/laravel-csp",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-csp",
+            "url": "https://github.com/rivervo/laravel-csp"
+        }
+    }
+}

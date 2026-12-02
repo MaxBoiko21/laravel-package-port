@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/wayfinder",
+    "description": "Generate TypeScript representations of your Laravel actions and routes.",
+    "repository": "https://github.com/laravel/wayfinder",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-typegen",
+            "url": "https://github.com/ivanfuhr/laravel-rust-typegen",
+            "notes": "Generates TypeScript types and route functions; not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-typescript-bridge",
+                    "url": "https://github.com/n7olkachev/laravel-rust-typescript-bridge"
+                }
+            ]
+        }
+    }
+}

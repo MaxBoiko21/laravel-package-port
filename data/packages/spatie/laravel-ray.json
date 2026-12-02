@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-ray",
+    "description": "Easily debug Laravel apps",
+    "repository": "https://github.com/spatie/laravel-ray",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-ray",
+            "url": "https://github.com/spatie/ray-rust",
+            "alternatives": [
+                {
+                    "name": "ray-rust",
+                    "url": "https://github.com/ALameLlama/ray-rust"
+                }
+            ]
+        }
+    }
+}

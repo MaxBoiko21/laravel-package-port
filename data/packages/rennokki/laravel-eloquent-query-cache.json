@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rennokki/laravel-eloquent-query-cache",
+    "description": "Adding cache on your Laravel Eloquent queries' results is now a breeze.",
+    "repository": "https://github.com/renoki-co/laravel-eloquent-query-cache",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acme/popular",
+    "description": "A popular auth package.",
+    "repository": "https://github.com/acme/popular",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "popular-rs",
+            "url": "https://github.com/acme/popular-rs",
+            "alternatives": [{ "name": "popular-community", "url": "https://github.com/someone/popular-community" }]
+        },
+        "go": { "status": "in-progress", "url": "https://github.com/acme/popular-go" }
+    }
+}

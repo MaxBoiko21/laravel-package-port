@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "php-open-source-saver/jwt-auth",
+    "description": "JSON Web Token Authentication for Laravel and Lumen",
+    "repository": "https://github.com/PHP-Open-Source-Saver/jwt-auth",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-jwt-auth",
+            "url": "https://github.com/rivervo/laravel-jwt-auth",
+            "notes": "Port of tymon/jwt-auth, which this package forks."
+        }
+    }
+}

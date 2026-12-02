@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "opcodesio/log-viewer",
+    "description": "Fast and easy-to-use log viewer for your Laravel application",
+    "repository": "https://github.com/opcodesio/log-viewer",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-log-viewer-rs",
+            "url": "https://github.com/rivervo/laravel-log-viewer-rs",
+            "alternatives": [
+                {
+                    "name": "laravel-log-viewer",
+                    "url": "https://github.com/RanaMoizHaider/laravel-log-viewer"
+                }
+            ]
+        }
+    }
+}

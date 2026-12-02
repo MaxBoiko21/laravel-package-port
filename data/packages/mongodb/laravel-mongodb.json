@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mongodb/laravel-mongodb",
+    "description": "A MongoDB based Eloquent model and Query builder for Laravel",
+    "repository": "https://github.com/mongodb/laravel-mongodb",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-mongodb",
+            "url": "https://github.com/lewislewin/laravel-mongodb"
+        }
+    }
+}

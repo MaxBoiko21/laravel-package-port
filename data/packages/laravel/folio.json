@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/folio",
+    "description": "Page based routing for Laravel.",
+    "repository": "https://github.com/laravel/folio",
+    "first_party": true,
+    "ports": {}
+}

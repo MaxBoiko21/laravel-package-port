@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-data",
+    "description": "Create unified resources and data transfer objects",
+    "repository": "https://github.com/spatie/laravel-data",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-data",
+            "url": "https://github.com/rivervo/laravel-data"
+        }
+    }
+}

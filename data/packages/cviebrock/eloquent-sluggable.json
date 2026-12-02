@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "cviebrock/eloquent-sluggable",
+    "description": "Easy creation of slugs for your Eloquent models in Laravel",
+    "repository": "https://github.com/cviebrock/eloquent-sluggable",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sluggable",
+            "url": "https://github.com/rivervo/laravel-sluggable"
+        }
+    }
+}

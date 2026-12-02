@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-feed",
+    "description": "Generate rss feeds",
+    "repository": "https://github.com/spatie/laravel-feed",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-feed",
+            "url": "https://github.com/spatie/laravel-feed-rust"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/temporary-directory",
+    "description": "Easily create, use and destroy temporary directories",
+    "repository": "https://github.com/spatie/temporary-directory",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-temporary-directory",
+            "url": "https://github.com/spatie/temporary-directory-rust"
+        }
+    }
+}

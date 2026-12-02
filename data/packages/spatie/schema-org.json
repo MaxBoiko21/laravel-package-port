@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/schema-org",
+    "description": "A fluent builder Schema.org types and ld+json generator",
+    "repository": "https://github.com/spatie/schema-org",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-schema-org",
+            "url": "https://github.com/spatie/schema-org-rust"
+        }
+    }
+}

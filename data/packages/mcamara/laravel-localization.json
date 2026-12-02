@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mcamara/laravel-localization",
+    "description": "Easy localization for Laravel",
+    "repository": "https://github.com/mcamara/laravel-localization",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laralang",
+            "url": "https://github.com/edulazaro/laralang-rust",
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-localization",
+                    "url": "https://github.com/RanaMoizHaider/laravel-localization"
+                }
+            ]
+        }
+    }
+}

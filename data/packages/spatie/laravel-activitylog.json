@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-activitylog",
+    "description": "A very simple activity logger to monitor the users of your website or application",
+    "repository": "https://github.com/spatie/laravel-activitylog",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-activitylog",
+            "url": "https://github.com/spatie/laravel-activitylog-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-activitylog",
+                    "url": "https://github.com/rivervo/laravel-activitylog"
+                }
+            ]
+        }
+    }
+}

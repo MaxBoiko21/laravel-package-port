@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toin0u/geocoder-laravel",
+    "description": "Geocoder Service Provider for Laravel",
+    "repository": "https://github.com/geocoder-php/GeocoderLaravel",
+    "first_party": false,
+    "ports": {}
+}

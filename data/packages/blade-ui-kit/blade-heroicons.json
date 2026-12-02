@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "blade-ui-kit/blade-heroicons",
+    "description": "A package to easily make use of Heroicons in your Laravel Blade views.",
+    "repository": "https://github.com/driesvints/blade-heroicons",
+    "first_party": false,
+    "ports": {}
+}

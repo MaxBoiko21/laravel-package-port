@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/passport",
+    "description": "Laravel Passport provides OAuth2 server support to Laravel.",
+    "repository": "https://github.com/laravel/passport",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-passport",
+            "url": "https://github.com/rivervo/laravel-passport",
+            "alternatives": [
+                {
+                    "name": "oauth-provider-laravel",
+                    "url": "https://github.com/DocSpring/oauth-provider-laravel-rs"
+                }
+            ]
+        }
+    }
+}

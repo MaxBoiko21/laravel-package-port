@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "blade-ui-kit/blade-icons",
+    "description": "A package to easily make use of icons in your Laravel Blade views.",
+    "repository": "https://github.com/driesvints/blade-icons",
+    "first_party": false,
+    "ports": {}
+}

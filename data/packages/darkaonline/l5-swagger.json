@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "darkaonline/l5-swagger",
+    "description": "OpenApi or Swagger integration to Laravel",
+    "repository": "https://github.com/DarkaOnLine/L5-Swagger",
+    "first_party": false,
+    "ports": {}
+}

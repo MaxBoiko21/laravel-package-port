@@ -1,0 +1,33 @@
+name: Report a port
+description: Know of a port but don't want to open a PR? Tell us here.
+labels: [data]
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Laravel PHP package
+      placeholder: spatie/laravel-permission
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [Rust, Go, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: [ported, in-progress, built-in, not-applicable]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the port
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

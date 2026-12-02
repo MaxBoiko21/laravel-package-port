@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-ignition",
+    "description": "A beautiful error page for Laravel applications.",
+    "repository": "https://github.com/spatie/laravel-ignition",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "flareapp-laravel",
+            "url": "https://github.com/spatie/flare-client-rust",
+            "notes": "Replaced by Spatie's Flare client for Laravel for Rust (errors, logs and traces)."
+        }
+    }
+}

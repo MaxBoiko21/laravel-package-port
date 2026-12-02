@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-lang/lang",
+    "description": "Translations by native speakers for the Laravel ecosystem",
+    "repository": "https://github.com/Laravel-Lang/lang",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-lang",
+            "url": "https://github.com/rivervo/laravel-lang"
+        }
+    }
+}

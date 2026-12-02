@@ -1,0 +1,14 @@
+[
+    {
+        "key": "rust",
+        "name": "Rust",
+        "framework": "Laravel for Rust",
+        "framework_url": "https://github.com/laravel/rust-framework"
+    },
+    {
+        "key": "go",
+        "name": "Go",
+        "framework": null,
+        "framework_url": null
+    }
+]

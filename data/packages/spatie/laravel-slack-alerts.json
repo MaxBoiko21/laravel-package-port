@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-slack-alerts",
+    "description": "Send a message to Slack",
+    "repository": "https://github.com/spatie/laravel-slack-alerts",
+    "first_party": false,
+    "ports": {}
+}

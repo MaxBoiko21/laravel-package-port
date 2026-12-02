@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "reliese/laravel",
+    "description": "Reliese Components for Laravel Framework code generation.",
+    "repository": "https://github.com/reliese/laravel",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "maatwebsite/excel",
+    "description": "Supercharged Excel exports and imports in Laravel",
+    "repository": "https://github.com/SpartnerNL/Laravel-Excel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-excel",
+            "url": "https://github.com/rivervo/laravel-excel",
+            "alternatives": [
+                {
+                    "name": "kolay-xlsx-stream-laravel",
+                    "url": "https://github.com/turgutahmet/kolay-xlsx-stream-rs"
+                }
+            ]
+        }
+    }
+}

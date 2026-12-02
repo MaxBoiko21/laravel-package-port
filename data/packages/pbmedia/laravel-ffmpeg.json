@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "pbmedia/laravel-ffmpeg",
+    "description": "FFMpeg for Laravel",
+    "repository": "https://github.com/protonemedia/laravel-ffmpeg",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-ffmpeg",
+            "url": "https://github.com/protonemedia/laravel-rust-ffmpeg",
+            "notes": "Beta."
+        }
+    }
+}

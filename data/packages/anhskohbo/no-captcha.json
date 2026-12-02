@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "anhskohbo/no-captcha",
+    "description": "No CAPTCHA reCAPTCHA For Laravel.",
+    "repository": "https://github.com/anhskohbo/no-captcha",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-captcha",
+            "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laracaptcha",
+                    "url": "https://github.com/edulazaro/laracaptcha-rust"
+                }
+            ]
+        }
+    }
+}

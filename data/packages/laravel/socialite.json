@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/socialite",
+    "description": "Laravel wrapper around OAuth 1 & OAuth 2 libraries.",
+    "repository": "https://github.com/laravel/socialite",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Socialite ships with Laravel for Rust; laravel-socialite-providers adds more providers.",
+            "alternatives": [
+                {
+                    "name": "laravel-socialite-providers",
+                    "url": "https://github.com/rivervo/laravel-socialite-providers"
+                }
+            ]
+        }
+    }
+}

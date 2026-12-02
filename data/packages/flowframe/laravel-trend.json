@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "flowframe/laravel-trend",
+    "description": "Easily generate model trends",
+    "repository": "https://github.com/Flowframe/laravel-trend",
+    "first_party": false,
+    "ports": {}
+}

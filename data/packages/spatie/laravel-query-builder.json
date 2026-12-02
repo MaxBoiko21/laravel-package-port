@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-query-builder",
+    "description": "Easily build Eloquent queries from API requests",
+    "repository": "https://github.com/spatie/laravel-query-builder",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-query-builder",
+            "url": "https://github.com/spatie/laravel-query-builder-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-query-builder",
+                    "url": "https://github.com/rivervo/laravel-query-builder"
+                }
+            ]
+        }
+    }
+}

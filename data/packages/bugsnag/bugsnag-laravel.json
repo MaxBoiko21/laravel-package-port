@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "bugsnag/bugsnag-laravel",
+    "description": "Official Bugsnag notifier for Laravel applications.",
+    "repository": "https://github.com/bugsnag/bugsnag-laravel",
+    "first_party": false,
+    "ports": {}
+}

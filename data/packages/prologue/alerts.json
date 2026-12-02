@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "prologue/alerts",
+    "description": "Prologue Alerts is a package that handles global site messages.",
+    "repository": "https://github.com/prologuephp/alerts",
+    "first_party": false,
+    "ports": {}
+}

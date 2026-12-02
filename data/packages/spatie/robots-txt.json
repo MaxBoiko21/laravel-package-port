@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/robots-txt",
+    "description": "Determine if a page may be crawled from robots.txt and robots meta tags",
+    "repository": "https://github.com/spatie/robots-txt",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-robots-txt",
+            "url": "https://github.com/spatie/robots-txt-rust"
+        }
+    }
+}

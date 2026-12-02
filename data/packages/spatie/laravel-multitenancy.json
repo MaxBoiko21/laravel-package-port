@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-multitenancy",
+    "description": "Make your Laravel app usable by multiple tenants",
+    "repository": "https://github.com/spatie/laravel-multitenancy",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-multitenancy",
+            "url": "https://github.com/rivervo/laravel-multitenancy"
+        }
+    }
+}

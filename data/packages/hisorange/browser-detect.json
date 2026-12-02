@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "hisorange/browser-detect",
+    "description": "Browser & Mobile detection package for Laravel.",
+    "repository": "https://github.com/hisorange/browser-detect",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-user-agent-rust",
+            "url": "https://github.com/mischasigtermans/laravel-user-agent-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

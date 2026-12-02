@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "jenssegers/agent",
+    "description": "Desktop/mobile user agent parser with support for Laravel, based on Mobiledetect",
+    "repository": "https://github.com/jenssegers/agent",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-user-agent-rust",
+            "url": "https://github.com/mischasigtermans/laravel-user-agent-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

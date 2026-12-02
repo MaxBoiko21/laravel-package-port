@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-stripe-webhooks",
+    "description": "Handle stripe webhooks in a Laravel application",
+    "repository": "https://github.com/spatie/laravel-stripe-webhooks",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-stripe-webhooks",
+            "url": "https://github.com/spatie/laravel-stripe-webhooks-rust"
+        }
+    }
+}

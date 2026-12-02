@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "staudenmeir/belongs-to-through",
+    "description": "Laravel Eloquent BelongsToThrough relationships",
+    "repository": "https://github.com/staudenmeir/belongs-to-through",
+    "first_party": false,
+    "ports": {}
+}

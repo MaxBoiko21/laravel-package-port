@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "yajra/laravel-oci8",
+    "description": "Oracle DB driver for Laravel via OCI8",
+    "repository": "https://github.com/yajra/laravel-oci8",
+    "first_party": false,
+    "ports": {}
+}

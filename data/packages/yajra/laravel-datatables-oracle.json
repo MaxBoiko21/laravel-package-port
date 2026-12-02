@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "yajra/laravel-datatables-oracle",
+    "description": "jQuery DataTables API for Laravel",
+    "repository": "https://github.com/yajra/laravel-datatables",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-datatables",
+            "url": "https://github.com/rivervo/laravel-datatables"
+        }
+    }
+}

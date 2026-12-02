@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "unisharp/laravel-filemanager",
+    "description": "A file upload/editor intended for use with Laravel 5 to 10 and CKEditor / TinyMCE",
+    "repository": "https://github.com/UniSharp/laravel-filemanager",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "pragmarx/google2fa-laravel",
+    "description": "A One Time Password Authentication package, compatible with Google Authenticator.",
+    "repository": "https://github.com/antonioribeiro/google2fa-laravel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-two-factor-rust",
+            "url": "https://github.com/mischasigtermans/laravel-two-factor-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

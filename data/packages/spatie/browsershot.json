@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/browsershot",
+    "description": "Convert a webpage to an image or pdf using headless Chrome",
+    "repository": "https://github.com/spatie/browsershot",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-browsershot",
+            "url": "https://github.com/spatie/browsershot-rust"
+        }
+    }
+}

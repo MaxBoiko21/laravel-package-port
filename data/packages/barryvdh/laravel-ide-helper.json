@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "barryvdh/laravel-ide-helper",
+    "description": "Laravel IDE Helper, generates correct PHPDocs for all Facade classes, to improve auto-completion.",
+    "repository": "https://github.com/barryvdh/laravel-ide-helper",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "open-telemetry/opentelemetry-auto-laravel",
+    "description": "OpenTelemetry auto-instrumentation for Laravel",
+    "repository": "https://github.com/opentelemetry-php/contrib-auto-laravel",
+    "first_party": false,
+    "ports": {}
+}

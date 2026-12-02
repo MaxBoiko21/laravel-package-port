@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-translatable",
+    "description": "A trait to make an Eloquent model hold translations",
+    "repository": "https://github.com/spatie/laravel-translatable",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-translatable",
+            "url": "https://github.com/spatie/laravel-translatable-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-translatable",
+                    "url": "https://github.com/rivervo/laravel-translatable"
+                }
+            ]
+        }
+    }
+}

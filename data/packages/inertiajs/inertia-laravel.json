@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "inertiajs/inertia-laravel",
+    "description": "The Laravel adapter for Inertia.js.",
+    "repository": "https://github.com/inertiajs/inertia-laravel",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Inertia support ships with Laravel for Rust."
+        }
+    }
+}

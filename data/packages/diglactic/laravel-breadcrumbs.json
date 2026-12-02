@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "diglactic/laravel-breadcrumbs",
+    "description": "A simple Laravel-style way to create breadcrumbs.",
+    "repository": "https://github.com/diglactic/laravel-breadcrumbs",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-breadcrumbs",
+            "url": "https://github.com/ozkanozcan/laravel-breadcrumbs-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

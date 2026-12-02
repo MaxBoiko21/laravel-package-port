@@ -1,0 +1,9 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "beyondcode/laravel-websockets",
+    "description": "An easy to launch a Pusher-compatible WebSockets server for Laravel.",
+    "repository": "https://github.com/beyondcode/laravel-websockets",
+    "first_party": false,
+    "abandoned": true,
+    "ports": {}
+}

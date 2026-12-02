@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "s-ichikawa/laravel-sendgrid-driver",
+    "description": "This library adds a 'sendgrid' mail driver to Laravel.",
+    "repository": "https://github.com/s-ichikawa/laravel-sendgrid-driver",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sendgrid",
+            "url": "https://github.com/ozkanozcan/laravel-sendgrid-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

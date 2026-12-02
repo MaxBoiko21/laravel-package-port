@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rap2hpoutre/laravel-log-viewer",
+    "description": "A Laravel log reader",
+    "repository": "https://github.com/rap2hpoutre/laravel-log-viewer",
+    "first_party": false,
+    "ports": {}
+}

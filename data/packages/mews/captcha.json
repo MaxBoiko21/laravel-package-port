@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mews/captcha",
+    "description": "Laravel 5/6/7/8/9/10/11/12 Captcha Package",
+    "repository": "https://github.com/mewebstudio/captcha",
+    "first_party": false,
+    "ports": {}
+}

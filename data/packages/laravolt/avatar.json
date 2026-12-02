@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravolt/avatar",
+    "description": "Turn name, email, and any other string into initial-based avatar or gravatar.",
+    "repository": "https://github.com/laravolt/avatar",
+    "first_party": false,
+    "ports": {}
+}

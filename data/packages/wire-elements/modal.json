@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "wire-elements/modal",
+    "description": "Laravel Livewire modal component",
+    "repository": "https://github.com/wire-elements/modal",
+    "first_party": false,
+    "ports": {}
+}

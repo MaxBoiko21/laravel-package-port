@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/tinker",
+    "description": "Powerful REPL for the Laravel framework.",
+    "repository": "https://github.com/laravel/tinker",
+    "first_party": true,
+    "ports": {}
+}

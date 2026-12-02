@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/prompts",
+    "description": "Add beautiful and user-friendly forms to your command-line applications.",
+    "repository": "https://github.com/laravel/prompts",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust-console",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Console prompts ship with Laravel for Rust."
+        }
+    }
+}

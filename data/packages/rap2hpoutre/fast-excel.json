@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rap2hpoutre/fast-excel",
+    "description": "Fast Excel import/export for Laravel",
+    "repository": "https://github.com/rap2hpoutre/fast-excel",
+    "first_party": false,
+    "ports": {}
+}

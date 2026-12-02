@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/ssl-certificate",
+    "description": "A class to easily query the properties of an ssl certificate",
+    "repository": "https://github.com/spatie/ssl-certificate",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-ssl-certificate",
+            "url": "https://github.com/spatie/ssl-certificate-rust"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "kirschbaum-development/eloquent-power-joins",
+    "description": "The Laravel magic applied to joins.",
+    "repository": "https://github.com/kirschbaum-development/eloquent-power-joins",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/crawler",
+    "description": "Crawl all internal links found on a website",
+    "repository": "https://github.com/spatie/crawler",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-crawler",
+            "url": "https://github.com/spatie/rust-crawler"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "lab404/laravel-impersonate",
+    "description": "Laravel Impersonate is a plugin that allows to you to authenticate as your users.",
+    "repository": "https://github.com/404labfr/laravel-impersonate",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-impersonate",
+            "url": "https://github.com/rivervo/laravel-impersonate"
+        }
+    }
+}

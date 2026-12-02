@@ -1,0 +1,64 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Laravel package port status",
+    "type": "object",
+    "required": ["name", "description", "repository", "ports"],
+    "additionalProperties": false,
+    "properties": {
+        "$schema": { "type": "string" },
+        "name": {
+            "description": "The Composer package name. Must match the file path: data/packages/{vendor}/{package}.json",
+            "type": "string",
+            "pattern": "^[a-z0-9]([_.-]?[a-z0-9]+)*/[a-z0-9](([_.]|-{1,2})?[a-z0-9]+)*$"
+        },
+        "description": { "type": "string" },
+        "repository": { "type": "string", "format": "uri" },
+        "first_party": {
+            "description": "Maintained by the Laravel team (laravel/*, livewire/*, inertiajs/*)",
+            "type": "boolean",
+            "default": false
+        },
+        "abandoned": { "type": "boolean", "default": false },
+        "ports": {
+            "description": "Keyed by language key from data/languages.json. Languages left out are treated as needing a port.",
+            "type": "object",
+            "additionalProperties": { "$ref": "#/$defs/port" }
+        }
+    },
+    "$defs": {
+        "port": {
+            "type": "object",
+            "required": ["status"],
+            "additionalProperties": false,
+            "properties": {
+                "status": {
+                    "type": "string",
+                    "enum": ["ported", "in-progress", "built-in", "not-applicable", "needs-port"]
+                },
+                "name": {
+                    "description": "Name of the port, e.g. its crate or Go module name",
+                    "type": "string"
+                },
+                "url": {
+                    "description": "Link to the port's repository or docs. Required when status is ported or in-progress.",
+                    "type": "string",
+                    "format": "uri"
+                },
+                "notes": { "type": "string" },
+                "alternatives": {
+                    "description": "Other ports of the same package, listed under the main one",
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": ["name", "url"],
+                        "additionalProperties": false,
+                        "properties": {
+                            "name": { "type": "string" },
+                            "url": { "type": "string", "format": "uri" }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

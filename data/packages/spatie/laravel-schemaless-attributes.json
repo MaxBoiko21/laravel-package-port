@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-schemaless-attributes",
+    "description": "Add schemaless attributes to Eloquent models",
+    "repository": "https://github.com/spatie/laravel-schemaless-attributes",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-schemaless-attributes",
+            "url": "https://github.com/reynotech/laravel-schemaless-attributes-rust"
+        }
+    }
+}

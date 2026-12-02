@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "lorisleiva/laravel-actions",
+    "description": "Laravel components that take care of one specific task",
+    "repository": "https://github.com/lorisleiva/laravel-actions",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laractions",
+            "url": "https://github.com/edulazaro/laractions-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

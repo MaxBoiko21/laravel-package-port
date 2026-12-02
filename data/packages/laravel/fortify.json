@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/fortify",
+    "description": "Backend controllers and scaffolding for Laravel authentication.",
+    "repository": "https://github.com/laravel/fortify",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-fortify",
+            "url": "https://github.com/rivervo/laravel-fortify"
+        }
+    }
+}

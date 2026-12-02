@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "aws/aws-sdk-php-laravel",
+    "description": "A simple Laravel 9/10/11/12/13 service provider for including the AWS SDK for PHP.",
+    "repository": "https://github.com/aws/aws-sdk-php-laravel",
+    "first_party": false,
+    "ports": {}
+}

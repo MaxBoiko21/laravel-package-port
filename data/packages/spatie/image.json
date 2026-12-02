@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/image",
+    "description": "Manipulate images with an expressive API",
+    "repository": "https://github.com/spatie/image",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-image",
+            "url": "https://github.com/spatie/image-rust"
+        }
+    }
+}

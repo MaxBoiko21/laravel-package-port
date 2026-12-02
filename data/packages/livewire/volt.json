@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "livewire/volt",
+    "description": "An elegantly crafted functional API for Laravel Livewire.",
+    "repository": "https://github.com/livewire/volt",
+    "first_party": true,
+    "ports": {}
+}

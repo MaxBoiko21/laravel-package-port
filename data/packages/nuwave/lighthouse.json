@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "nuwave/lighthouse",
+    "description": "A framework for serving GraphQL from Laravel",
+    "repository": "https://github.com/nuwave/lighthouse",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-graphql",
+            "url": "https://github.com/n7olkachev/laravel-rust-graphql",
+            "notes": "Early (0.0.x) GraphQL integration."
+        }
+    }
+}

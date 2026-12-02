@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "larastan/larastan",
+    "description": "Larastan - Discover bugs in your code without running it. A phpstan/phpstan extension for Laravel",
+    "repository": "https://github.com/larastan/larastan",
+    "first_party": false,
+    "ports": {}
+}

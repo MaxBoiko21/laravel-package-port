@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "sentry/sentry-laravel",
+    "description": "Laravel SDK for Sentry (https://sentry.io)",
+    "repository": "https://github.com/getsentry/sentry-laravel",
+    "first_party": false,
+    "ports": {}
+}

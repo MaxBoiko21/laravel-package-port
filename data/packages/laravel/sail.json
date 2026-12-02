@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/sail",
+    "description": "Docker files for running a basic Laravel application.",
+    "repository": "https://github.com/laravel/sail",
+    "first_party": true,
+    "ports": {}
+}

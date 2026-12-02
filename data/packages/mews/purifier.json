@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mews/purifier",
+    "description": "Laravel 5/6/7/8/9/10 HtmlPurifier Package",
+    "repository": "https://github.com/mewebstudio/Purifier",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-purifier",
+            "url": "https://github.com/ozkanozcan/laravel-purifier-rust",
+            "notes": "Equivalent package, not a direct port."
+        }
+    }
+}

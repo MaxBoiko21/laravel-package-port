@@ -1,0 +1,7 @@
+{
+    "generated_at": "2026-11-01T00:00:00+00:00",
+    "packages": {
+        "acme/popular": { "total_downloads": 5000, "monthly_downloads": 900, "stars": 120 },
+        "acme/quiet": { "total_downloads": 9000, "monthly_downloads": 10, "stars": 5 }
+    }
+}

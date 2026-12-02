@@ -1,0 +1,4 @@
+[
+    { "key": "rust", "name": "Rust", "framework": "Rustavel", "framework_url": "https://example.com/rustavel" },
+    { "key": "go", "name": "Go", "framework": null, "framework_url": null }
+]

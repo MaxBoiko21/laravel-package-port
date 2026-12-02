@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "prism-php/prism",
+    "description": "A powerful Laravel package for integrating Large Language Models (LLMs) into your applications.",
+    "repository": "https://github.com/prism-php/prism",
+    "first_party": false,
+    "ports": {}
+}

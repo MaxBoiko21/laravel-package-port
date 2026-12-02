@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-honeypot",
+    "description": "Preventing spam submitted through forms",
+    "repository": "https://github.com/spatie/laravel-honeypot",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-honeypot",
+            "url": "https://github.com/spatie/laravel-honeypot-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-honeypot",
+                    "url": "https://github.com/rivervo/laravel-honeypot"
+                }
+            ]
+        }
+    }
+}

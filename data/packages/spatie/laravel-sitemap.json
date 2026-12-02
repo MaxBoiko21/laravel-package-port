@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-sitemap",
+    "description": "Create and generate sitemaps with ease",
+    "repository": "https://github.com/spatie/laravel-sitemap",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-sitemap",
+            "url": "https://github.com/spatie/laravel-sitemap-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-sitemap",
+                    "url": "https://github.com/rivervo/laravel-sitemap"
+                }
+            ]
+        }
+    }
+}

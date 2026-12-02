@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "venturecraft/revisionable",
+    "description": "Keep a revision history for your models without thinking, created as a package for use with Laravel",
+    "repository": "https://github.com/VentureCraft/revisionable",
+    "first_party": false,
+    "ports": {}
+}

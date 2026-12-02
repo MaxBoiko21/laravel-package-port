@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/url-signer",
+    "description": "Generate a url with an expiration date and signature to prevent unauthorized access",
+    "repository": "https://github.com/spatie/url-signer",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-url-signer",
+            "url": "https://github.com/spatie/url-signer-rust"
+        }
+    }
+}

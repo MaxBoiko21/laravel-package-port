@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/nightwatch",
+    "description": "The official Laravel Nightwatch package.",
+    "repository": "https://github.com/laravel/nightwatch",
+    "first_party": true,
+    "ports": {}
+}

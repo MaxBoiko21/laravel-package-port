@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "artesaos/seotools",
+    "description": "SEO Tools for Laravel and Lumen",
+    "repository": "https://github.com/artesaos/seotools",
+    "first_party": false,
+    "ports": {}
+}

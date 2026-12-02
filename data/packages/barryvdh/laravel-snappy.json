@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "barryvdh/laravel-snappy",
+    "description": "Snappy PDF/Image for Laravel",
+    "repository": "https://github.com/barryvdh/laravel-snappy",
+    "first_party": false,
+    "ports": {}
+}

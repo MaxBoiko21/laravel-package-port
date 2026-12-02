@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/slack-notification-channel",
+    "description": "Slack Notification Channel for laravel.",
+    "repository": "https://github.com/laravel/slack-notification-channel",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust-notifications",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Slack notifications ship with Laravel for Rust."
+        }
+    }
+}

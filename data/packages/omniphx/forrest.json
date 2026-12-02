@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "omniphx/forrest",
+    "description": "A Laravel library for Salesforce",
+    "repository": "https://github.com/omniphx/forrest",
+    "first_party": false,
+    "ports": {}
+}

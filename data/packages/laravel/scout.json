@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/scout",
+    "description": "Laravel Scout provides a driver based solution to searching your Eloquent models.",
+    "repository": "https://github.com/laravel/scout",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust-search",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "Full-text search over models ships with Laravel for Rust."
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "vinkla/hashids",
+    "description": "A Hashids bridge for Laravel",
+    "repository": "https://github.com/vinkla/laravel-hashids",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-hashids",
+            "url": "https://github.com/ozkanozcan/laravel-hashids-rust",
+            "notes": "Compatible with vinkla/hashids IDs."
+        }
+    }
+}

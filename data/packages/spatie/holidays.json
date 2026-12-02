@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/holidays",
+    "description": "Calculate public holidays",
+    "repository": "https://github.com/spatie/holidays",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-holidays",
+            "url": "https://github.com/spatie/holidays-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-holidays",
+                    "url": "https://github.com/ozkanozcan/laravel-holidays-rust"
+                }
+            ]
+        }
+    }
+}

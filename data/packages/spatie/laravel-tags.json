@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-tags",
+    "description": "Add tags and taggable behaviour to your Laravel app",
+    "repository": "https://github.com/spatie/laravel-tags",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-tags",
+            "url": "https://github.com/spatie/laravel-tags-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-tags",
+                    "url": "https://github.com/rivervo/laravel-tags"
+                }
+            ]
+        }
+    }
+}

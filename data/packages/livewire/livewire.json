@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "livewire/livewire",
+    "description": "A front-end framework for Laravel.",
+    "repository": "https://github.com/livewire/livewire",
+    "first_party": true,
+    "ports": {}
+}

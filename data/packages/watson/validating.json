@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "watson/validating",
+    "description": "Eloquent model validating trait.",
+    "repository": "https://github.com/dwightwatson/validating",
+    "first_party": false,
+    "ports": {}
+}

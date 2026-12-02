@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-permission",
+    "description": "Permission handling for Laravel 12 and up",
+    "repository": "https://github.com/spatie/laravel-permission",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-permission",
+            "url": "https://github.com/spatie/laravel-permission-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-permission",
+                    "url": "https://github.com/rivervo/laravel-permission"
+                }
+            ]
+        }
+    }
+}

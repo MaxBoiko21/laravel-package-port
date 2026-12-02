@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "stevebauman/location",
+    "description": "Retrieve a user's location by their IP Address",
+    "repository": "https://github.com/stevebauman/location",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/reverb",
+    "description": "Laravel Reverb provides a real-time WebSocket communication backend for Laravel applications.",
+    "repository": "https://github.com/laravel/reverb",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "name": "laravel-rust-reverb",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "The Reverb WebSocket server ships with Laravel for Rust (reverb:start)."
+        }
+    }
+}

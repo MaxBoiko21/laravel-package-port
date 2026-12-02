@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "srmklive/paypal",
+    "description": "PayPal REST API client for Laravel and standalone PHP.",
+    "repository": "https://github.com/blendbyte/laravel-paypal",
+    "first_party": false,
+    "ports": {}
+}

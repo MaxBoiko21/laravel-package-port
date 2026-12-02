@@ -1,0 +1,8 @@
+{
+    "name": "acme/quiet",
+    "description": "A quieter queue package.",
+    "repository": "https://github.com/acme/quiet",
+    "ports": {
+        "rust": { "status": "built-in", "notes": "Rustavel ships with queues." }
+    }
+}

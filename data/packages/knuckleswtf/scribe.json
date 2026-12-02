@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "knuckleswtf/scribe",
+    "description": "Generate API documentation for humans from your Laravel codebase.✍",
+    "repository": "https://github.com/knuckleswtf/scribe",
+    "first_party": false,
+    "ports": {}
+}

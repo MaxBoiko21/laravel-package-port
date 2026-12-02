@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/octane",
+    "description": "Supercharge your Laravel application's performance.",
+    "repository": "https://github.com/laravel/octane",
+    "first_party": true,
+    "ports": {}
+}

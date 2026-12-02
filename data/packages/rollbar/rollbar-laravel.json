@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rollbar/rollbar-laravel",
+    "description": "Rollbar error monitoring integration for Laravel projects",
+    "repository": "https://github.com/rollbar/rollbar-php-laravel",
+    "first_party": false,
+    "ports": {}
+}

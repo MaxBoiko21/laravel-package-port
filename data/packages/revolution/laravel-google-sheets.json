@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "revolution/laravel-google-sheets",
+    "description": "Google Sheets API v4",
+    "repository": "https://github.com/invokable/laravel-google-sheets",
+    "first_party": false,
+    "ports": {}
+}

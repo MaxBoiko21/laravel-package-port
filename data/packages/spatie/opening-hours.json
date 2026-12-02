@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/opening-hours",
+    "description": "A helper to query and format a set of opening hours",
+    "repository": "https://github.com/spatie/opening-hours",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-opening-hours",
+            "url": "https://github.com/spatie/opening-hours-rust"
+        }
+    }
+}

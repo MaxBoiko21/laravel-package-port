@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/pail",
+    "description": "Easily delve into your Laravel application's log files directly from the command line.",
+    "repository": "https://github.com/laravel/pail",
+    "first_party": true,
+    "ports": {}
+}

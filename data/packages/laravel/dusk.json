@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/dusk",
+    "description": "Laravel Dusk provides simple end-to-end testing and browser automation.",
+    "repository": "https://github.com/laravel/dusk",
+    "first_party": true,
+    "ports": {}
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "dedoc/scramble",
+    "description": "Automatic generation of API documentation for Laravel applications.",
+    "repository": "https://github.com/dedoc/scramble",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-openapi",
+            "url": "https://github.com/rivervo/laravel-openapi"
+        }
+    }
+}

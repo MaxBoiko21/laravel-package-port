@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "barryvdh/laravel-dompdf",
+    "description": "A DOMPDF Wrapper for Laravel",
+    "repository": "https://github.com/barryvdh/laravel-dompdf",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-pdf",
+            "url": "https://github.com/rivervo/laravel-pdf",
+            "notes": "Implements the laravel-dompdf API, rendered in pure Rust.",
+            "alternatives": [
+                {
+                    "name": "typst-laravel",
+                    "url": "https://github.com/doganarif/typst-laravel"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rebing/graphql-laravel",
+    "description": "Laravel wrapper for PHP GraphQL",
+    "repository": "https://github.com/rebing/graphql-laravel",
+    "first_party": false,
+    "ports": {}
+}

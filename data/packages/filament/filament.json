@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "filament/filament",
+    "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+    "repository": "https://github.com/filamentphp/panels",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-admin",
+            "url": "https://github.com/n7olkachev/laravel-rust-admin",
+            "notes": "Admin panel frameworks inspired by Filament; not direct ports.",
+            "alternatives": [
+                {
+                    "name": "halogen",
+                    "url": "https://github.com/halogenhq/halogen"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-markdown",
+    "description": "A highly configurable markdown renderer and Blade component for Laravel",
+    "repository": "https://github.com/spatie/laravel-markdown",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-markdown",
+            "url": "https://github.com/spatie/laravel-markdown-rust"
+        }
+    }
+}

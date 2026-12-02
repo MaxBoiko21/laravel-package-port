@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-notification-channels/webpush",
+    "description": "Web Push Notifications driver for Laravel.",
+    "repository": "https://github.com/laravel-notification-channels/webpush",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-notification-channels",
+            "url": "https://github.com/rivervo/laravel-notification-channels"
+        }
+    }
+}

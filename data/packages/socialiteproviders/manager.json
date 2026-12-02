@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "socialiteproviders/manager",
+    "description": "Easily add new or override built-in providers in Laravel Socialite.",
+    "repository": "https://github.com/SocialiteProviders/Manager",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-socialite-providers",
+            "url": "https://github.com/rivervo/laravel-socialite-providers"
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "stancl/tenancy",
+    "description": "Automatic multi-tenancy for your Laravel application.",
+    "repository": "https://github.com/archtechx/tenancy",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-tenancy",
+            "url": "https://github.com/rivervo/laravel-tenancy",
+            "alternatives": [
+                {
+                    "name": "tenancy-laravel-rust",
+                    "url": "https://github.com/sitefinitysteve/tenancy-laravel-rust"
+                },
+                {
+                    "name": "laravel-rust-tenancy",
+                    "url": "https://github.com/jonobuilds/laravel-rust-tenancy"
+                }
+            ]
+        }
+    }
+}

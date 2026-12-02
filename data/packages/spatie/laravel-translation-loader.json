@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-translation-loader",
+    "description": "Store your language lines in the database, yaml or other sources",
+    "repository": "https://github.com/spatie/laravel-translation-loader",
+    "first_party": false,
+    "ports": {}
+}

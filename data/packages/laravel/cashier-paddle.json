@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/cashier-paddle",
+    "description": "Cashier Paddle provides an expressive, fluent interface to Paddle's subscription billing services.",
+    "repository": "https://github.com/laravel/cashier-paddle",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cashier-paddle",
+            "url": "https://github.com/rivervo/laravel-cashier-paddle"
+        }
+    }
+}

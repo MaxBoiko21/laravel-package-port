@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/cashier",
+    "description": "Laravel Cashier provides an expressive, fluent interface to Stripe's subscription billing services.",
+    "repository": "https://github.com/laravel/cashier-stripe",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cashier",
+            "url": "https://github.com/rivervo/laravel-cashier"
+        }
+    }
+}

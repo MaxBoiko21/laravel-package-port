@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/sanctum",
+    "description": "Laravel Sanctum provides a featherweight authentication system for SPAs and simple APIs.",
+    "repository": "https://github.com/laravel/sanctum",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sanctum",
+            "url": "https://github.com/rivervo/laravel-sanctum"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "openai-php/laravel",
+    "description": "OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with the Open AI API",
+    "repository": "https://github.com/openai-php/laravel",
+    "first_party": false,
+    "ports": {}
+}

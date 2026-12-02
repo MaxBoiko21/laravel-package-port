@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/pulse",
+    "description": "Laravel Pulse is a real-time application performance monitoring tool and dashboard for your Laravel application.",
+    "repository": "https://github.com/laravel/pulse",
+    "first_party": true,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-pulse",
+            "url": "https://github.com/rivervo/laravel-pulse"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-schedule-monitor",
+    "description": "Monitor scheduled tasks in a Laravel app",
+    "repository": "https://github.com/spatie/laravel-schedule-monitor",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-schedule-monitor",
+            "url": "https://github.com/spatie/laravel-schedule-monitor-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-schedule-monitor",
+                    "url": "https://github.com/rivervo/laravel-schedule-monitor"
+                }
+            ]
+        }
+    }
+}

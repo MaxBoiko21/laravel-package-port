@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "kyslik/column-sortable",
+    "description": "Package for handling column sorting in Laravel 11-13",
+    "repository": "https://github.com/Kyslik/column-sortable",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/eloquent-sortable",
+    "description": "Sortable behaviour for eloquent models",
+    "repository": "https://github.com/spatie/eloquent-sortable",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sortable",
+            "url": "https://github.com/rivervo/laravel-sortable"
+        }
+    }
+}
