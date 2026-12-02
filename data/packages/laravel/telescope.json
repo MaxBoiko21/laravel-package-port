@@ -17,6 +17,10 @@
                 {
                     "name": "laravel-rust-studio",
                     "url": "https://github.com/n7olkachev/laravel-rust-studio"
+                },
+                {
+                    "name": "mini-scope-for-laravel-rust",
+                    "url": "https://github.com/swissrust/mini-scope-for-laravel-rust"
                 }
             ]
         }

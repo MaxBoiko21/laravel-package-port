@@ -10,8 +10,10 @@
             "notes": "Go is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
         },
         "rust": {
-            "status": "not-applicable",
-            "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
+            "status": "ported",
+            "name": "prybox",
+            "url": "https://github.com/tevkert/prybox",
+            "notes": "Equivalent package, not a direct port. A REPL that runs JavaScript against your app inside the compiled binary."
         }
     }
 }

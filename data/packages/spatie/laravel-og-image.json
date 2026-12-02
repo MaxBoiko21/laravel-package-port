@@ -12,7 +12,13 @@
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-og-image",
-            "url": "https://github.com/spatie/laravel-og-image-rust"
+            "url": "https://github.com/spatie/laravel-og-image-rust",
+            "alternatives": [
+                {
+                    "name": "laracards",
+                    "url": "https://github.com/edulazaro/laracards-rust"
+                }
+            ]
         }
     }
 }

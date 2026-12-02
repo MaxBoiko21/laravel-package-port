@@ -12,7 +12,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-pulse",
-            "url": "https://github.com/rivervo/laravel-pulse"
+            "url": "https://github.com/rivervo/laravel-pulse",
+            "alternatives": [
+                {
+                    "name": "monitor-for-laravel-rust",
+                    "url": "https://github.com/swissrust/monitor-for-laravel-rust"
+                }
+            ]
         }
     }
 }
