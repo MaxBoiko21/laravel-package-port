@@ -10,10 +10,13 @@
             "notes": "No dashboard yet. Tracing exports requests, queries, cache calls, jobs and outgoing HTTP calls over OpenTelemetry, which you can browse in Jaeger."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-telescope",
-            "url": "https://github.com/rivervo/laravel-telescope",
+            "status": "needs-port",
+            "notes": "No complete port yet. laravel-telescope has the dashboard and records requests, queries, exceptions, logs, jobs and models, but not mail, notifications, cache, events, HTTP client, commands or schedules.",
             "alternatives": [
+                {
+                    "name": "laravel-telescope",
+                    "url": "https://github.com/rivervo/laravel-telescope"
+                },
                 {
                     "name": "laravel-rust-studio",
                     "url": "https://github.com/n7olkachev/laravel-rust-studio"

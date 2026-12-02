@@ -10,11 +10,13 @@
             "notes": "No Go equivalent yet. `r.QueryInto` reads filters into a struct, but applying them to queries is up to you."
         },
         "rust": {
-            "status": "ported",
-            "name": "spatie-laravel-query-builder",
-            "url": "https://github.com/spatie/laravel-query-builder-rust",
-            "notes": "Equivalent package, not a direct port. Filters queries from request input with allowlisted filters and sorts.",
+            "status": "needs-port",
+            "notes": "No direct port yet. spatie-laravel-query-builder filters and sorts queries from allowlisted request parameters, but not with EloquentFilter's per-input `ModelFilter` classes or relation filters.",
             "alternatives": [
+                {
+                    "name": "spatie-laravel-query-builder",
+                    "url": "https://github.com/spatie/laravel-query-builder-rust"
+                },
                 {
                     "name": "laravel-query-builder",
                     "url": "https://github.com/rivervo/laravel-query-builder"

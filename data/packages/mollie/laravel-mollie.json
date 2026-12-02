@@ -6,17 +6,23 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/VictorAvelar/mollie-api-go/v4",
-            "url": "https://github.com/VictorAvelar/mollie-api-go",
-            "notes": "Equivalent, not a Laravel package. A community SDK for Mollie's API."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/VictorAvelar/mollie-api-go/v4` is a general-purpose library, not a Laravel package. A community SDK for Mollie's API.",
+            "alternatives": [
+                {
+                    "name": "github.com/VictorAvelar/mollie-api-go/v4",
+                    "url": "https://github.com/VictorAvelar/mollie-api-go"
+                }
+            ]
         },
         "rust": {
-            "status": "ported",
-            "name": "mollie-rs",
-            "url": "https://github.com/SuitsFinance/mollie-rs",
-            "notes": "Equivalent, not a Laravel package. A community SDK for the payments API; it doesn't include the Mollie Connect social login provider.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `mollie-rs` is a general-purpose library, not a Laravel package. A community SDK for the payments API; it doesn't include the Mollie Connect social login provider.",
             "alternatives": [
+                {
+                    "name": "mollie-rs",
+                    "url": "https://github.com/SuitsFinance/mollie-rs"
+                },
                 {
                     "name": "mollie",
                     "url": "https://github.com/brainpodnl/mollie-api-rust"

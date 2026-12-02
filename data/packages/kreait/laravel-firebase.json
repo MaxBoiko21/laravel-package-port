@@ -6,15 +6,24 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "firebase.google.com/go/v4",
-            "url": "https://github.com/firebase/firebase-admin-go",
-            "notes": "Equivalent, not a Laravel package. Firebase's official Admin SDK for Go."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `firebase.google.com/go/v4` is a general-purpose library, not a Laravel package. Firebase's official Admin SDK for Go.",
+            "alternatives": [
+                {
+                    "name": "firebase.google.com/go/v4",
+                    "url": "https://github.com/firebase/firebase-admin-go"
+                }
+            ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-firebase",
-            "url": "https://github.com/rivervo/laravel-firebase"
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-firebase covers Cloud Messaging and Auth with multiple projects, but not Realtime Database, Firestore, Storage or Remote Config.",
+            "alternatives": [
+                {
+                    "name": "laravel-firebase",
+                    "url": "https://github.com/rivervo/laravel-firebase"
+                }
+            ]
         }
     }
 }

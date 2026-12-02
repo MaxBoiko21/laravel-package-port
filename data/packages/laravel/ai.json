@@ -6,11 +6,13 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/firebase/genkit/go",
-            "url": "https://github.com/genkit-ai/genkit",
-            "notes": "Equivalent, not a Laravel package. Google's Genkit talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/firebase/genkit/go` is a general-purpose library, not a Laravel package. Google's Genkit talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
             "alternatives": [
+                {
+                    "name": "github.com/firebase/genkit/go",
+                    "url": "https://github.com/genkit-ai/genkit"
+                },
                 {
                     "name": "github.com/tmc/langchaingo",
                     "url": "https://github.com/tmc/langchaingo"

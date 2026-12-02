@@ -6,11 +6,13 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/chromedp/chromedp",
-            "url": "https://github.com/chromedp/chromedp",
-            "notes": "Equivalent, not a Laravel package. Drives headless Chrome to take screenshots and print PDFs.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/chromedp/chromedp` is a general-purpose library, not a Laravel package. Drives headless Chrome to take screenshots and print PDFs.",
             "alternatives": [
+                {
+                    "name": "github.com/chromedp/chromedp",
+                    "url": "https://github.com/chromedp/chromedp"
+                },
                 {
                     "name": "github.com/go-rod/rod",
                     "url": "https://github.com/go-rod/rod"

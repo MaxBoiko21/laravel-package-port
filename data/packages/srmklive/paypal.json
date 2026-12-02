@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/plutov/paypal/v4",
-            "url": "https://github.com/plutov/paypal",
-            "notes": "Equivalent, not a Laravel package. A community SDK; PayPal has no official Go SDK."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/plutov/paypal/v4` is a general-purpose library, not a Laravel package. A community SDK; PayPal has no official Go SDK.",
+            "alternatives": [
+                {
+                    "name": "github.com/plutov/paypal/v4",
+                    "url": "https://github.com/plutov/paypal"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

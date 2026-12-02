@@ -10,11 +10,13 @@
             "notes": "No admin panel for Laravel for Go yet."
         },
         "rust": {
-            "status": "in-progress",
-            "name": "laravel-rust-admin",
-            "url": "https://github.com/n7olkachev/laravel-rust-admin",
-            "notes": "Admin panel frameworks inspired by Filament; not direct ports.",
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins.",
             "alternatives": [
+                {
+                    "name": "laravel-rust-admin",
+                    "url": "https://github.com/n7olkachev/laravel-rust-admin"
+                },
                 {
                     "name": "halogen",
                     "url": "https://github.com/halogenhq/halogen"

@@ -6,17 +6,23 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/swaggo/swag",
-            "url": "https://github.com/swaggo/swag",
-            "notes": "Equivalent, not a Laravel package. Generates OpenAPI docs from comment annotations, much like swagger-php's; `http-swagger` serves the UI as a standard handler."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/swaggo/swag` is a general-purpose library, not a Laravel package. Generates OpenAPI docs from comment annotations, much like swagger-php's; `http-swagger` serves the UI as a standard handler.",
+            "alternatives": [
+                {
+                    "name": "github.com/swaggo/swag",
+                    "url": "https://github.com/swaggo/swag"
+                }
+            ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-openapi",
-            "url": "https://github.com/rivervo/laravel-openapi",
-            "notes": "Equivalent package, not a direct port. Generates OpenAPI 3.1 docs with a browsable /docs/api page.",
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-openapi (a Scramble port) generates OpenAPI 3.1 docs with a browsable /docs/api page, but not from swagger-php annotations or with Swagger UI.",
             "alternatives": [
+                {
+                    "name": "laravel-openapi",
+                    "url": "https://github.com/rivervo/laravel-openapi"
+                },
                 {
                     "name": "laravel-docs",
                     "url": "https://github.com/RanaMoizHaider/laravel-docs"

@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/casbin/casbin/v3",
-            "url": "https://github.com/apache/casbin",
-            "notes": "Equivalent, not a Laravel package. Casbin handles roles and permissions; storing them in your database needs one of its adapters."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/casbin/casbin/v3` is a general-purpose library, not a Laravel package. Casbin handles roles and permissions; storing them in your database needs one of its adapters.",
+            "alternatives": [
+                {
+                    "name": "github.com/casbin/casbin/v3",
+                    "url": "https://github.com/apache/casbin"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

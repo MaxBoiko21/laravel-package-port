@@ -10,10 +10,13 @@
             "notes": "No Go equivalent yet."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-tenancy",
-            "url": "https://github.com/rivervo/laravel-tenancy",
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-tenancy covers multi-database tenancy with tenant identification and database creation and migration, but not the cache, filesystem, queue and Redis bootstrappers, single-database tenancy or resource syncing.",
             "alternatives": [
+                {
+                    "name": "laravel-tenancy",
+                    "url": "https://github.com/rivervo/laravel-tenancy"
+                },
                 {
                     "name": "tenancy-laravel-rust",
                     "url": "https://github.com/sitefinitysteve/tenancy-laravel-rust"

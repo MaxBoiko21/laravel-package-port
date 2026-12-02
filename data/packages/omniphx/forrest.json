@@ -6,17 +6,23 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/k-capehart/go-salesforce/v3",
-            "url": "https://github.com/k-capehart/go-salesforce",
-            "notes": "Equivalent, not a Laravel package. A young community SDK for Salesforce's REST APIs."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/k-capehart/go-salesforce/v3` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "alternatives": [
+                {
+                    "name": "github.com/k-capehart/go-salesforce/v3",
+                    "url": "https://github.com/k-capehart/go-salesforce"
+                }
+            ]
         },
         "rust": {
-            "status": "ported",
-            "name": "salesforce_core",
-            "url": "https://github.com/connve/salesforce-rs",
-            "notes": "Equivalent, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `salesforce_core` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
             "alternatives": [
+                {
+                    "name": "salesforce_core",
+                    "url": "https://github.com/connve/salesforce-rs"
+                },
                 {
                     "name": "salesforce-client",
                     "url": "https://github.com/Alkaness/salesforce-client"

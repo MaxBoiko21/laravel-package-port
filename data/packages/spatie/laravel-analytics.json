@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "google.golang.org/api/analyticsdata/v1beta",
-            "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta",
-            "notes": "Equivalent, not a Laravel package. Google's generated client for the GA4 Data API."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `google.golang.org/api/analyticsdata/v1beta` is a general-purpose library, not a Laravel package. Google's generated client for the GA4 Data API.",
+            "alternatives": [
+                {
+                    "name": "google.golang.org/api/analyticsdata/v1beta",
+                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/ledongthuc/pdf",
-            "url": "https://github.com/ledongthuc/pdf",
-            "notes": "Equivalent, not a Laravel package. Extracts plain text in pure Go, without the pdftotext binary."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/ledongthuc/pdf` is a general-purpose library, not a Laravel package. Extracts plain text in pure Go, without the pdftotext binary.",
+            "alternatives": [
+                {
+                    "name": "github.com/ledongthuc/pdf",
+                    "url": "https://github.com/ledongthuc/pdf"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

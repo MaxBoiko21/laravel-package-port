@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/yuin/goldmark/v2",
-            "url": "https://github.com/yuin/goldmark",
-            "notes": "Equivalent, not a Laravel package. A CommonMark parser with extensions."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/yuin/goldmark/v2` is a general-purpose library, not a Laravel package. A CommonMark parser with extensions.",
+            "alternatives": [
+                {
+                    "name": "github.com/yuin/goldmark/v2",
+                    "url": "https://github.com/yuin/goldmark"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

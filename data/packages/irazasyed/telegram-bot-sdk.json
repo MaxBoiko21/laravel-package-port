@@ -6,11 +6,13 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/go-telegram/bot",
-            "url": "https://github.com/go-telegram/bot",
-            "notes": "Equivalent, not a Laravel package. A Telegram Bot API client with webhook support.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/go-telegram/bot` is a general-purpose library, not a Laravel package. A Telegram Bot API client with webhook support.",
             "alternatives": [
+                {
+                    "name": "github.com/go-telegram/bot",
+                    "url": "https://github.com/go-telegram/bot"
+                },
                 {
                     "name": "github.com/mymmrac/telego",
                     "url": "https://github.com/mymmrac/telego"
@@ -18,11 +20,13 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "teloxide",
-            "url": "https://github.com/teloxide/teloxide",
-            "notes": "Equivalent, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
             "alternatives": [
+                {
+                    "name": "teloxide",
+                    "url": "https://github.com/teloxide/teloxide"
+                },
                 {
                     "name": "frankenstein",
                     "url": "https://github.com/ayrat555/frankenstein"

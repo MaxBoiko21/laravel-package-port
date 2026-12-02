@@ -12,9 +12,14 @@
             "notes": "Handlers bind and validate request bodies into typed structs (`r.Validate`), and structs serialize to JSON and Inertia props. TypeScript generation isn't included."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-data",
-            "url": "https://github.com/rivervo/laravel-data"
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-data covers data objects with lazy properties, partial includes, name mapping and wrapped collections, but not casts, transformers, validation inference, paginated collections or TypeScript generation.",
+            "alternatives": [
+                {
+                    "name": "laravel-data",
+                    "url": "https://github.com/rivervo/laravel-data"
+                }
+            ]
         }
     }
 }

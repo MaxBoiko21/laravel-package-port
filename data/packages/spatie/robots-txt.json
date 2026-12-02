@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/temoto/robotstxt",
-            "url": "https://github.com/temoto/robotstxt",
-            "notes": "Equivalent, not a Laravel package. Parses robots.txt files; it doesn't read robots meta tags or headers."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/temoto/robotstxt` is a general-purpose library, not a Laravel package. Parses robots.txt files; it doesn't read robots meta tags or headers.",
+            "alternatives": [
+                {
+                    "name": "github.com/temoto/robotstxt",
+                    "url": "https://github.com/temoto/robotstxt"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

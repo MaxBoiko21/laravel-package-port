@@ -55,7 +55,17 @@ If a package has several ports, make the original author's port (or the most com
 }
 ```
 
-If a package isn't a direct port but covers the same need (e.g. a different QR code library), still mark it `ported` and say so in `notes`.
+Be picky about the main entry. It should be the original author's port, or a port that covers the vast majority (roughly 75% or more) of the package's features, including its Laravel integration. A package that is only similar, covers part of the package (one provider, one country, no Laravel integration), ports a different package, or is a general-purpose library goes under `alternatives` instead, even when there is no main entry. Keep the status as `needs-port` (or `built-in` / `not-applicable`) and explain the gap in `notes`:
+
+```json
+"go": {
+    "status": "needs-port",
+    "notes": "No Laravel port yet. `github.com/yeqown/go-qrcode/v2` is a general-purpose library, not a Laravel package.",
+    "alternatives": [
+        { "name": "github.com/yeqown/go-qrcode/v2", "url": "https://github.com/yeqown/go-qrcode" }
+    ]
+}
+```
 
 ## Adding a package
 

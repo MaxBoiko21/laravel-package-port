@@ -6,11 +6,13 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/davidbyttow/govips/v2",
-            "url": "https://github.com/davidbyttow/govips",
-            "notes": "Equivalent, not a Laravel package. Fast image processing through libvips, which must be installed.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/davidbyttow/govips/v2` is a general-purpose library, not a Laravel package. Fast image processing through libvips, which must be installed.",
             "alternatives": [
+                {
+                    "name": "github.com/davidbyttow/govips/v2",
+                    "url": "https://github.com/davidbyttow/govips"
+                },
                 {
                     "name": "github.com/h2non/bimg",
                     "url": "https://github.com/h2non/bimg"

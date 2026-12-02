@@ -10,10 +10,14 @@
             "notes": "New apps' agent skills put reusable actions in plain functions in `actions/`, which a handler, job, listener or command can call directly."
         },
         "rust": {
-            "status": "ported",
-            "name": "laractions",
-            "url": "https://github.com/edulazaro/laractions-rust",
-            "notes": "Equivalent package, not a direct port."
+            "status": "needs-port",
+            "notes": "No direct port yet. laractions covers sync and queued actions with validation, but actions can't run as controllers, listeners or commands.",
+            "alternatives": [
+                {
+                    "name": "laractions",
+                    "url": "https://github.com/edulazaro/laractions-rust"
+                }
+            ]
         }
     }
 }

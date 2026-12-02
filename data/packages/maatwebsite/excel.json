@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/xuri/excelize/v2",
-            "url": "https://github.com/qax-os/excelize",
-            "notes": "Equivalent, not a Laravel package. Reads and writes Excel files; exporting queries or queuing exports is up to you."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/xuri/excelize/v2` is a general-purpose library, not a Laravel package. Reads and writes Excel files; exporting queries or queuing exports is up to you.",
+            "alternatives": [
+                {
+                    "name": "github.com/xuri/excelize/v2",
+                    "url": "https://github.com/qax-os/excelize"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

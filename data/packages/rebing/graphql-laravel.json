@@ -6,11 +6,13 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/99designs/gqlgen",
-            "url": "https://github.com/99designs/gqlgen",
-            "notes": "Equivalent, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/99designs/gqlgen` is a general-purpose library, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you.",
             "alternatives": [
+                {
+                    "name": "github.com/99designs/gqlgen",
+                    "url": "https://github.com/99designs/gqlgen"
+                },
                 {
                     "name": "github.com/graph-gophers/graphql-go",
                     "url": "https://github.com/graph-gophers/graphql-go"
@@ -18,11 +20,13 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "async-graphql",
-            "url": "https://github.com/async-graphql/async-graphql",
-            "notes": "Equivalent, not a Laravel package. Handlers accept Axum extractors, so `async-graphql-axum` works in a regular handler; wiring up auth and policies is up to you.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `async-graphql` is a general-purpose library, not a Laravel package. Handlers accept Axum extractors, so `async-graphql-axum` works in a regular handler; wiring up auth and policies is up to you.",
             "alternatives": [
+                {
+                    "name": "async-graphql",
+                    "url": "https://github.com/async-graphql/async-graphql"
+                },
                 {
                     "name": "juniper",
                     "url": "https://github.com/graphql-rust/juniper"

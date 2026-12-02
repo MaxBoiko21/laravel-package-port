@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/AfterShip/email-verifier",
-            "url": "https://github.com/AfterShip/email-verifier",
-            "notes": "Equivalent, not a Laravel package. Its `IsDisposable` check keeps an updatable list of disposable domains; wrap it in a custom validation rule."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/AfterShip/email-verifier` is a general-purpose library, not a Laravel package. Its `IsDisposable` check keeps an updatable list of disposable domains; wrap it in a custom validation rule.",
+            "alternatives": [
+                {
+                    "name": "github.com/AfterShip/email-verifier",
+                    "url": "https://github.com/AfterShip/email-verifier"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

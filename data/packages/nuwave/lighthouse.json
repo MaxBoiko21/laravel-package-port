@@ -16,10 +16,14 @@
             ]
         },
         "rust": {
-            "status": "in-progress",
-            "name": "laravel-rust-graphql",
-            "url": "https://crates.io/crates/laravel-rust-graphql",
-            "notes": "Early (0.0.1) and its GitHub repo is gone. `async-graphql` works for code-first schemas, but nothing offers Lighthouse-style SDL-first schemas with Laravel directives yet."
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-rust-graphql (0.0.1) is an early stub whose repo is gone, and `async-graphql` works for code-first schemas, but nothing offers Lighthouse-style SDL-first schemas with Laravel directives.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-graphql",
+                    "url": "https://crates.io/crates/laravel-rust-graphql"
+                }
+            ]
         }
     }
 }

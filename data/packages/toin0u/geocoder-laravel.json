@@ -6,16 +6,24 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/codingsince1985/geo-golang",
-            "url": "https://github.com/codingsince1985/geo-golang",
-            "notes": "Equivalent, not a Laravel package. Geocoding and reverse geocoding across many providers."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/codingsince1985/geo-golang` is a general-purpose library, not a Laravel package. Geocoding and reverse geocoding across many providers.",
+            "alternatives": [
+                {
+                    "name": "github.com/codingsince1985/geo-golang",
+                    "url": "https://github.com/codingsince1985/geo-golang"
+                }
+            ]
         },
         "rust": {
-            "status": "ported",
-            "name": "geocoder-for-laravel-rust",
-            "url": "https://github.com/swissrust/geocoder-for-laravel-rust",
-            "notes": "Equivalent package, not a direct port. Uses OpenStreetMap's Nominatim only."
+            "status": "needs-port",
+            "notes": "No direct port yet. geocoder-for-laravel-rust geocodes with OpenStreetMap's Nominatim only, with caching and a rate-limit queue, but not other providers or chaining.",
+            "alternatives": [
+                {
+                    "name": "geocoder-for-laravel-rust",
+                    "url": "https://github.com/swissrust/geocoder-for-laravel-rust"
+                }
+            ]
         }
     }
 }

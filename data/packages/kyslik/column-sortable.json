@@ -10,11 +10,13 @@
             "notes": "No Go equivalent yet. `OrderBy` takes a column, but allowlisting `?sort=` and building sortable headers is up to you."
         },
         "rust": {
-            "status": "ported",
-            "name": "spatie-laravel-query-builder",
-            "url": "https://github.com/spatie/laravel-query-builder-rust",
-            "notes": "Equivalent package, not a direct port: allowlisted sorting from `?sort=` covers the query side. The Blade `@sortablelink` helper has no counterpart, so build sortable headers in your MiniJinja template or React component.",
+            "status": "needs-port",
+            "notes": "No direct port yet. spatie-laravel-query-builder handles allowlisted `?sort=` sorting, but has no `@sortablelink` helper or sort icons.",
             "alternatives": [
+                {
+                    "name": "spatie-laravel-query-builder",
+                    "url": "https://github.com/spatie/laravel-query-builder-rust"
+                },
                 {
                     "name": "laravel-query-builder",
                     "url": "https://github.com/rivervo/laravel-query-builder"

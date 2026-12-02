@@ -10,11 +10,13 @@
             "notes": "No Go equivalent yet. Model events are built in, so changes can be recorded by hand."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-auditing",
-            "url": "https://github.com/rivervo/laravel-auditing",
-            "notes": "Equivalent package, not a direct port. Records old and new values when models change.",
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-auditing ports owen-it/laravel-auditing, which also records old and new values when models change, but not Revisionable's `revisionHistory` API or field formatting.",
             "alternatives": [
+                {
+                    "name": "laravel-auditing",
+                    "url": "https://github.com/rivervo/laravel-auditing"
+                },
                 {
                     "name": "spatie-laravel-activitylog",
                     "url": "https://github.com/spatie/laravel-activitylog-rust"

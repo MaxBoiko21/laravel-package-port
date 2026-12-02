@@ -10,9 +10,14 @@
             "notes": "No Go equivalent yet."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-datatables",
-            "url": "https://github.com/rivervo/laravel-datatables"
+            "status": "needs-port",
+            "notes": "No complete port yet. laravel-datatables handles DataTables server-side search, sort and paging for queries, models and collections, but not relationship columns, Blade column templates or Scout search.",
+            "alternatives": [
+                {
+                    "name": "laravel-datatables",
+                    "url": "https://github.com/rivervo/laravel-datatables"
+                }
+            ]
         }
     }
 }

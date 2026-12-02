@@ -6,11 +6,13 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/boombuler/barcode",
-            "url": "https://github.com/boombuler/barcode",
-            "notes": "Equivalent, not a Laravel package.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/boombuler/barcode` is a general-purpose library, not a Laravel package.",
             "alternatives": [
+                {
+                    "name": "github.com/boombuler/barcode",
+                    "url": "https://github.com/boombuler/barcode"
+                },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/barcode",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/barcode"
@@ -18,10 +20,14 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-barcode",
-            "url": "https://github.com/ozkanozcan/laravel-barcode-rust",
-            "notes": "Equivalent package, not a direct port."
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-barcode covers common 1D barcodes (Code 128/39/93, EAN, UPC-A, ITF, Codabar) as SVG and PNG, but not 2D codes (QR, PDF417, DataMatrix) or many of milon's other 1D types.",
+            "alternatives": [
+                {
+                    "name": "laravel-barcode",
+                    "url": "https://github.com/ozkanozcan/laravel-barcode-rust"
+                }
+            ]
         }
     }
 }
