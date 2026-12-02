@@ -12,8 +12,10 @@
             "notes": "Equivalent, not a Laravel package. Geocoding and reverse geocoding across many providers."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "georust's `geocoding` crate supports a few providers but hasn't had a release since 2022, and nothing integrates it with Laravel for Rust."
+            "status": "ported",
+            "name": "geocoder-for-laravel-rust",
+            "url": "https://github.com/swissrust/geocoder-for-laravel-rust",
+            "notes": "Equivalent package, not a direct port. Uses OpenStreetMap's Nominatim only."
         }
     }
 }

@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `str.Slug` makes slugs, but nothing generates unique slugs on models automatically."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
+            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
         },
         "rust": {
             "status": "ported",

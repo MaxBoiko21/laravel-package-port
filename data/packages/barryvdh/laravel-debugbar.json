@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No debug toolbar yet. Tracing exports requests, queries and cache calls over OpenTelemetry, which you can browse in Jaeger."
+            "status": "ported",
+            "name": "github.com/barryvdh/go-laravel-debugbar",
+            "url": "https://github.com/barryvdh/go-laravel-debugbar",
+            "notes": "By the original author, using the same PHP Debug Bar frontend."
         },
         "rust": {
             "status": "ported",
@@ -17,6 +19,10 @@
                 {
                     "name": "laravel-rust-debugbar",
                     "url": "https://github.com/eznix86/laravel-rust-debugbar"
+                },
+                {
+                    "name": "debugbar-for-laravel-rust",
+                    "url": "https://github.com/swissrust/debugbar-for-laravel-rust"
                 }
             ]
         }

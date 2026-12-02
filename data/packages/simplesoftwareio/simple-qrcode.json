@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/yeqown/go-qrcode/v2",
             "url": "https://github.com/yeqown/go-qrcode",
-            "notes": "Equivalent, not a Laravel package."
+            "notes": "Equivalent, not a Laravel package.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/qrcode"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

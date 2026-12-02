@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No reCAPTCHA package yet. Verifying a token is one POST with the built-in HTTP client."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha",
+            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
         },
         "rust": {
             "status": "ported",

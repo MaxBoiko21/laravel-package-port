@@ -19,8 +19,14 @@
     },
     "rust": {
       "status": "ported",
-      "name": "laravel-csp",
-      "url": "https://github.com/rivervo/laravel-csp"
+      "name": "spatie-laravel-csp",
+      "url": "https://github.com/spatie/laravel-csp-rust",
+      "alternatives": [
+        {
+          "name": "laravel-csp",
+          "url": "https://github.com/rivervo/laravel-csp"
+        }
+      ]
     }
   }
 }

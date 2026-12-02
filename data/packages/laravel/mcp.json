@@ -20,7 +20,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-mcp",
-            "url": "https://github.com/rivervo/laravel-mcp"
+            "url": "https://github.com/rivervo/laravel-mcp",
+            "alternatives": [
+                {
+                    "name": "mcp-for-laravel-rust",
+                    "url": "https://github.com/swissrust/mcp-for-laravel-rust"
+                }
+            ]
         }
     }
 }

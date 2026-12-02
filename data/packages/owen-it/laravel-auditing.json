@@ -12,7 +12,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-auditing",
-            "url": "https://github.com/rivervo/laravel-auditing"
+            "url": "https://github.com/rivervo/laravel-auditing",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-auto-audit",
+                    "url": "https://github.com/mudhairless/laravel-rust-auto-audit"
+                }
+            ]
         }
     }
 }

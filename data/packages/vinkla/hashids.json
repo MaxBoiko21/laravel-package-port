@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No maintained Go Hashids library. `speps/go-hashids` hasn't changed since 2022, and Sqids (`sqids-go`) makes different IDs."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/hashids",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/hashids",
+            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
         },
         "rust": {
             "status": "ported",

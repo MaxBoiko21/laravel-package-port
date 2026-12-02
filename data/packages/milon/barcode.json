@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/boombuler/barcode",
             "url": "https://github.com/boombuler/barcode",
-            "notes": "Equivalent, not a Laravel package."
+            "notes": "Equivalent, not a Laravel package.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/barcode",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/barcode"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

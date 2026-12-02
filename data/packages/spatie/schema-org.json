@@ -12,7 +12,13 @@
         "rust": {
             "status": "ported",
             "name": "spatie-schema-org",
-            "url": "https://github.com/spatie/schema-org-rust"
+            "url": "https://github.com/spatie/schema-org-rust",
+            "alternatives": [
+                {
+                    "name": "json-ld-for-laravel-rust",
+                    "url": "https://github.com/swissrust/json-ld-for-laravel-rust"
+                }
+            ]
         }
     }
 }

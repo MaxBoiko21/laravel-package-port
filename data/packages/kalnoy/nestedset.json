@@ -10,8 +10,9 @@
             "notes": "No Go equivalent yet. Trees can be stored with a parent ID and queried with raw SQL, but nothing manages nested-set columns."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Rust equivalent yet. Trees can be stored with a parent ID and queried with raw SQL (`db::raw!`), but nothing manages nested-set columns."
+            "status": "ported",
+            "name": "laravel-nestedset",
+            "url": "https://github.com/axvilab/laravel-nestedset-rs"
         }
     }
 }

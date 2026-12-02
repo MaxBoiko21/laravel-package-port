@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/rickar/cal/v2",
             "url": "https://github.com/rickar/cal",
-            "notes": "Equivalent, not a Laravel package. Holiday calendars for many countries."
+            "notes": "Equivalent, not a Laravel package. Holiday calendars for many countries.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/holidays",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/holidays"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

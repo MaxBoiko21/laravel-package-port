@@ -18,7 +18,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-notification-channels",
-            "url": "https://github.com/rivervo/laravel-notification-channels"
+            "url": "https://github.com/rivervo/laravel-notification-channels",
+            "alternatives": [
+                {
+                    "name": "laravel-webpush-channel",
+                    "url": "https://github.com/sanlilab/laravel-rust-channels/tree/main/crates/laravel-webpush-channel"
+                }
+            ]
         }
     }
 }

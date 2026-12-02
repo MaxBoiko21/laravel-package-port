@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/microcosm-cc/bluemonday",
             "url": "https://github.com/microcosm-cc/bluemonday",
-            "notes": "Equivalent, not a Laravel package. An allowlist HTML sanitizer."
+            "notes": "Equivalent, not a Laravel package. An allowlist HTML sanitizer.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/purifier",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/purifier"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
