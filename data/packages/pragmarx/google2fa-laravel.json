@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/pquerna/otp` is a general-purpose library, not a Laravel package. Generates and checks TOTP codes and provisioning URLs.",
+            "status": "ported",
+            "name": "laravel-google2fa-go",
+            "url": "https://github.com/orhan17/laravel-google2fa-go",
             "alternatives": [
                 {
                     "name": "github.com/pquerna/otp",

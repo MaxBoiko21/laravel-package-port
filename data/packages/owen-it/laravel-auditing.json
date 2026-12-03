@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Model events are built in, so changes can be recorded by hand."
+            "status": "ported",
+            "name": "laravel-auditing-go",
+            "url": "https://github.com/orhan17/laravel-auditing-go"
         },
         "rust": {
             "status": "ported",

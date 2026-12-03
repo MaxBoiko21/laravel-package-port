@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "`auth.Login` can switch the logged-in user, but nothing remembers the original user or switches back."
+            "status": "ported",
+            "name": "laravel-impersonate-go",
+            "url": "https://github.com/orhan17/laravel-impersonate-go"
         },
         "rust": {
             "status": "ported",
