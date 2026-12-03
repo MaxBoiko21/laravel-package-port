@@ -14,7 +14,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-sanctum",
-            "url": "https://github.com/rivervo/laravel-sanctum"
+            "url": "https://github.com/rivervo/laravel-sanctum",
+            "alternatives": [
+                {
+                    "name": "laravel-api-tokens",
+                    "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-api-tokens"
+                }
+            ]
         }
     }
 }

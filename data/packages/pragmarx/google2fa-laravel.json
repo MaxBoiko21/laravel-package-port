@@ -23,6 +23,10 @@
                 {
                     "name": "laravel-two-factor-rust",
                     "url": "https://github.com/mischasigtermans/laravel-two-factor-rust"
+                },
+                {
+                    "name": "laravel-two-factor",
+                    "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-two-factor"
                 }
             ]
         }
