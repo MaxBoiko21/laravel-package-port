@@ -20,7 +20,13 @@
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-markdown",
-            "url": "https://github.com/spatie/laravel-markdown-rust"
+            "url": "https://github.com/spatie/laravel-markdown-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-markdown",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-markdown"
+                }
+            ]
         }
     }
 }

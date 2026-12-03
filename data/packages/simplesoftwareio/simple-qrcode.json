@@ -23,7 +23,13 @@
             "status": "ported",
             "name": "laravel-qrcode",
             "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
-            "notes": "Equivalent package, not a direct port."
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "linkxtr-qrcode",
+                    "url": "https://github.com/Linkxtr/linkxtr-qrcode"
+                }
+            ]
         }
     }
 }

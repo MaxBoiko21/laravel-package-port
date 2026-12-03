@@ -29,6 +29,10 @@
         {
           "name": "laravel-csp",
           "url": "https://github.com/rivervo/laravel-csp"
+        },
+        {
+          "name": "laravel-rust-security-headers",
+          "url": "https://github.com/jeffersongoncalves/laravel-rust-security-headers"
         }
       ]
     }

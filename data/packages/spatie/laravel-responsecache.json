@@ -19,6 +19,10 @@
                 {
                     "name": "laravel-responsecache",
                     "url": "https://github.com/rivervo/laravel-responsecache"
+                },
+                {
+                    "name": "laravel-rust-page-cache",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-page-cache"
                 }
             ]
         }

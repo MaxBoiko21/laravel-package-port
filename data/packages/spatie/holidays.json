@@ -33,6 +33,10 @@
                 {
                     "name": "laravel-holidays",
                     "url": "https://github.com/ozkanozcan/laravel-holidays-rust"
+                },
+                {
+                    "name": "laravel-rust-brazil-holidays",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays"
                 }
             ]
         }

@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "`spatie-laravel-mailcoach-sdk` covers Mailcoach's API, but nothing wraps Mailchimp, MailerLite and Brevo behind one newsletter API."
+            "notes": "`spatie-laravel-mailcoach-sdk` covers Mailcoach's API, but nothing wraps Mailchimp, MailerLite and Brevo behind one newsletter API. `laravel-rust-mailchimp` is a Mailchimp-only API client.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-mailchimp",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-mailchimp"
+                }
+            ]
         }
     }
 }
