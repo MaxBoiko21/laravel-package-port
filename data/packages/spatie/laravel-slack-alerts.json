@@ -6,16 +6,30 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "Slack notifications can post to an incoming webhook with no bot token, and on-demand notifications send to a `slack.Route` without a model."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-slack-alerts-go",
+            "url": "https://github.com/spatie/laravel-slack-alerts-go",
+            "official": true,
+            "notes": "Spatie's own port. Laravel for Go's Slack notifications can also post to an incoming webhook.",
+            "alternatives": [
+                {
+                    "name": "laravel-go",
+                    "url": "https://github.com/laravel/go-framework"
+                }
+            ]
         },
         "rust": {
-            "status": "built-in",
-            "name": "laravel-rust",
-            "url": "https://github.com/laravel/rust-framework",
-            "notes": "Slack notifications can post to an incoming webhook with no bot token. There are no on-demand notifications, so route through a small notifiable struct, or just `client::post(webhook_url).json(...)`."
+            "status": "ported",
+            "name": "spatie-laravel-slack-alerts",
+            "url": "https://github.com/spatie/laravel-slack-alerts-rust",
+            "official": true,
+            "notes": "Spatie's own port. Laravel for Rust's Slack notifications can also post to an incoming webhook.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust",
+                    "url": "https://github.com/laravel/rust-framework"
+                }
+            ]
         }
     }
 }

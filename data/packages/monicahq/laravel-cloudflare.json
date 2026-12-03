@@ -10,8 +10,10 @@
             "notes": "Partly covered: `m.Proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Partly covered: `trust_proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."
+            "status": "ported",
+            "name": "laravel-cloudflare",
+            "url": "https://github.com/ozkanozcan/laravel-cloudflare-rust",
+            "notes": "Fetches and caches Cloudflare's IP ranges, reloads them on a schedule, and trusts them as proxies."
         }
     }
 }
