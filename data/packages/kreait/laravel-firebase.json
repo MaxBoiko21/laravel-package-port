@@ -16,8 +16,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-firebase covers Cloud Messaging and Auth with multiple projects, but not Realtime Database, Firestore, Storage or Remote Config.",
+            "status": "ported",
+            "name": "laravel-rust-firebase",
+            "url": "https://github.com/indiafirstlab/laravel-rust-firebase",
+            "notes": "Modelled on laravel-firebase: Auth, Cloud Messaging, Firestore, Realtime Database, Storage, Remote Config and App Check, with multiple projects.",
             "alternatives": [
                 {
                     "name": "laravel-firebase",
