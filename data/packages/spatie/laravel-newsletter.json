@@ -6,12 +6,18 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-newsletter-go",
+            "url": "https://github.com/spatie/laravel-newsletter-go",
+            "official": true,
+            "notes": "Mailcoach, Mailchimp, MailerLite and Brevo drivers."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "`spatie-laravel-mailcoach-sdk` covers Mailcoach's API, but nothing wraps Mailchimp, MailerLite and Brevo behind one newsletter API. `laravel-rust-mailchimp` is a Mailchimp-only API client. `laravel-mailing-list` is a self-hosted mailing list that can also manage Mailchimp lists; equivalent package, not a direct port.",
+            "status": "ported",
+            "name": "spatie-laravel-newsletter",
+            "url": "https://github.com/spatie/laravel-newsletter-rust",
+            "official": true,
+            "notes": "Mailcoach, Mailchimp, MailerLite and Brevo drivers.",
             "alternatives": [
                 {
                     "name": "laravel-rust-mailchimp",

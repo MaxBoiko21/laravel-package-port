@@ -20,7 +20,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-jwt-auth",
-            "url": "https://github.com/rivervo/laravel-jwt-auth"
+            "url": "https://github.com/rivervo/laravel-jwt-auth",
+            "alternatives": [
+                {
+                    "name": "jwt-laravel-rust",
+                    "url": "https://github.com/yusufalper/jwt-laravel-rust"
+                }
+            ]
         }
     }
 }

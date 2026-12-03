@@ -21,7 +21,13 @@
             "status": "ported",
             "name": "laravel-jwt-auth",
             "url": "https://github.com/rivervo/laravel-jwt-auth",
-            "notes": "Port of tymon/jwt-auth, which this package forks."
+            "notes": "Port of tymon/jwt-auth, which this package forks.",
+            "alternatives": [
+                {
+                    "name": "jwt-laravel-rust",
+                    "url": "https://github.com/yusufalper/jwt-laravel-rust"
+                }
+            ]
         }
     }
 }
