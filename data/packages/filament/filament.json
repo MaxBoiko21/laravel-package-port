@@ -7,11 +7,17 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No admin panel for Laravel for Go yet."
+            "notes": "No direct port yet. Tabletop is an early-alpha admin panel builder with pages, tables, forms, actions and a media library, rendered in React; it has its own API and doesn't port Filament's.",
+            "alternatives": [
+                {
+                    "name": "Tabletop",
+                    "url": "https://github.com/DiVotek/tbtop/tree/go/packages/go"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No direct port yet. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins.",
+            "notes": "No direct port yet. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins. Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's.",
             "alternatives": [
                 {
                     "name": "laravel-rust-admin",
@@ -20,6 +26,10 @@
                 {
                     "name": "halogen",
                     "url": "https://github.com/halogenhq/halogen"
+                },
+                {
+                    "name": "Tabletop",
+                    "url": "https://github.com/DiVotek/tbtop/tree/rust/packages/rust"
                 }
             ]
         }
