@@ -29,6 +29,10 @@
                 {
                     "name": "laravel-permission",
                     "url": "https://github.com/rivervo/laravel-permission"
+                },
+                {
+                    "name": "laravel-permission-role-rust",
+                    "url": "https://github.com/seragasantri/laravel-permission-role-rust"
                 }
             ]
         }
