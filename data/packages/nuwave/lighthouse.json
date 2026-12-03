@@ -16,8 +16,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-rust-graphql (0.0.1) is an early stub whose repo is gone, and `async-graphql` works for code-first schemas, but nothing offers Lighthouse-style SDL-first schemas with Laravel directives.",
+            "status": "in-progress",
+            "name": "laravel-lighthouse",
+            "url": "https://github.com/ozkanozcan/laravel-lighthouse-rust",
+            "notes": "Community port of the SDL-first server with Lighthouse directive names. 58 of 98 directives so far; no subscriptions, file uploads, polymorphic relations or soft deletes yet.",
             "alternatives": [
                 {
                     "name": "laravel-rust-graphql",
