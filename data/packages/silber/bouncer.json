@@ -7,8 +7,16 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/casbin/casbin/v3` is a general-purpose library, not a Laravel package. Casbin handles roles and permissions; storing them in your database needs one of its adapters.",
+            "notes": "No direct port yet. github.com/spatie/laravel-permission-go covers roles and permissions, but not Bouncer's model-level abilities, ownership or forbidden abilities.",
             "alternatives": [
+                {
+                    "name": "github.com/spatie/laravel-permission-go",
+                    "url": "https://github.com/spatie/laravel-permission-go"
+                },
+                {
+                    "name": "github.com/kirchDev/laravel-go-pbac",
+                    "url": "https://github.com/kirchDev/laravel-go-pbac"
+                },
                 {
                     "name": "github.com/casbin/casbin/v3",
                     "url": "https://github.com/apache/casbin"

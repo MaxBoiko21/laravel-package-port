@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Laravel for Go has no translator built in. A `db.JSON` column can hold a map of translations, but nothing picks the current locale's value for you."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-translatable-go",
+            "url": "https://github.com/spatie/laravel-translatable-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

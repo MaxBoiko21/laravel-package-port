@@ -6,10 +6,16 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "`urls.SignedRoute` and `urls.TemporarySignedRoute` sign route URLs, and the `ValidateSignature` middleware rejects tampered or expired ones."
+            "status": "ported",
+            "name": "github.com/spatie/url-signer-go",
+            "url": "https://github.com/spatie/url-signer-go",
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "laravel-go",
+                    "url": "https://github.com/laravel/go-framework"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

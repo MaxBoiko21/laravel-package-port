@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/chromedp/chromedp` is a general-purpose library, not a Laravel package. Drives headless Chrome to take screenshots and print PDFs.",
+            "status": "ported",
+            "name": "github.com/spatie/browsershot-go",
+            "url": "https://github.com/spatie/browsershot-go",
+            "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",

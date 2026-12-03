@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "Go's standard library covers this with `os.MkdirTemp` and `os.RemoveAll`."
+            "status": "ported",
+            "name": "github.com/spatie/temporary-directory-go",
+            "url": "https://github.com/spatie/temporary-directory-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

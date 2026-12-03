@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. The query builder and `r.Query` cover the pieces, but nothing builds allowlisted filters, sorts and includes from the request."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-query-builder-go",
+            "url": "https://github.com/spatie/laravel-query-builder-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. The `process` package can run jpegoptim, optipng and friends yourself."
+            "status": "ported",
+            "name": "github.com/spatie/image-optimizer-go",
+            "url": "https://github.com/spatie/image-optimizer-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

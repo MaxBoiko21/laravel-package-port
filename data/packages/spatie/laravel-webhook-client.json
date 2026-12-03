@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Standard handlers and queues are built in, but nothing verifies, stores and processes webhook calls for you."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-webhook-client-go",
+            "url": "https://github.com/spatie/laravel-webhook-client-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

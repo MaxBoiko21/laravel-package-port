@@ -7,9 +7,15 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/redirects",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/redirects",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
+            "name": "github.com/spatie/laravel-missing-page-redirector-go",
+            "url": "https://github.com/spatie/laravel-missing-page-redirector-go",
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/redirects",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/redirects"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. colly can crawl a site, and the `search` package indexes models, but nothing ties them together."
+            "status": "in-progress",
+            "name": "github.com/spatie/laravel-site-search-go",
+            "url": "https://github.com/spatie/laravel-site-search-go",
+            "notes": "Spatie's official Go port. Only the package skeleton so far."
         },
         "rust": {
             "status": "ported",

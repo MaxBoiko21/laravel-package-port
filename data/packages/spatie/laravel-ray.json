@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No maintained Ray client for Go. `octoper/go-ray` hasn't changed since 2022."
+            "status": "ported",
+            "name": "github.com/spatie/ray-go",
+            "url": "https://github.com/spatie/ray-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

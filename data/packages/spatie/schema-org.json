@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `head/jsonld` has types for Article, Product, Organization and a few more, but not the full schema.org vocabulary."
+            "status": "ported",
+            "name": "github.com/spatie/schema-org-go",
+            "url": "https://github.com/spatie/schema-org-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

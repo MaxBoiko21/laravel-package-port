@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/casbin/casbin/v3` is a general-purpose library, not a Laravel package. Casbin handles roles and permissions; storing them in your database needs one of its adapters.",
+            "status": "ported",
+            "name": "github.com/spatie/laravel-permission-go",
+            "url": "https://github.com/spatie/laravel-permission-go",
+            "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/casbin/casbin/v3",

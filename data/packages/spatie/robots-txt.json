@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/temoto/robotstxt` is a general-purpose library, not a Laravel package. Parses robots.txt files; it doesn't read robots meta tags or headers.",
+            "status": "ported",
+            "name": "github.com/spatie/robots-txt-go",
+            "url": "https://github.com/spatie/robots-txt-go",
+            "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/temoto/robotstxt",

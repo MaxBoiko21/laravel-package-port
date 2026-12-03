@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/ledongthuc/pdf` is a general-purpose library, not a Laravel package. Extracts plain text in pure Go, without the pdftotext binary.",
+            "status": "ported",
+            "name": "github.com/spatie/pdf-to-text-go",
+            "url": "https://github.com/spatie/pdf-to-text-go",
+            "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/ledongthuc/pdf",

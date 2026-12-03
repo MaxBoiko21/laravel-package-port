@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No maintained Go feed generator; `gorilla/feeds` hasn't changed since 2024."
+            "status": "ported",
+            "name": "github.com/spatie/laravel-feed-go",
+            "url": "https://github.com/spatie/laravel-feed-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

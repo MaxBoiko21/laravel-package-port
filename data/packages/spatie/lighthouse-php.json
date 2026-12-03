@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/spatie/lighthouse-go",
+            "url": "https://github.com/spatie/lighthouse-go",
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",

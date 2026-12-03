@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/rickar/cal/v2` is a general-purpose library, not a Laravel package. Holiday calendars for many countries.",
+            "status": "ported",
+            "name": "github.com/spatie/holidays-go",
+            "url": "https://github.com/spatie/holidays-go",
+            "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/rickar/cal/v2",
