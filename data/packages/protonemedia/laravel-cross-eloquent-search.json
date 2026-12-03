@@ -13,7 +13,13 @@
             "status": "ported",
             "name": "laravel-cross-model-search",
             "url": "https://github.com/protonemedia/laravel-rust-cross-model-search",
-            "notes": "Beta."
+            "notes": "Beta.",
+            "alternatives": [
+                {
+                    "name": "larasearch",
+                    "url": "https://github.com/edulazaro/larasearch-rust"
+                }
+            ]
         }
     }
 }

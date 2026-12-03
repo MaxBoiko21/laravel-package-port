@@ -23,6 +23,10 @@
                 {
                     "name": "oauth-provider-laravel",
                     "url": "https://github.com/DocSpring/oauth-provider-laravel-rs"
+                },
+                {
+                    "name": "laravel-passport",
+                    "url": "https://github.com/aproxtimedev/laravel-passport-rust"
                 }
             ]
         }

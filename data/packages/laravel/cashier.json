@@ -18,7 +18,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-cashier",
-            "url": "https://github.com/rivervo/laravel-cashier"
+            "url": "https://github.com/rivervo/laravel-cashier",
+            "alternatives": [
+                {
+                    "name": "stripe-for-laravel-rust",
+                    "url": "https://github.com/swissrust/stripe-for-laravel-rust"
+                }
+            ]
         }
     }
 }
