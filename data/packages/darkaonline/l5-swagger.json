@@ -7,11 +7,15 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/swaggo/swag` is a general-purpose library, not a Laravel package. Generates OpenAPI docs from comment annotations, much like swagger-php's; `http-swagger` serves the UI as a standard handler.",
+            "notes": "No direct port yet. laravel-go-openapi (a Scramble-style package) generates OpenAPI 3.1 docs from code with Swagger UI or Scalar, but not from annotations. `github.com/swaggo/swag` is a general-purpose library that generates docs from comment annotations; `http-swagger` serves the UI as a standard handler.",
             "alternatives": [
                 {
                     "name": "github.com/swaggo/swag",
                     "url": "https://github.com/swaggo/swag"
+                },
+                {
+                    "name": "laravel-go-openapi",
+                    "url": "https://github.com/webville-dev/laravel-go-openapi"
                 }
             ]
         },
