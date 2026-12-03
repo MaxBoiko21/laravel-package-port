@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/casbin/casbin/v3",
                     "url": "https://github.com/apache/casbin"
+                },
+                {
+                    "name": "github.com/Vitorpignataro/laravel-go-permission",
+                    "url": "https://github.com/Vitorpignataro/laravel-go-permission"
                 }
             ]
         },

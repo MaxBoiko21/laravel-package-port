@@ -24,6 +24,10 @@
                 {
                     "name": "laravel-localization",
                     "url": "https://github.com/RanaMoizHaider/laravel-localization"
+                },
+                {
+                    "name": "laralocale",
+                    "url": "https://github.com/edulazaro/laralocale-rust"
                 }
             ]
         }
