@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
                     "url": "https://github.com/sendgrid/sendgrid-go"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-sendgrid",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-sendgrid"
                 }
             ]
         },

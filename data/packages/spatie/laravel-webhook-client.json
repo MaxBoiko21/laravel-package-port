@@ -19,6 +19,10 @@
                 {
                     "name": "laravel-webhook-client",
                     "url": "https://github.com/rivervo/laravel-webhook-client"
+                },
+                {
+                    "name": "laravel-rust-webhook-signatures",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures"
                 }
             ]
         }
