@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/lighthouse-go",
             "url": "https://github.com/spatie/lighthouse-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-lighthouse",
-            "url": "https://github.com/spatie/lighthouse-rust"
+            "url": "https://github.com/spatie/lighthouse-rust",
+            "official": true
         }
     }
 }

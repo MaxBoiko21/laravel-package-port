@@ -199,11 +199,15 @@
                     <dl class="flex flex-col gap-2">
                         @foreach ($statuses as $status)
                             <div class="flex items-start gap-3">
-                                <dt class="w-28 shrink-0"><x-port-status :port="new App\Catalog\Port($status)" /></dt>
+                                <dt class="w-28 shrink-0"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset {{ $status->badgeClasses() }}">{{ $status->label() }}</span></dt>
                                 <dd>{{ $status->description() }}</dd>
                             </div>
                         @endforeach
                     </dl>
+                    <p>
+                        Ports and in-progress ports are either <strong class="font-semibold text-zinc-900 dark:text-zinc-100">Official</strong>, made by the package's original author,
+                        or <strong class="font-semibold text-zinc-900 dark:text-zinc-100">Community</strong>, made by someone else. Both count the same in the totals.
+                    </p>
                 </div>
 
                 <div class="flex flex-col gap-3">

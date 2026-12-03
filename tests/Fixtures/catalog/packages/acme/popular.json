@@ -8,8 +8,13 @@
             "status": "ported",
             "name": "popular-rs",
             "url": "https://github.com/acme/popular-rs",
+            "official": true,
             "alternatives": [{ "name": "popular-community", "url": "https://github.com/someone/popular-community" }]
         },
-        "go": { "status": "in-progress", "url": "https://github.com/acme/popular-go" }
+        "go": {
+            "status": "in-progress",
+            "url": "https://github.com/someone/popular-go",
+            "alternatives": [{ "name": "popular-go-sdk", "url": "https://github.com/acme/popular-go-sdk", "official": true }]
+        }
     }
 }

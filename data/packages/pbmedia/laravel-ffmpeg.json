@@ -13,6 +13,7 @@
             "status": "ported",
             "name": "laravel-ffmpeg",
             "url": "https://github.com/protonemedia/laravel-rust-ffmpeg",
+            "official": true,
             "notes": "Beta."
         }
     }

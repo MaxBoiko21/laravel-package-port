@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-suspicious-login-go",
             "url": "https://github.com/spatie/laravel-suspicious-login-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-suspicious-login",
-            "url": "https://github.com/spatie/laravel-suspicious-login-rust"
+            "url": "https://github.com/spatie/laravel-suspicious-login-rust",
+            "official": true
         }
     }
 }

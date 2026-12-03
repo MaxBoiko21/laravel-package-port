@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/calendar-links-go",
             "url": "https://github.com/spatie/calendar-links-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-calendar-links",
-            "url": "https://github.com/spatie/calendar-links-rust"
+            "url": "https://github.com/spatie/calendar-links-rust",
+            "official": true
         }
     }
 }

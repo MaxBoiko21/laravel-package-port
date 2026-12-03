@@ -16,8 +16,9 @@ Found (or built) a Rust or Go port of a package? Open its file in `data/packages
     "ports": {
         "rust": {
             "status": "ported",
-            "name": "laravel-permission-rs",
-            "url": "https://github.com/someone/laravel-permission-rs",
+            "name": "laravel-permission-rust",
+            "url": "https://github.com/spatie/laravel-permission-rust",
+            "official": true,
             "notes": "Roles and permissions; no wildcard permissions yet."
         },
         "go": {
@@ -29,6 +30,12 @@ Found (or built) a Rust or Go port of a package? Open its file in `data/packages
 ```
 
 Any language you leave out of `ports` shows as **Needs port**.
+
+### Official and community ports
+
+Set `"official": true` when the package's original author made the port: the same person or organization that owns the package's repository or Composer vendor (for example `spatie/laravel-csp-rust` for `spatie/laravel-csp`, or `barryvdh/go-laravel-debugbar` for `barryvdh/laravel-debugbar`). Leave it out for ports by anyone else, which the site labels as community ports (for example `rivervo/laravel-cashier`, a port of `laravel/cashier` that isn't by the Laravel team). Only `ported` and `in-progress` entries are labeled; both kinds count the same in every total.
+
+`official` works on entries under `alternatives` too.
 
 ### Statuses
 
@@ -42,13 +49,14 @@ Any language you leave out of `ports` shows as **Needs port**.
 
 ### More than one port
 
-If a package has several ports, make the original author's port (or the most complete one) the main entry and list the rest under `alternatives`:
+If a package has several ports, list the extras under `alternatives`. When the original author has a port, it is always the main entry, even if a community port is more complete. Otherwise, use the most complete port:
 
 ```json
 "rust": {
     "status": "ported",
     "name": "spatie-laravel-permission",
     "url": "https://github.com/spatie/laravel-permission-rust",
+    "official": true,
     "alternatives": [
         { "name": "laravel-permission", "url": "https://github.com/rivervo/laravel-permission" }
     ]

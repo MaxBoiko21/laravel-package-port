@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-og-image-go",
             "url": "https://github.com/spatie/laravel-og-image-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-og-image",
             "url": "https://github.com/spatie/laravel-og-image-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laracards",

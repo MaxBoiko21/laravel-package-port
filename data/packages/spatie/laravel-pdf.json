@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-pdf-go",
             "url": "https://github.com/spatie/laravel-pdf-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -21,6 +22,7 @@
             "status": "ported",
             "name": "spatie-laravel-pdf",
             "url": "https://github.com/spatie/laravel-pdf-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-pdf",

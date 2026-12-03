@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-permission-go",
             "url": "https://github.com/spatie/laravel-permission-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -25,6 +26,7 @@
             "status": "ported",
             "name": "spatie-laravel-permission",
             "url": "https://github.com/spatie/laravel-permission-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-permission",

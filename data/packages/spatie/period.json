@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/period-go",
             "url": "https://github.com/spatie/period-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-period",
-            "url": "https://github.com/spatie/period-rust"
+            "url": "https://github.com/spatie/period-rust",
+            "official": true
         }
     }
 }

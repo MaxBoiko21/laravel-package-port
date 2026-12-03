@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/holidays-go",
             "url": "https://github.com/spatie/holidays-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -29,6 +30,7 @@
             "status": "ported",
             "name": "spatie-holidays",
             "url": "https://github.com/spatie/holidays-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-holidays",

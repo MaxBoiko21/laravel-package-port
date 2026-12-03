@@ -41,9 +41,10 @@ enum PortStatus: string
     }
 
     /**
-     * Whether a port must link to where it lives.
+     * Whether a port exists or is being built. A port must link to where it lives,
+     * and is either official (by the package's original author) or community.
      */
-    public function requiresUrl(): bool
+    public function isPort(): bool
     {
         return in_array($this, [self::Ported, self::InProgress], true);
     }

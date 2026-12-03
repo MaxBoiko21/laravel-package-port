@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-responsecache-go",
             "url": "https://github.com/spatie/laravel-responsecache-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-responsecache",
             "url": "https://github.com/spatie/laravel-responsecache-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-responsecache",

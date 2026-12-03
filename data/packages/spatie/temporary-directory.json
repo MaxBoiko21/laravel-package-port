@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/temporary-directory-go",
             "url": "https://github.com/spatie/temporary-directory-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-temporary-directory",
-            "url": "https://github.com/spatie/temporary-directory-rust"
+            "url": "https://github.com/spatie/temporary-directory-rust",
+            "official": true
         }
     }
 }

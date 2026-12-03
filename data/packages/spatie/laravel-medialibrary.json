@@ -9,12 +9,14 @@
             "status": "in-progress",
             "name": "github.com/spatie/laravel-medialibrary-go",
             "url": "https://github.com/spatie/laravel-medialibrary-go",
+            "official": true,
             "notes": "Spatie's official Go port. Only the package skeleton so far."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-medialibrary",
             "url": "https://github.com/spatie/laravel-medialibrary-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-medialibrary",

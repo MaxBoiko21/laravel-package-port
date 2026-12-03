@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/rollbar/rollbar-go",
             "url": "https://github.com/rollbar/rollbar-go",
+            "official": true,
             "notes": "Equivalent, not a Laravel package. Rollbar's official Go SDK."
         },
         "rust": {

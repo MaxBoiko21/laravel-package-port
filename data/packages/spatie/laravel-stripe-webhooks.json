@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-stripe-webhooks-go",
             "url": "https://github.com/spatie/laravel-stripe-webhooks-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -20,7 +21,8 @@
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-stripe-webhooks",
-            "url": "https://github.com/spatie/laravel-stripe-webhooks-rust"
+            "url": "https://github.com/spatie/laravel-stripe-webhooks-rust",
+            "official": true
         }
     }
 }
