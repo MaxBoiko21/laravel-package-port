@@ -34,6 +34,10 @@
                 {
                     "name": "laravel-telegram",
                     "url": "https://github.com/ozkanozcan/laravel-telegram-rust"
+                },
+                {
+                    "name": "laravel-telegraph",
+                    "url": "https://github.com/pepperfm/laravel-telegraph"
                 }
             ]
         }

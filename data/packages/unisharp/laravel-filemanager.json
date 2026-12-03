@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No Rust equivalent yet. Nice-to-have for apps using CKEditor or TinyMCE."
+            "notes": "No direct port yet. laravel-rust-filemanager is a backend file manager API (disks, ACL, thumbnails, zip) with a React frontend, not a CKEditor or TinyMCE integration.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-filemanager",
+                    "url": "https://github.com/MinServices/laravel-rust-filemanager"
+                }
+            ]
         }
     }
 }
