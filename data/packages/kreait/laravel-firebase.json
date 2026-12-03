@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `firebase.google.com/go/v4` is a general-purpose library, not a Laravel package. Firebase's official Admin SDK for Go.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-firebase-go",
+            "url": "https://github.com/orhan17/laravel-firebase-go",
+            "notes": "Port of laravel-firebase: Auth, Cloud Messaging, Firestore, Realtime Database, Storage, App Check and Remote Config, multiple projects, an FCM notification channel and ID token auth. Early release (v0.x).",
             "alternatives": [
                 {
                     "name": "firebase.google.com/go/v4",

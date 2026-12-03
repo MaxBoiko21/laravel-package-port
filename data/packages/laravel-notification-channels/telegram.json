@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. OzSuite's laravelgo/telegram sends text notifications with inline buttons, but has no file, location, poll, contact, venue or media group messages.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-telegram-go",
+            "url": "https://github.com/orhan17/laravel-telegram-go",
+            "notes": "Port of the channel: text, keyboards, files, media groups, locations, venues, contacts, polls and dice. Early release (v0.x).",
             "alternatives": [
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/telegram",
