@@ -15,7 +15,13 @@
             "status": "built-in",
             "name": "laravel-rust-search",
             "url": "https://github.com/laravel/rust-framework",
-            "notes": "Full-text search over models ships with Laravel for Rust."
+            "notes": "Full-text search over models ships with Laravel for Rust.",
+            "alternatives": [
+                {
+                    "name": "embedded-search-for-laravel-rust",
+                    "url": "https://github.com/swissrust/embedded-search-for-laravel-rust"
+                }
+            ]
         }
     }
 }
