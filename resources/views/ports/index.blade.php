@@ -53,18 +53,20 @@
                             </p>
                         </div>
 
+                        @php($barStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress])
+
                         <div class="flex h-2 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
-                            @foreach ([['ported', 'bg-emerald-500'], ['built-in', 'bg-sky-500'], ['not-applicable', 'bg-zinc-400'], ['in-progress', 'bg-amber-400']] as [$status, $color])
-                                @if ($summary['counts'][$status] > 0)
-                                    <div class="{{ $color }}" style="width: {{ $summary['counts'][$status] / max($summary['total'], 1) * 100 }}%"></div>
+                            @foreach ($barStatuses as $status)
+                                @if ($summary['counts'][$status->value] > 0)
+                                    <div class="{{ $status->barClasses() }}" style="width: {{ $summary['counts'][$status->value] / max($summary['total'], 1) * 100 }}%" title="{{ $status->label() }}: {{ $summary['counts'][$status->value] }}"></div>
                                 @endif
                             @endforeach
                         </div>
 
                         <dl class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-600 dark:text-zinc-400">
-                            @foreach ($statuses as $status)
-                                <div class="flex gap-1">
-                                    <dt>{{ $status->label() }}</dt>
+                            @foreach ([...$barStatuses, App\Enums\PortStatus::NeedsPort] as $status)
+                                <div class="flex items-center gap-1.5" title="{{ $status->description() }}">
+                                    <dt class="flex items-center gap-1.5"><span class="size-2.5 shrink-0 rounded-full {{ $status->barClasses() }}" aria-hidden="true"></span>{{ $status->label() }}</dt>
                                     <dd class="font-semibold tabular-nums text-zinc-900 dark:text-zinc-100">{{ $summary['counts'][$status->value] }}</dd>
                                 </div>
                             @endforeach

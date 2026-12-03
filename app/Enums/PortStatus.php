@@ -48,6 +48,21 @@ enum PortStatus: string
         return in_array($this, [self::Ported, self::InProgress], true);
     }
 
+    /**
+     * The fill for this status in a language's progress bar, also used for its legend swatch.
+     * Needs port has no segment: it is the bar's empty track.
+     */
+    public function barClasses(): string
+    {
+        return match ($this) {
+            self::Ported => 'bg-emerald-500',
+            self::BuiltIn => 'bg-sky-500',
+            self::NotApplicable => 'bg-zinc-400',
+            self::InProgress => 'bg-amber-400',
+            self::NeedsPort => 'bg-zinc-100 ring-1 ring-zinc-300 ring-inset dark:bg-zinc-800 dark:ring-zinc-600',
+        };
+    }
+
     public function badgeClasses(): string
     {
         return match ($this) {
