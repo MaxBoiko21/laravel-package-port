@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/modelcontextprotocol/go-sdk` is a general-purpose library, not a Laravel package. The official MCP Go SDK; its streamable HTTP handler is a standard `http.Handler`, so it mounts with `route.Handle`.",
+            "status": "ported",
+            "name": "laravel-go-mcp",
+            "url": "https://github.com/itsmirik/laravel-go-mcp",
+            "notes": "Community port, in beta. Built on the official MCP Go SDK.",
             "alternatives": [
                 {
                     "name": "github.com/modelcontextprotocol/go-sdk",
