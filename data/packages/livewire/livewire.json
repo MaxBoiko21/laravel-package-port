@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Rust."
+            "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Rust. unscripted-ui is a Livewire-style component library (WebAssembly-based, in progress), not a direct port.",
+            "alternatives": [
+                {
+                    "name": "unscripted-ui",
+                    "url": "https://github.com/mattsplat/unscripted-ui-rust"
+                }
+            ]
         }
     }
 }
