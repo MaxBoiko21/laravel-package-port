@@ -28,6 +28,10 @@
                 {
                     "name": "laralocale",
                     "url": "https://github.com/edulazaro/laralocale-rust"
+                },
+                {
+                    "name": "laravel-rust-locale-cookie",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-locale-cookie"
                 }
             ]
         }
