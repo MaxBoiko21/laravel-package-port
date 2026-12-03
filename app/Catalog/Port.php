@@ -3,6 +3,7 @@
 namespace App\Catalog;
 
 use App\Enums\PortStatus;
+use Illuminate\Support\Str;
 
 class Port
 {
@@ -34,6 +35,18 @@ class Port
         }
 
         return $this->status->label().' · '.($this->official ? 'Official' : 'Community');
+    }
+
+    /**
+     * The name without a github.com/{owner}/ prefix, so Go module paths stay short in the table.
+     */
+    public function shortName(): ?string
+    {
+        if ($this->name === null || ! str_starts_with($this->name, 'github.com/')) {
+            return $this->name;
+        }
+
+        return Str::of($this->name)->after('github.com/')->after('/')->toString();
     }
 
     /**

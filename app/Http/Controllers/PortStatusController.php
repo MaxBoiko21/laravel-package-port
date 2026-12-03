@@ -26,6 +26,7 @@ class PortStatusController extends Controller
             'statsGeneratedAt' => $this->catalog->statsGeneratedAt(),
             'repositoryUrl' => $repository,
             'editUrl' => fn (Package $package): string => "{$repository}/edit/{$branch}/{$package->dataFile()}",
+            'reportPortUrl' => "{$repository}/blob/{$branch}/CONTRIBUTING.md#reporting-a-port",
             'addPackageUrl' => "{$repository}/blob/{$branch}/CONTRIBUTING.md#adding-a-package",
         ]);
     }

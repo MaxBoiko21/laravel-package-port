@@ -8,81 +8,109 @@
 
         <title>Laravel Package Port Status</title>
 
-        @fonts
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
-    <body class="min-h-screen bg-zinc-50 font-sans text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
-        <div class="mx-auto flex max-w-screen-2xl flex-col gap-10 px-4 py-10 sm:px-6 lg:px-8">
-            <header class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-                <div class="flex max-w-3xl flex-col gap-3">
-                    <p class="text-sm font-semibold tracking-wide text-red-600 uppercase dark:text-red-400">Laravel, beyond PHP</p>
-                    <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Laravel Package Port Status</h1>
-                    <p class="text-base text-zinc-600 dark:text-zinc-400">
-                        Laravel now runs in more than PHP. This tracks the {{ $packages->count() }} most-used Laravel PHP packages
-                        and whether each one has been ported to {{ $languages->pluck('name')->join(', ', ' and ') }}.
-                        Find something to build, or tell us about a port we're missing.
+    <body class="min-h-screen bg-white font-sans text-black antialiased dark:bg-zinc-950 dark:text-white">
+        @php($coverageStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress, App\Enums\PortStatus::NeedsPort])
+
+        <div class="mx-auto flex max-w-7xl flex-col px-5 pb-16 lg:px-12 lg:pb-30">
+            <header class="grid gap-7 border-t-12 border-black pt-6 pb-9 lg:grid-cols-12 lg:items-end lg:gap-x-6 lg:pt-8 lg:pb-10 dark:border-white">
+                <div class="flex flex-col gap-5 lg:col-span-9 lg:gap-7">
+                    <h1 class="text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[104px] lg:leading-[.88]">Laravel Package Port Status</h1>
+                    <p class="max-w-[620px] text-[17px]/[23px] lg:text-xl/[26px]">
+                        Laravel now runs on {{ $languages->pluck('name')->join(', ', ' and ') }}. This tracks the {{ $packages->count() }} most-used Laravel PHP packages and where each one stands.
+                        Maintain one of them? See where it's at, and add your port when it ships.
                     </p>
                 </div>
 
-                <div class="flex shrink-0 flex-wrap gap-3">
-                    <a href="{{ $repositoryUrl }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-zinc-700 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200">
-                        Contribute on GitHub
+                <div class="flex flex-col gap-2 lg:col-span-3">
+                    <a href="{{ $reportPortUrl }}" target="_blank" rel="noopener" class="flex h-12 items-center bg-black px-4 text-[15px] font-bold text-white hover:bg-zinc-700 dark:bg-white dark:text-black dark:hover:bg-zinc-200">
+                        Add your port
                     </a>
-                    <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-medium text-zinc-900 shadow-sm ring-1 ring-zinc-300 hover:bg-zinc-50 dark:bg-zinc-900 dark:text-zinc-100 dark:ring-zinc-700 dark:hover:bg-zinc-800">
+                    <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="flex h-12 items-center px-4 text-[15px] font-bold ring-2 ring-black ring-inset hover:bg-zinc-100 dark:ring-white dark:hover:bg-zinc-900">
                         Add a package
                     </a>
-                    <a href="{{ route('ports.json') }}" class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-medium text-zinc-900 shadow-sm ring-1 ring-zinc-300 hover:bg-zinc-50 dark:bg-zinc-900 dark:text-zinc-100 dark:ring-zinc-700 dark:hover:bg-zinc-800">
-                        JSON
-                    </a>
+                    <a href="{{ route('ports.json') }}" class="mt-1.5 self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Data as JSON <span aria-hidden="true">↗</span></a>
                 </div>
             </header>
 
-            <section class="grid gap-4 md:grid-cols-2" aria-label="Progress by language">
-                @foreach ($summaries as $summary)
-                    <div class="flex flex-col gap-4 rounded-xl bg-white p-5 shadow-sm ring-1 ring-zinc-200 dark:bg-zinc-900 dark:ring-zinc-800">
-                        <div class="flex items-baseline justify-between gap-4">
-                            <div>
-                                <h2 class="text-lg font-semibold">{{ $summary['language']->name }}</h2>
-                                @if ($summary['language']->framework)
-                                    <a href="{{ $summary['language']->frameworkUrl }}" target="_blank" rel="noopener" class="text-sm text-zinc-500 hover:underline dark:text-zinc-400">{{ $summary['language']->framework }} ↗</a>
-                                @endif
-                            </div>
-                            <p class="text-right">
-                                <span class="text-2xl font-semibold tabular-nums">{{ $summary['percent'] }}%</span>
-                                <span class="block text-xs text-zinc-500 dark:text-zinc-400">{{ $summary['covered'] }} of {{ $summary['total'] }} covered</span>
-                            </p>
-                        </div>
+            {{-- Below lg the coverage table reflows: Rust and Go become two halves, and the counts a list. --}}
+            <section class="relative mb-7 border-t-12 border-black lg:mb-14 lg:overflow-x-auto dark:border-white" aria-labelledby="coverage-heading">
+                <table class="w-full text-[15px]/5 max-lg:block lg:min-w-4xl lg:table-fixed">
+                    <thead class="border-b-3 border-black text-left max-lg:block dark:border-white">
+                        <tr class="grid grid-cols-2 lg:table-row">
+                            <th scope="col" class="col-span-2 py-5 align-top font-normal lg:pr-6 lg:pb-7">
+                                <h2 id="coverage-heading" class="text-[28px]/[30px] font-bold tracking-tight lg:text-[32px]/[34px]">Coverage</h2>
+                                <p class="mt-2 text-sm/[19px] lg:mt-4 lg:max-w-80 lg:text-[15px]/5">One status per package, per language. Ported, built in and not applicable all count as covered.</p>
+                            </th>
+                            @foreach ($summaries as $summary)
+                                <th scope="col" @class([
+                                    'border-black pt-4 pb-6 align-top font-normal max-lg:border-t-3 lg:w-[332px] lg:border-l-2 lg:pt-5 lg:pr-6 lg:pb-7 lg:pl-4 dark:border-white',
+                                    'pr-3.5' => $loop->first,
+                                    'border-l-2 pl-3.5' => ! $loop->first,
+                                ])>
+                                    <div class="flex items-baseline justify-between gap-2 lg:gap-4">
+                                        <span class="text-2xl/[26px] font-bold tracking-tight lg:text-[32px]/[34px]">{{ $summary['language']->name }}</span>
+                                        @if ($summary['language']->framework)
+                                            <a href="{{ $summary['language']->frameworkUrl }}" target="_blank" rel="noopener" class="text-xs whitespace-nowrap underline underline-offset-3 hover:text-red-600 lg:text-[13px] dark:hover:text-red-400">{{ $summary['language']->framework }} <span aria-hidden="true">↗</span></a>
+                                        @endif
+                                    </div>
 
-                        @php($barStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress])
+                                    <p class="mt-5 -ml-[3px] flex flex-col text-[76px] leading-[.85] font-bold tracking-[-.06em] tabular-nums lg:mt-8 lg:mb-5 lg:-ml-[5px] lg:text-[120px] lg:leading-[.82]">
+                                        {{ $summary['percent'] }}%
+                                        <span class="mt-3 ml-[3px] text-[13px]/5 font-medium tracking-normal lg:mt-5 lg:ml-1.5 lg:text-[15px]/5">{{ $summary['covered'] }} of {{ $summary['total'] }} covered</span>
+                                    </p>
 
-                        <div class="flex h-2 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
-                            @foreach ($barStatuses as $status)
-                                @if ($summary['counts'][$status->value] > 0)
-                                    <div class="{{ $status->barClasses() }}" style="width: {{ $summary['counts'][$status->value] / max($summary['total'], 1) * 100 }}%" title="{{ $status->label() }}: {{ $summary['counts'][$status->value] }}"></div>
-                                @endif
+                                    <div class="mt-3.5 flex h-4 lg:mt-0 lg:h-6 {{ App\Enums\PortStatus::NeedsPort->barClasses() }}">
+                                        @foreach ($coverageStatuses as $status)
+                                            @if ($status !== App\Enums\PortStatus::NeedsPort && $summary['counts'][$status->value] > 0)
+                                                <div class="{{ $status->barClasses() }}" style="width: {{ $summary['counts'][$status->value] / max($summary['total'], 1) * 100 }}%" title="{{ $status->label() }}: {{ $summary['counts'][$status->value] }}"></div>
+                                            @endif
+                                        @endforeach
+                                    </div>
+                                </th>
                             @endforeach
-                        </div>
-
-                        <dl class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-600 dark:text-zinc-400">
-                            @foreach ([...$barStatuses, App\Enums\PortStatus::NeedsPort] as $status)
-                                <div class="flex items-center gap-1.5" title="{{ $status->description() }}">
-                                    <dt class="flex items-center gap-1.5"><span class="size-2.5 shrink-0 rounded-full {{ $status->barClasses() }}" aria-hidden="true"></span>{{ $status->label() }}</dt>
-                                    <dd class="font-semibold tabular-nums text-zinc-900 dark:text-zinc-100">{{ $summary['counts'][$status->value] }}</dd>
-                                </div>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-black max-lg:block dark:divide-white">
+                        <tr class="grid grid-cols-[1fr_56px_56px] pt-2.5 pb-2 text-xs font-bold lg:hidden">
+                            <th scope="col" class="text-left">Status</th>
+                            @foreach ($summaries as $summary)
+                                <th scope="col" class="text-right">{{ $summary['language']->name }}</th>
                             @endforeach
-                        </dl>
-                    </div>
-                @endforeach
+                        </tr>
+                        @foreach ($coverageStatuses as $status)
+                            <tr class="grid grid-cols-[1fr_56px_56px] items-start py-3 lg:table-row lg:py-0">
+                                <th scope="row" class="pr-2 text-left font-normal lg:py-3.5 lg:pr-6">
+                                    <div class="flex flex-col items-start gap-1.5 lg:grid lg:grid-cols-[128px_1fr] lg:items-center lg:gap-4">
+                                        <x-status-block :status="$status" class="justify-self-start" />
+                                        <span class="text-xs/4 lg:text-[15px]/5">{{ $status->description() }}</span>
+                                    </div>
+                                </th>
+                                @foreach ($summaries as $summary)
+                                    <td class="border-black text-right text-[22px]/6 font-bold tracking-[-.02em] tabular-nums lg:border-l-2 lg:py-3.5 lg:pr-6 lg:pl-4 lg:text-left lg:text-[28px]/7 dark:border-white">{{ $summary['counts'][$status->value] }}</td>
+                                @endforeach
+                            </tr>
+                        @endforeach
+                    </tbody>
+                    <tfoot class="border-t-3 border-black max-lg:block dark:border-white">
+                        <tr class="max-lg:block">
+                            <td colspan="{{ $summaries->count() + 1 }}" class="pt-3 pb-10 text-xs/4 max-lg:block lg:py-4 lg:text-sm">
+                                Ports are <strong class="font-bold">Official</strong>, by the package's author, or <strong class="font-bold">Community</strong>, by someone else; both count the same.
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
             </section>
 
-            <section class="flex flex-col gap-4" aria-label="Packages">
-                <div class="flex flex-col gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-zinc-200 lg:flex-row lg:items-center dark:bg-zinc-900 dark:ring-zinc-800" data-filters>
+            <section aria-label="Packages">
+                <div class="flex flex-col gap-3.5 border-t-12 border-black pt-4 pb-4 lg:flex-row lg:items-center lg:gap-3 lg:py-5 dark:border-white" data-filters>
                     <label class="flex-1">
                         <span class="sr-only">Search packages</span>
-                        <input type="search" data-filter="search" placeholder="Search packages…" class="w-full rounded-lg border-0 bg-zinc-50 px-3 py-2 text-sm ring-1 ring-zinc-300 ring-inset placeholder:text-zinc-400 focus:ring-2 focus:ring-red-500 dark:bg-zinc-950 dark:ring-zinc-700">
+                        <input type="search" data-filter="search" placeholder="Search packages…" class="h-12 w-full bg-white px-3.5 text-base font-medium text-black ring-2 ring-black ring-inset placeholder:text-zinc-500 focus:ring-red-500 focus:outline-none lg:h-11 lg:px-3 lg:text-[15px] dark:bg-zinc-950 dark:text-white dark:ring-white dark:placeholder:text-zinc-400">
                     </label>
 
-                    <div class="flex flex-wrap gap-3">
+                    <div class="grid grid-cols-2 gap-x-2.5 gap-y-3 lg:flex lg:flex-wrap lg:gap-3">
                         <x-select label="Language" data-filter="language">
                             <option value="">Any language</option>
                             @foreach ($languages as $language)
@@ -98,10 +126,10 @@
                         </x-select>
 
                         <x-select label="Sort by" data-sort>
-                            <option value="monthly">Sort: monthly downloads</option>
-                            <option value="total">Sort: total downloads</option>
-                            <option value="stars">Sort: GitHub stars</option>
-                            <option value="name">Sort: name</option>
+                            <option value="monthly">Downloads (30d)</option>
+                            <option value="total">Downloads (all time)</option>
+                            <option value="stars">GitHub stars</option>
+                            <option value="name">Name (A–Z)</option>
                         </x-select>
 
                         <x-select label="Maintainer" data-filter="party">
@@ -112,30 +140,31 @@
                     </div>
                 </div>
 
-                <p class="text-sm text-zinc-500 dark:text-zinc-400">
+                <p class="pb-5 text-xs/4 lg:pb-6 lg:text-[13px]">
                     Showing <span data-visible-count>{{ $packages->count() }}</span> of {{ $packages->count() }} packages.
                     @if ($statsGeneratedAt)
                         Download and star counts from Packagist, updated {{ $statsGeneratedAt->diffForHumans() }}.
                     @endif
                 </p>
 
-                <div class="overflow-x-auto rounded-xl bg-white shadow-sm ring-1 ring-zinc-200 dark:bg-zinc-900 dark:ring-zinc-800">
-                    <table class="min-w-full divide-y divide-zinc-200 text-sm dark:divide-zinc-800">
-                        <thead class="bg-zinc-50 text-left text-xs font-semibold tracking-wide text-zinc-500 uppercase dark:bg-zinc-900 dark:text-zinc-400">
+                {{-- Below lg each row is a grid: name and figures on top, then a Rust half and a Go half on the coverage block's edges. --}}
+                <div class="relative lg:overflow-x-auto">
+                    <table class="w-full divide-y divide-black border-t-3 border-black text-sm max-lg:block lg:min-w-5xl lg:table-fixed dark:divide-white dark:border-white">
+                        <thead class="text-left text-sm/[18px] font-bold max-lg:hidden">
                             <tr>
-                                <th scope="col" class="w-10 px-4 py-3 text-right">#</th>
-                                <th scope="col" class="px-4 py-3">Package</th>
-                                <th scope="col" class="px-4 py-3 text-right">Popularity</th>
+                                <th scope="col" class="w-14 pt-[18px] pr-4 pb-4">#</th>
+                                <th scope="col" class="px-4 pt-[18px] pb-4">Package</th>
+                                <th scope="col" class="w-30 px-4 pt-[18px] pb-4 text-right">Popularity</th>
                                 @foreach ($languages as $language)
-                                    <th scope="col" class="px-4 py-3 text-zinc-900 dark:text-zinc-100">{{ $language->name }}</th>
+                                    <th scope="col" @class(['px-4 pt-[18px] pb-4', $loop->last ? 'w-[268px]' : 'w-[332px]'])>{{ $language->name }}</th>
                                 @endforeach
-                                <th scope="col" class="px-4 py-3"><span class="sr-only">Edit</span></th>
+                                <th scope="col" class="w-16 pt-[18px] pb-4 pl-4"><span class="sr-only">Details</span></th>
                             </tr>
                         </thead>
-                        <tbody class="divide-y divide-zinc-100 dark:divide-zinc-800" data-rows>
+                        <tbody class="divide-y divide-zinc-300 border-b-3 border-black max-lg:block dark:divide-zinc-700 dark:border-white" data-rows>
                             @foreach ($packages as $package)
                                 <tr
-                                    class="align-top hover:bg-zinc-50 dark:hover:bg-zinc-800/50"
+                                    class="group grid cursor-pointer grid-cols-[34px_1fr_1fr_34px] pt-4 pb-[18px] align-top hover:bg-zinc-100 data-open:bg-zinc-100 max-lg:data-open:-mx-5 max-lg:data-open:px-5 lg:table-row lg:p-0 dark:hover:bg-zinc-900 dark:data-open:bg-zinc-900"
                                     data-row
                                     data-name="{{ $package->name }}"
                                     data-search="{{ Str::lower($package->name.' '.$package->description) }}"
@@ -147,83 +176,83 @@
                                         data-status-{{ $language->key }}="{{ $package->portFor($language)->status->value }}"
                                     @endforeach
                                 >
-                                    <td class="px-4 py-3 text-right text-zinc-400 tabular-nums" data-rank>{{ $loop->iteration }}</td>
-                                    <td class="max-w-md px-4 py-3">
-                                        <div class="flex flex-wrap items-center gap-2">
-                                            <a href="{{ $package->repository }}" target="_blank" rel="noopener" class="font-mono font-medium text-zinc-900 hover:text-red-600 hover:underline dark:text-zinc-100 dark:hover:text-red-400">{{ $package->name }}</a>
+                                    <td class="row-start-1 text-lg/[22px] font-bold tracking-[-.02em] tabular-nums lg:py-4 lg:pr-4 lg:text-xl/[22px]" data-rank>{{ $loop->iteration }}</td>
+                                    <td class="col-span-2 row-start-1 pr-2 pl-1 lg:px-4 lg:py-4">
+                                        <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                                            <a href="{{ $package->repository }}" target="_blank" rel="noopener" class="text-base/[21px] font-bold tracking-[-.01em] [overflow-wrap:anywhere] hover:text-red-600 hover:underline lg:text-base/[22px] dark:hover:text-red-400">{{ $package->name }}</a>
                                             @if ($package->firstParty)
-                                                <span class="rounded bg-red-50 px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-red-700 uppercase dark:bg-red-500/10 dark:text-red-300">First-party</span>
+                                                <span class="px-1 py-px text-[9px] font-bold tracking-wide uppercase ring-1 ring-black ring-inset dark:ring-white">First-party</span>
                                             @endif
                                             @if ($package->abandoned)
-                                                <span class="rounded bg-zinc-100 px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-zinc-600 uppercase dark:bg-zinc-800 dark:text-zinc-400">Abandoned</span>
+                                                <span class="px-1 py-px text-[9px] font-bold tracking-wide uppercase ring-1 ring-black ring-inset dark:ring-white">Abandoned</span>
                                             @endif
                                         </div>
-                                        <p class="mt-1 text-zinc-500 dark:text-zinc-400">{{ $package->description }}</p>
+                                        <p class="mt-0.5 text-sm/[19px] text-zinc-600 lg:line-clamp-1 lg:text-sm lg:group-data-open:line-clamp-none dark:text-zinc-400">{{ $package->description }}</p>
                                     </td>
-                                    <td class="px-4 py-3 text-right whitespace-nowrap tabular-nums">
-                                        <dl class="flex flex-col gap-0.5">
+                                    <td class="col-span-3 col-start-2 row-start-2 mt-1.5 pl-1 tabular-nums lg:mt-0 lg:px-4 lg:py-4 lg:text-right lg:whitespace-nowrap">
+                                        <dl class="flex flex-wrap gap-x-1 text-[13px]/[18px] text-zinc-600 lg:flex-col lg:gap-0.5 lg:text-xs dark:text-zinc-400">
                                             <div title="{{ Number::format($package->monthlyDownloads) }} downloads in the last month">
                                                 <dt class="sr-only">Monthly downloads</dt>
-                                                <dd><span class="font-medium">{{ Number::abbreviate($package->monthlyDownloads, maxPrecision: 1) }}</span> <span class="text-xs text-zinc-500 dark:text-zinc-400">/mo</span></dd>
+                                                <dd><span class="font-bold text-black lg:text-base dark:text-white">{{ Number::abbreviate($package->monthlyDownloads, maxPrecision: 1) }}</span> /mo</dd>
                                             </div>
-                                            <div class="text-xs text-zinc-500 dark:text-zinc-400" title="{{ Number::format($package->totalDownloads) }} downloads all-time">
+                                            <div class="hidden group-data-open:block max-lg:before:content-['·_']" title="{{ Number::format($package->totalDownloads) }} downloads all-time">
                                                 <dt class="sr-only">Total downloads</dt>
-                                                <dd>{{ Number::abbreviate($package->totalDownloads, maxPrecision: 1) }} total</dd>
+                                                <dd class="inline">{{ Number::abbreviate($package->totalDownloads, maxPrecision: 1) }} total</dd>
                                             </div>
-                                            <div class="text-xs text-zinc-500 dark:text-zinc-400" title="{{ Number::format($package->stars) }} GitHub stars">
+                                            <div class="max-lg:before:content-['·_']" title="{{ Number::format($package->stars) }} GitHub stars">
                                                 <dt class="sr-only">GitHub stars</dt>
-                                                <dd>★ {{ Number::abbreviate($package->stars, maxPrecision: 1) }}</dd>
+                                                <dd class="inline">★ {{ Number::abbreviate($package->stars, maxPrecision: 1) }}</dd>
                                             </div>
                                         </dl>
                                     </td>
                                     @foreach ($languages as $language)
-                                        <td class="px-4 py-3">
+                                        <td @class([
+                                            'col-span-2 row-start-3 mt-3.5 min-w-0 border-black lg:mt-0 lg:border-l-0 lg:px-4 lg:py-4 dark:border-white',
+                                            'pr-3.5' => $loop->first,
+                                            'border-l-2 pl-3.5' => ! $loop->first,
+                                        ])>
+                                            <span class="mb-1.5 block text-[11px]/[14px] font-bold lg:hidden">{{ $language->name }}</span>
                                             <x-port-status :port="$package->portFor($language)" />
                                         </td>
                                     @endforeach
-                                    <td class="px-4 py-3 text-right whitespace-nowrap">
-                                        <a href="{{ $editUrl($package) }}" target="_blank" rel="noopener" class="text-xs font-medium text-zinc-500 hover:text-red-600 hover:underline dark:text-zinc-400 dark:hover:text-red-400" title="Edit {{ $package->dataFile() }} on GitHub">Edit</a>
+                                    <td class="contents lg:table-cell lg:py-4 lg:pl-4">
+                                        <div class="contents lg:flex lg:flex-col lg:items-end lg:gap-2">
+                                            <a href="{{ $editUrl($package) }}" target="_blank" rel="noopener" class="col-span-4 row-start-4 mt-4 hidden justify-self-start text-[13px] font-bold whitespace-nowrap underline underline-offset-3 group-data-open:block hover:text-red-600 lg:mt-0 lg:text-xs dark:hover:text-red-400" title="Edit {{ $package->dataFile() }} on GitHub">Edit on GitHub <span aria-hidden="true">↗</span></a>
+                                            <button type="button" class="col-start-4 row-start-1 flex size-7 items-center justify-center justify-self-end bg-white ring-2 ring-black ring-inset group-data-open:bg-black group-data-open:text-white lg:-mt-[3px] dark:bg-zinc-950 dark:ring-white dark:group-data-open:bg-white dark:group-data-open:text-black" aria-expanded="false" aria-label="Details for {{ $package->name }}" data-toggle>
+                                                <svg class="size-4 group-data-open:hidden" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                                    <path d="M8.75 3.75a.75.75 0 0 0-1.5 0v3.5h-3.5a.75.75 0 0 0 0 1.5h3.5v3.5a.75.75 0 0 0 1.5 0v-3.5h3.5a.75.75 0 0 0 0-1.5h-3.5v-3.5Z" />
+                                                </svg>
+                                                <svg class="hidden size-4 group-data-open:block" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                                    <path d="M3.75 7.25a.75.75 0 0 0 0 1.5h8.5a.75.75 0 0 0 0-1.5h-8.5Z" />
+                                                </svg>
+                                            </button>
+                                        </div>
                                     </td>
                                 </tr>
                             @endforeach
                         </tbody>
                     </table>
 
-                    <p class="hidden px-4 py-10 text-center text-sm text-zinc-500 dark:text-zinc-400" data-empty>No packages match those filters.</p>
+                    <p class="hidden px-4 py-10 text-center text-sm text-zinc-600 dark:text-zinc-400" data-empty>No packages match those filters.</p>
                 </div>
             </section>
 
-            <footer class="grid gap-8 border-t border-zinc-200 pt-8 text-sm text-zinc-600 md:grid-cols-2 dark:border-zinc-800 dark:text-zinc-400">
-                <div class="flex flex-col gap-3">
-                    <h2 class="font-semibold text-zinc-900 dark:text-zinc-100">What the statuses mean</h2>
-                    <dl class="flex flex-col gap-2">
-                        @foreach ($statuses as $status)
-                            <div class="flex items-start gap-3">
-                                <dt class="w-28 shrink-0"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset {{ $status->badgeClasses() }}">{{ $status->label() }}</span></dt>
-                                <dd>{{ $status->description() }}</dd>
-                            </div>
-                        @endforeach
-                    </dl>
-                    <p>
-                        Ports and in-progress ports are either <strong class="font-semibold text-zinc-900 dark:text-zinc-100">Official</strong>, made by the package's original author,
-                        or <strong class="font-semibold text-zinc-900 dark:text-zinc-100">Community</strong>, made by someone else. Both count the same in the totals.
-                    </p>
-                </div>
+            <footer class="mt-14 grid gap-x-6 gap-y-4 border-t-12 border-black pt-6 md:grid-cols-[5fr_7fr] lg:mt-24 lg:pt-8 dark:border-white">
+                <h2 class="max-w-[420px] text-[40px] leading-[.95] font-bold tracking-[-.04em] md:text-[56px]">Help keep this accurate</h2>
 
-                <div class="flex flex-col gap-3">
-                    <h2 class="font-semibold text-zinc-900 dark:text-zinc-100">Help keep this accurate</h2>
+                <div class="flex flex-col gap-5 text-base/[22px] md:gap-4 md:text-[17px]/6">
                     <p>
-                        Every package is a small JSON file in <code class="rounded bg-zinc-100 px-1 py-0.5 font-mono text-xs dark:bg-zinc-800">data/packages/</code>.
-                        Know of a port, or started one? Click <strong>Edit</strong> on its row, add the port, and open a pull request. No setup required.
+                        Every package is a small JSON file in <code class="font-mono text-xs font-bold">data/packages/</code>.
+                        Know of a port, or started one? Open its row with <strong class="font-bold">+</strong>, choose <strong class="font-bold">Edit on GitHub</strong>, add the port, and open a pull request. No setup required.
                     </p>
-                    <pre class="overflow-x-auto rounded-lg bg-zinc-900 p-4 font-mono text-xs text-zinc-100 dark:bg-black">"ports": {
+                    <pre class="overflow-x-auto bg-black p-4 font-mono text-xs text-zinc-100 dark:bg-zinc-900">"ports": {
     "{{ $languages->first()?->key ?? 'rust' }}": {
         "status": "ported",
         "name": "my-port",
         "url": "https://github.com/you/my-port"
     }
 }</pre>
-                    <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="font-medium text-red-600 hover:underline dark:text-red-400">Read the contributing guide →</a>
+                    <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="self-start font-bold underline underline-offset-4 hover:text-red-600 dark:hover:text-red-400">Read the contributing guide →</a>
                 </div>
             </footer>
         </div>

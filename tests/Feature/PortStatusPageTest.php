@@ -24,8 +24,7 @@ test('the status page lists every package with a column per language', function 
 test('the status page tells official ports from community ports', function () {
     $this->get(route('ports.index'))
         ->assertOk()
-        ->assertSeeInOrder(['Ported · Official', 'popular-community', 'In progress · Community', 'popular-go-sdk', 'Official'])
-        ->assertDontSee('Built in ·');
+        ->assertSeeInOrder(['Ported', 'Official', 'popular-community', 'In progress', 'Community', 'popular-go-sdk', 'Official']);
 });
 
 test('the status page shows progress per language', function () {

@@ -1,5 +1,6 @@
 <?php
 
+use App\Catalog\Port;
 use App\Catalog\PortCatalog;
 use App\Enums\PortStatus;
 use App\Exceptions\Catalog\InvalidCatalogData;
@@ -67,6 +68,12 @@ test('only ports say who made them', function () {
 
     expect($quiet->portFor($rust)->label())->toBe('Built in')
         ->and($quiet->portFor($go)->label())->toBe('Needs port');
+});
+
+test('go module paths are shown without their github.com owner', function () {
+    expect(new Port(PortStatus::Ported, name: 'github.com/spatie/laravel-tags-go')->shortName())->toBe('laravel-tags-go')
+        ->and(new Port(PortStatus::Ported, name: 'github.com/ozkanozcan/ozsuite-go/laravelgo/slug')->shortName())->toBe('ozsuite-go/laravelgo/slug')
+        ->and(new Port(PortStatus::Ported, name: 'spatie/laravel-tags')->shortName())->toBe('spatie/laravel-tags');
 });
 
 test('summaries count each status per language', function () {
