@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. The `search` package searches one model at a time."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/crosssearch",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/crosssearch",
+            "notes": "Searches several models in one UNION query with wildcards, exact match, relation columns, ordering by column, model or relevance, pagination and counts per model."
         },
         "rust": {
             "status": "ported",
