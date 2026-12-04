@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Model events are built in, so changes can be recorded by hand."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/revisionable",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/revisionable",
+            "notes": "Revisions on update, create and delete with keep and dont-keep fields, a history limit with cleanup, user id, field formatters, identifiable names and history accessors."
         },
         "rust": {
             "status": "ported",
