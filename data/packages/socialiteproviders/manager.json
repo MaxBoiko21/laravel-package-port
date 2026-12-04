@@ -22,6 +22,10 @@
                 {
                     "name": "laravel-rust-socialite",
                     "url": "https://github.com/kitze/laravel-rust-socialite"
+                },
+                {
+                    "name": "overtrue-laravel-socialite",
+                    "url": "https://github.com/overtrue/laravel-rust-socialite"
                 }
             ]
         }

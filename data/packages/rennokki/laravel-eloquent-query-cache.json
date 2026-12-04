@@ -13,7 +13,13 @@
             "status": "ported",
             "name": "laravel-query-cache",
             "url": "https://github.com/ozkanozcan/laravel-query-cache-rust",
-            "notes": "cache_for, tags, prefixes and automatic flushing on model writes."
+            "notes": "cache_for, tags, prefixes and automatic flushing on model writes.",
+            "alternatives": [
+                {
+                    "name": "laravel-query-cache",
+                    "url": "https://github.com/jfatr/laravel-query-cache-rs"
+                }
+            ]
         }
     }
 }
