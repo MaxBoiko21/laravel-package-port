@@ -30,6 +30,10 @@
                 {
                     "name": "laravel-docs",
                     "url": "https://github.com/RanaMoizHaider/laravel-docs"
+                },
+                {
+                    "name": "laravel-rust-openapi",
+                    "url": "https://github.com/kitze/laravel-rust-openapi"
                 }
             ]
         }
