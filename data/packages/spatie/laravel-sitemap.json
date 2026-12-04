@@ -21,6 +21,10 @@
                 {
                     "name": "laravel-sitemap",
                     "url": "https://github.com/rivervo/laravel-sitemap"
+                },
+                {
+                    "name": "laravel-rust-sitemaps",
+                    "url": "https://github.com/kitze/laravel-rust-sitemaps"
                 }
             ]
         }

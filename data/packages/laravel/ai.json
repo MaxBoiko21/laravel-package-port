@@ -31,6 +31,10 @@
                 {
                     "name": "laravel-ai-rs",
                     "url": "https://github.com/carrot-on-the-horse/laravel-ai-rs"
+                },
+                {
+                    "name": "laravel-ai-sdk",
+                    "url": "https://github.com/gianargamosa/laravel-ai-sdk"
                 }
             ]
         }
