@@ -22,6 +22,10 @@
                 {
                     "name": "halogen",
                     "url": "https://github.com/halogenhq/halogen"
+                },
+                {
+                    "name": "laravel-rust-ptah",
+                    "url": "https://github.com/jonytonet/laravel-rust-ptah"
                 }
             ]
         }

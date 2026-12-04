@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No log viewer yet. Logs go to stderr by default; the `daily` channel writes files to `storage/logs`."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-log-viewer-go",
+            "url": "https://github.com/orhan17/laravel-log-viewer-go"
         },
         "rust": {
             "status": "ported",
