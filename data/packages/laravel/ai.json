@@ -36,6 +36,10 @@
                 {
                     "name": "laravel-ai-sdk",
                     "url": "https://github.com/gianargamosa/laravel-ai-sdk"
+                },
+                {
+                    "name": "laravel-ai-rust",
+                    "url": "https://github.com/leonhausdorf/laravel-ai-rust"
                 }
             ]
         }
