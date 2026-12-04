@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `m.Proxies` accepts CIDR ranges, so you can paste Cloudflare's published ranges, but nothing fetches and refreshes them for you."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/cloudflare",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/cloudflare",
+            "notes": "Fetches and caches Cloudflare's IP ranges, trusts them as proxies, takes the client IP from Cf-Connecting-Ip only for Cloudflare peers, and has the reload and view commands with an optional schedule."
         },
         "rust": {
             "status": "ported",
