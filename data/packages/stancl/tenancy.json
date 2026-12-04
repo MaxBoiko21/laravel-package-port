@@ -13,6 +13,10 @@
                 {
                     "name": "github.com/yousefkadah/laravel-go-multitenancy",
                     "url": "https://github.com/yousefkadah/laravel-go-multitenancy"
+                },
+                {
+                    "name": "github.com/beratkara/tenant-core",
+                    "url": "https://github.com/beratkara/tenant-core"
                 }
             ]
         },
