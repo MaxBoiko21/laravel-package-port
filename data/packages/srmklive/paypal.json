@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/plutov/paypal/v4` is a general-purpose library, not a Laravel package. A community SDK; PayPal has no official Go SDK.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/paypal",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/paypal",
+            "notes": "All API groups of the PHP package, cached OAuth tokens, retries, decimal-string amounts, webhook verification with a WebhookEvent event, IPN and a mock client.",
             "alternatives": [
                 {
                     "name": "github.com/plutov/paypal/v4",
@@ -16,8 +18,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "PayPal has no official Rust SDK. The most-used community client, `paypal-rs`, has had no commits since June 2024, and nothing integrates PayPal with Laravel for Rust."
+            "status": "ported",
+            "name": "laravel-paypal-rest",
+            "url": "https://github.com/ozkanozcan/laravel-paypal-rest-rust",
+            "notes": "Community port covering orders, payments, subscriptions, invoices, payouts, disputes and webhooks, reading the same `PAYPAL_*` variables."
         }
     }
 }

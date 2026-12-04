@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/ua-parser/uap-go` is a general-purpose library, not a Laravel package. The Go implementation of ua-parser, for browser, OS and device detection.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/browserdetect",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/browserdetect",
+            "notes": "Browser, platform, engine and device results with version parts, isMobile/isTablet/isDesktop/isBot/isInApp flags, request detection and template functions. Family names follow uap-core.",
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
@@ -16,8 +18,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-user-agent-rust detects browser, platform, device type and robots, but not browser-detect's Blade directives, version parts or engine detection.",
+            "status": "ported",
+            "name": "laravel-browser-detect",
+            "url": "https://github.com/ozkanozcan/laravel-browser-detect-rust",
+            "notes": "Browser, platform, engine and device detection with MiniJinja view functions.",
             "alternatives": [
                 {
                     "name": "laravel-user-agent-rust",

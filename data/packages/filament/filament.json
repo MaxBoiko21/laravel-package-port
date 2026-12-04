@@ -16,8 +16,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins. Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's.",
+            "status": "in-progress",
+            "name": "filarust",
+            "url": "https://github.com/firlus/filarust",
+            "notes": "Unofficial direct port, early work in progress and not ready for use: forms, actions and panels with login so far. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins. Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's.",
             "alternatives": [
                 {
                     "name": "laravel-rust-admin",
@@ -26,6 +28,10 @@
                 {
                     "name": "halogen",
                     "url": "https://github.com/halogenhq/halogen"
+                },
+                {
+                    "name": "laravel-rust-ptah",
+                    "url": "https://github.com/jonytonet/laravel-rust-ptah"
                 },
                 {
                     "name": "Tabletop",

@@ -8,11 +8,23 @@
         "go": {
             "status": "ported",
             "name": "laravel-tenancy-go",
-            "url": "https://github.com/orhan17/laravel-tenancy-go"
+            "url": "https://github.com/orhan17/laravel-tenancy-go",
+            "alternatives": [
+                {
+                    "name": "github.com/yousefkadah/laravel-go-multitenancy",
+                    "url": "https://github.com/yousefkadah/laravel-go-multitenancy"
+                },
+                {
+                    "name": "github.com/beratkara/tenant-core",
+                    "url": "https://github.com/beratkara/tenant-core"
+                }
+            ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-tenancy covers multi-database tenancy with tenant identification and database creation and migration, but not the cache, filesystem, queue and Redis bootstrappers, single-database tenancy or resource syncing.",
+            "status": "ported",
+            "name": "laravel-rust-multitenancy",
+            "url": "https://github.com/yousefkadah/laravel-rust-multitenancy",
+            "notes": "Equivalent package, not a direct port. Covers tenant identification, database, cache, queue, session and log bootstrappers, tenant migrations and commands; no resource syncing or BelongsToPrimaryModel yet. Beta.",
             "alternatives": [
                 {
                     "name": "laravel-tenancy",
@@ -29,6 +41,18 @@
                 {
                     "name": "laravel-tenancy-rust",
                     "url": "https://github.com/reynotech/laravel-tenancy-rust"
+                },
+                {
+                    "name": "laravel-tenanted",
+                    "url": "https://github.com/cole-robertson/laravel-tenanted"
+                },
+                {
+                    "name": "laravel-tenants",
+                    "url": "https://github.com/mateffy/laravel-rust-tenants"
+                },
+                {
+                    "name": "laravel-tenancy",
+                    "url": "https://github.com/jfatr/laravel-tenancy-rs"
                 }
             ]
         }

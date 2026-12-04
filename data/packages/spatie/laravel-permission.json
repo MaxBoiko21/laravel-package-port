@@ -19,6 +19,10 @@
                 {
                     "name": "github.com/Vitorpignataro/laravel-go-permission",
                     "url": "https://github.com/Vitorpignataro/laravel-go-permission"
+                },
+                {
+                    "name": "github.com/amdad121/custodian-laravel-go",
+                    "url": "https://github.com/amdad121/custodian-laravel-go"
                 }
             ]
         },
@@ -39,6 +43,10 @@
                 {
                     "name": "permission-for-laravel-rust",
                     "url": "https://github.com/swissrust/permission-for-laravel-rust"
+                },
+                {
+                    "name": "custodian-laravel",
+                    "url": "https://github.com/amdad121/custodian-laravel-rust"
                 }
             ]
         }

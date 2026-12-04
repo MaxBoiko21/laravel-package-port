@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No log fake in the testing helpers. Logs go through Go's `log/slog`, so a recording `slog.Handler` can capture them."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/logfake",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/logfake",
+            "notes": "A fake logger for tests with channels, stacks, context and the log-fake assertions (logged, not logged, times, nothing logged, forgotten channels)."
         },
         "rust": {
             "status": "not-applicable",

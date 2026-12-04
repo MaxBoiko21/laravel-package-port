@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/firebase/genkit/go` is a general-purpose library, not a Laravel package. Talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-prism-go",
+            "url": "https://github.com/orhan17/laravel-prism-go",
             "alternatives": [
                 {
                     "name": "github.com/firebase/genkit/go",

@@ -6,12 +6,16 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. `OrderBy` takes a column, but allowlisting `?sort=` and building sortable headers is up to you."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/columnsortable",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/columnsortable",
+            "notes": "Sortable queries with allowlisted columns, relation columns, aliases, default sort, and sortable link template functions with configurable icons."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. spatie-laravel-query-builder handles allowlisted `?sort=` sorting, but has no `@sortablelink` helper or sort icons.",
+            "status": "ported",
+            "name": "laravel-column-sortable",
+            "url": "https://github.com/ozkanozcan/laravel-column-sortable-rust",
+            "notes": "Allowlisted column and relation sorting, default sorts and sortable header links.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-query-builder",

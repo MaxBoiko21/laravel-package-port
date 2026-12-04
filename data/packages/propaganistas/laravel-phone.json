@@ -6,19 +6,35 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/nyaruka/phonenumbers/v2` is a general-purpose library, not a Laravel package. A Go port of libphonenumber; wrap it in a custom validation rule.",
+            "status": "ported",
+            "name": "github.com/f4llenz/laravel-phone-go",
+            "url": "https://github.com/f4llenz/laravel-phone-go",
+            "notes": "Community port with a validation rule, E.164 normalisation and a model field type, built on nyaruka/phonenumbers.",
             "alternatives": [
                 {
                     "name": "github.com/nyaruka/phonenumbers/v2",
                     "url": "https://github.com/nyaruka/phonenumbers"
+                },
+                {
+                    "name": "github.com/orhan17/laravel-phone-go",
+                    "url": "https://github.com/orhan17/laravel-phone-go"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-phone",
+                    "url": "https://github.com/bowerbird-si/laravel-go-phone"
                 }
             ]
         },
         "rust": {
             "status": "ported",
             "name": "laravel-phone-rust",
-            "url": "https://github.com/mischasigtermans/laravel-phone-rust"
+            "url": "https://github.com/mischasigtermans/laravel-phone-rust",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-phone",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-phone"
+                }
+            ]
         }
     }
 }

@@ -6,12 +6,22 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: `cache.Remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/querycache",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/querycache",
+            "notes": "Cached model query results with cache lifetimes, tags, prefix, store choice, flush methods and automatic flush on model events."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Partly covered: `cache::remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
+            "status": "ported",
+            "name": "laravel-query-cache",
+            "url": "https://github.com/ozkanozcan/laravel-query-cache-rust",
+            "notes": "cache_for, tags, prefixes and automatic flushing on model writes.",
+            "alternatives": [
+                {
+                    "name": "laravel-query-cache",
+                    "url": "https://github.com/jfatr/laravel-query-cache-rs"
+                }
+            ]
         }
     }
 }

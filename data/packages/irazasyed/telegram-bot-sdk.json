@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/go-telegram/bot` is a general-purpose library, not a Laravel package. A Telegram Bot API client with webhook support.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-telegram-bot-go",
+            "url": "https://github.com/orhan17/laravel-telegram-bot-go",
+            "notes": "laravel-telegraph-go is a Laravel for Go bot integration inspired by defstudio/telegraph; equivalent package, not a direct port.",
             "alternatives": [
                 {
                     "name": "github.com/go-telegram/bot",
@@ -16,12 +18,16 @@
                 {
                     "name": "github.com/mymmrac/telego",
                     "url": "https://github.com/mymmrac/telego"
+                },
+                {
+                    "name": "github.com/pepperfm/laravel-telegraph-go",
+                    "url": "https://github.com/pepperfm/laravel-telegraph-go"
                 }
             ]
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
+            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram. telegram-laravel is a Laravel for Rust bot framework built on frankenstein; equivalent package, not a direct port.",
             "alternatives": [
                 {
                     "name": "teloxide",
@@ -37,7 +43,11 @@
                 },
                 {
                     "name": "laravel-telegraph",
-                    "url": "https://github.com/pepperfm/laravel-telegraph"
+                    "url": "https://github.com/pepperfm/laravel-telegraph-rust"
+                },
+                {
+                    "name": "telegram-laravel",
+                    "url": "https://github.com/DavePodosyan/telegram-laravel-rust"
                 }
             ]
         }

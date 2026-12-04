@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No input-sanitizing middleware yet. `bluemonday` can sanitize HTML input yourself.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/xssprotection",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/xssprotection",
+            "notes": "Middleware that cleans query, form and JSON input, with skip rules, replace or terminate on malicious input and a MaliciousInputFound event. File uploads are rejected instead of nulled.",
             "alternatives": [
                 {
                     "name": "github.com/microcosm-cc/bluemonday",

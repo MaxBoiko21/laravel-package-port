@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/openai/openai-go/v4` is a general-purpose library, not a Laravel package. OpenAI's official Go SDK; for agents across several providers, see laravel/ai.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/openai",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/openai",
+            "notes": "OpenAI API client with responses, chat, embeddings, images, audio, files, fine-tuning, batches, assistants, threads and vector stores, streaming, config and a fake with assertions.",
             "alternatives": [
                 {
                     "name": "github.com/openai/openai-go/v4",
@@ -16,8 +18,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `async-openai` is a general-purpose library, not a Laravel package. A full OpenAI API client; for agents across several providers, see laravel-ai.",
+            "status": "ported",
+            "name": "laravel-openai",
+            "url": "https://github.com/ozkanozcan/laravel-openai-rust",
+            "notes": "Full OpenAI API client with streaming and a test fake.",
             "alternatives": [
                 {
                     "name": "async-openai",

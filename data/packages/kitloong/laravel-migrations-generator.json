@@ -6,12 +6,16 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Useful when adopting an existing database, but not essential."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/migrationgen",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/migrationgen",
+            "notes": "`migrate:generate` for SQLite, PostgreSQL, MySQL and MariaDB: columns, indexes, foreign keys, views and procedures, with the PHP options. No SQL Server; migrations are forward-only."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Rust equivalent yet. Useful when adopting an existing database, but not essential."
+            "status": "ported",
+            "name": "laravel-migration-generator",
+            "url": "https://github.com/ozkanozcan/laravel-migration-generator-rust",
+            "notes": "Community port of `migrate:generate` for SQLite, PostgreSQL and MySQL/MariaDB, with the same options and filename patterns."
         }
     }
 }

@@ -21,6 +21,10 @@
                 {
                     "name": "laracards",
                     "url": "https://github.com/edulazaro/laracards-rust"
+                },
+                {
+                    "name": "laravel-rust-og-image",
+                    "url": "https://github.com/kitze/laravel-rust-og-image"
                 }
             ]
         }

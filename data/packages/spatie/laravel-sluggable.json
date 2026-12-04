@@ -7,13 +7,21 @@
     "ports": {
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
+            "name": "github.com/spatie/laravel-sluggable-go",
+            "url": "https://github.com/spatie/laravel-sluggable-go",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug"
+                }
+            ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-sluggable ports cviebrock/eloquent-sluggable, which also generates unique slugs on save, but not Spatie's `HasSlug`/`SlugOptions` API or translatable slugs.",
+            "status": "ported",
+            "name": "spatie-laravel-sluggable",
+            "url": "https://github.com/spatie/laravel-sluggable-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-sluggable",

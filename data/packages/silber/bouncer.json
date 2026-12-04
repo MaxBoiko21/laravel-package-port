@@ -24,8 +24,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. spatie-laravel-permission covers roles and permissions, but not Bouncer's model-level abilities, ownership or forbidden abilities.",
+            "status": "ported",
+            "name": "laravel-bouncer",
+            "url": "https://github.com/ozkanozcan/laravel-bouncer-rust",
+            "notes": "Fluent allow/forbid/assign API, model-scoped abilities, ownership, multi-tenancy scopes, caching and gate checks. Beta.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-permission",

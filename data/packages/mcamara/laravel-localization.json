@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Laravel for Go has no translator or locale routing built in. `go-i18n` handles translations in your own code.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/localization",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/localization",
+            "notes": "Locale URL prefixes with a hidden default locale, per-locale route registration, translated route segments, the redirect, session and cookie middlewares, language negotiation and selector helpers. No ViewPath middleware.",
             "alternatives": [
                 {
                     "name": "github.com/nicksnyder/go-i18n",
@@ -32,6 +34,10 @@
                 {
                     "name": "laravel-rust-locale-cookie",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-locale-cookie"
+                },
+                {
+                    "name": "laravel-rust-i18n",
+                    "url": "https://github.com/kitze/laravel-rust-i18n"
                 }
             ]
         }

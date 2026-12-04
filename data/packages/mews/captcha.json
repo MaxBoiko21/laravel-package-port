@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-captcha",
+            "url": "https://github.com/bowerbird-si/laravel-go-captcha",
+            "notes": "Unofficial direct port, work in progress with no release yet: session and keyed captchas, named profiles and validation rules, tested against mews/captcha's behaviour. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package.",
             "alternatives": [
                 {
                     "name": "github.com/mojocn/base64Captcha",
@@ -16,8 +18,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `captcha` is a general-purpose library, not a Laravel package. Generates image CAPTCHAs; keeping the answer in the session is up to you. For Turnstile or reCAPTCHA, see laravel-captcha.",
+            "status": "in-progress",
+            "name": "laravel-rust-captcha",
+            "url": "https://github.com/bowerbird-si/laravel-rust-captcha",
+            "notes": "Unofficial direct port, work in progress: image captchas from named profiles, tested against mews/captcha's behaviour. `captcha` is a general-purpose library, not a Laravel package. For Turnstile or reCAPTCHA, see laravel-captcha.",
             "alternatives": [
                 {
                     "name": "captcha",

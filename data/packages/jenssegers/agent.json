@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/ua-parser/uap-go` is a general-purpose library, not a Laravel package. The Go implementation of ua-parser, for browser, OS and device detection.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-agent-go",
+            "url": "https://github.com/orhan17/laravel-agent-go",
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
