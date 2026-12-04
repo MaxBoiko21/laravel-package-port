@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/AfterShip/email-verifier` is a general-purpose library, not a Laravel package. Its `IsDisposable` check keeps an updatable list of disposable domains; wrap it in a custom validation rule.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/disposableemail",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/disposableemail",
+            "notes": "The `indisposable` rule with a bundled domain list, cache, whitelist, subdomain and MX checks, and the `disposable:update` command.",
             "alternatives": [
                 {
                     "name": "github.com/AfterShip/email-verifier",
