@@ -10,8 +10,10 @@
             "notes": "Partly covered: `cache.Remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Partly covered: `cache::remember` can wrap any query, but nothing caches queries automatically or flushes them when models change."
+            "status": "ported",
+            "name": "laravel-query-cache",
+            "url": "https://github.com/ozkanozcan/laravel-query-cache-rust",
+            "notes": "cache_for, tags, prefixes and automatic flushing on model writes."
         }
     }
 }

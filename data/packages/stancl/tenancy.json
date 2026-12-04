@@ -41,6 +41,10 @@
                 {
                     "name": "laravel-tenanted",
                     "url": "https://github.com/cole-robertson/laravel-tenanted"
+                },
+                {
+                    "name": "laravel-tenants",
+                    "url": "https://github.com/mateffy/laravel-rust-tenants"
                 }
             ]
         }

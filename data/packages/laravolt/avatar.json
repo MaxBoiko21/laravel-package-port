@@ -10,8 +10,10 @@
             "notes": "No Go equivalent yet."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No maintained Rust equivalent. The `initials` crates haven't been updated since 2022."
+            "status": "ported",
+            "name": "laravel-initials-avatar",
+            "url": "https://github.com/ozkanozcan/laravel-initials-avatar-rust",
+            "notes": "PNG, SVG and Gravatar output with the same config keys and themes."
         }
     }
 }

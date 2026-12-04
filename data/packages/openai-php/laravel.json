@@ -16,8 +16,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `async-openai` is a general-purpose library, not a Laravel package. A full OpenAI API client; for agents across several providers, see laravel-ai.",
+            "status": "ported",
+            "name": "laravel-openai",
+            "url": "https://github.com/ozkanozcan/laravel-openai-rust",
+            "notes": "Full OpenAI API client with streaming and a test fake.",
             "alternatives": [
                 {
                     "name": "async-openai",
