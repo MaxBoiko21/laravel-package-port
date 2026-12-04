@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-webhook-server-go",
             "url": "https://github.com/spatie/laravel-webhook-server-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-webhook-server",
             "url": "https://github.com/spatie/laravel-webhook-server-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-webhook-server",

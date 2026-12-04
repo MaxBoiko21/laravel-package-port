@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/pquerna/otp` is a general-purpose library, not a Laravel package. Generates and checks TOTP codes and provisioning URLs.",
+            "status": "ported",
+            "name": "laravel-google2fa-go",
+            "url": "https://github.com/orhan17/laravel-google2fa-go",
             "alternatives": [
                 {
                     "name": "github.com/pquerna/otp",
@@ -16,12 +17,18 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-two-factor-rust covers TOTP secrets, verification, QR codes and recovery codes, but not google2fa-laravel's OTP middleware, OTP view or session keep-alive.",
+            "status": "ported",
+            "name": "laravel-google2fa",
+            "url": "https://github.com/ozkanozcan/laravel-google2fa-rust",
+            "notes": "TOTP/HOTP, QR codes and OTP middleware.",
             "alternatives": [
                 {
                     "name": "laravel-two-factor-rust",
                     "url": "https://github.com/mischasigtermans/laravel-two-factor-rust"
+                },
+                {
+                    "name": "laravel-two-factor",
+                    "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-two-factor"
                 }
             ]
         }

@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/pdf-to-text-go",
             "url": "https://github.com/spatie/pdf-to-text-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -20,7 +21,8 @@
         "rust": {
             "status": "ported",
             "name": "spatie-pdf-to-text",
-            "url": "https://github.com/spatie/pdf-to-text-rust"
+            "url": "https://github.com/spatie/pdf-to-text-rust",
+            "official": true
         }
     }
 }

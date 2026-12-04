@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "Laravel for Rust has no translator built in, and the community translators (laravel-lang, laravel-localization) read JSON files in `lang/`. None load translations from the database."
+            "notes": "No direct port yet. laravel-rust-translation-manager is a translator that layers database overrides on top of JSON lang files; equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-translation-manager",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-translation-manager"
+                }
+            ]
         }
     }
 }

@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No JWT guard yet. `golang-jwt/jwt` can sign and parse tokens inside a request guard (`auth.Via`).",
+            "status": "ported",
+            "name": "github.com/jakubhomoly/jwtauth",
+            "url": "https://github.com/jakubhomoly/jwtauth",
+            "notes": "Port of tymon/jwt-auth, which this package forks. 0.x.",
             "alternatives": [
                 {
                     "name": "github.com/golang-jwt/jwt",
@@ -19,7 +21,13 @@
             "status": "ported",
             "name": "laravel-jwt-auth",
             "url": "https://github.com/rivervo/laravel-jwt-auth",
-            "notes": "Port of tymon/jwt-auth, which this package forks."
+            "notes": "Port of tymon/jwt-auth, which this package forks.",
+            "alternatives": [
+                {
+                    "name": "jwt-laravel-rust",
+                    "url": "https://github.com/yusufalper/jwt-laravel-rust"
+                }
+            ]
         }
     }
 }

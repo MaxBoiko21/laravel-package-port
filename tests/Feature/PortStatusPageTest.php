@@ -21,6 +21,12 @@ test('the status page lists every package with a column per language', function 
         ->assertSee('https://github.com/acme/ports/edit/main/data/packages/acme/popular.json');
 });
 
+test('the status page tells official ports from community ports', function () {
+    $this->get(route('ports.index'))
+        ->assertOk()
+        ->assertSeeInOrder(['Ported', 'Official', 'popular-community', 'In progress', 'Community', 'popular-go-sdk', 'Official']);
+});
+
 test('the status page shows progress per language', function () {
     $this->get(route('ports.index'))
         ->assertOk()
@@ -37,7 +43,12 @@ test('the json endpoint exposes the full catalog', function () {
         ->assertJsonPath('packages.0.name', 'acme/popular')
         ->assertJsonPath('packages.0.downloads.monthly', 900)
         ->assertJsonPath('packages.0.ports.rust.status', 'ported')
+        ->assertJsonPath('packages.0.ports.rust.official', true)
         ->assertJsonPath('packages.0.ports.rust.alternatives.0.name', 'popular-community')
+        ->assertJsonPath('packages.0.ports.rust.alternatives.0.official', false)
+        ->assertJsonPath('packages.0.ports.go.official', false)
+        ->assertJsonPath('packages.0.ports.go.alternatives.0.official', true)
+        ->assertJsonPath('packages.1.ports.rust.official', false)
         ->assertJsonPath('packages.1.ports.go.status', 'needs-port');
 });
 

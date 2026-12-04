@@ -9,6 +9,7 @@
       "status": "ported",
       "name": "github.com/spatie/laravel-csp-go",
       "url": "https://github.com/spatie/laravel-csp-go",
+      "official": true,
       "notes": "Spatie's official Go port.",
       "alternatives": [
         {
@@ -25,10 +26,15 @@
       "status": "ported",
       "name": "spatie-laravel-csp",
       "url": "https://github.com/spatie/laravel-csp-rust",
+      "official": true,
       "alternatives": [
         {
           "name": "laravel-csp",
           "url": "https://github.com/rivervo/laravel-csp"
+        },
+        {
+          "name": "laravel-rust-security-headers",
+          "url": "https://github.com/jeffersongoncalves/laravel-rust-security-headers"
         }
       ]
     }

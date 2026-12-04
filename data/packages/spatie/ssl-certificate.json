@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/ssl-certificate-go",
             "url": "https://github.com/spatie/ssl-certificate-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-ssl-certificate",
-            "url": "https://github.com/spatie/ssl-certificate-rust"
+            "url": "https://github.com/spatie/ssl-certificate-rust",
+            "official": true
         }
     }
 }

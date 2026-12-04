@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/xuri/excelize/v2` is a general-purpose library, not a Laravel package. Reads and writes Excel files; Go's `encoding/csv` covers CSV.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-fast-excel-go",
+            "url": "https://github.com/orhan17/laravel-fast-excel-go",
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",

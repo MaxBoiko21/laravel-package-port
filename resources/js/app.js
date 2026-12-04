@@ -1,5 +1,15 @@
 const filters = document.querySelector('[data-filters]');
 
+// Rows open to show notes, alternatives and the edit link. Clicking anywhere on a row
+// toggles it, except on its links.
+document.querySelector('[data-rows]')?.addEventListener('click', (event) => {
+    const row = event.target.closest('[data-row]');
+    if (!row || event.target.closest('a') || getSelection().toString()) return;
+
+    const open = row.toggleAttribute('data-open');
+    row.querySelector('[data-toggle]').setAttribute('aria-expanded', open);
+});
+
 if (filters) {
     const tbody = document.querySelector('[data-rows]');
     const rows = [...tbody.querySelectorAll('[data-row]')];

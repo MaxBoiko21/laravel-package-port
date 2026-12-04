@@ -19,6 +19,7 @@
             "status": "ported",
             "name": "laravel-xss-protection",
             "url": "https://github.com/protonemedia/laravel-rust-xss-protection",
+            "official": true,
             "notes": "Beta."
         }
     }

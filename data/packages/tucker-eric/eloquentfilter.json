@@ -10,8 +10,10 @@
             "notes": "No Go equivalent yet. `r.QueryInto` reads filters into a struct, but applying them to queries is up to you."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. spatie-laravel-query-builder filters and sorts queries from allowlisted request parameters, but not with EloquentFilter's per-input `ModelFilter` classes or relation filters.",
+            "status": "ported",
+            "name": "laravel-model-filter",
+            "url": "https://github.com/ozkanozcan/laravel-model-filter-rust",
+            "notes": "Model filters, relation filters and a model:filter generator.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-query-builder",

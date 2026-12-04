@@ -15,6 +15,7 @@
             "status": "ported",
             "name": "flareapp-laravel",
             "url": "https://github.com/spatie/flare-client-rust",
+            "official": true,
             "notes": "Replaced by Spatie's Flare client for Laravel for Rust (errors, logs and traces)."
         }
     }

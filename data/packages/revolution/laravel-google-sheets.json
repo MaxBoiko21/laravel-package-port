@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `google.golang.org/api/sheets/v4` is a general-purpose library, not a Laravel package. Google's generated client for the Sheets v4 API.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-google-sheets-go",
+            "url": "https://github.com/orhan17/laravel-google-sheets-go",
             "alternatives": [
                 {
                     "name": "google.golang.org/api/sheets/v4",

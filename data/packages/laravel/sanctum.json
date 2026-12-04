@@ -6,13 +6,21 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: session auth works for SPAs, and the docs show a request guard that checks a hashed bearer token. There is no personal access token table with abilities."
+            "status": "in-progress",
+            "name": "github.com/orhan17/laravel-sanctum-go",
+            "url": "https://github.com/orhan17/laravel-sanctum-go",
+            "notes": "Work in progress: personal access tokens with abilities, expiration and pruning, next to the session auth Laravel for Go already has for SPAs."
         },
         "rust": {
             "status": "ported",
             "name": "laravel-sanctum",
-            "url": "https://github.com/rivervo/laravel-sanctum"
+            "url": "https://github.com/rivervo/laravel-sanctum",
+            "alternatives": [
+                {
+                    "name": "laravel-api-tokens",
+                    "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-api-tokens"
+                }
+            ]
         }
     }
 }

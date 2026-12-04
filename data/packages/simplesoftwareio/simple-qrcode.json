@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/yeqown/go-qrcode/v2` is a general-purpose library, not a Laravel package.",
+            "status": "ported",
+            "name": "github.com/bowerbird-si/laravel-go-qrcode",
+            "url": "https://github.com/bowerbird-si/laravel-go-qrcode",
+            "notes": "Community port (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers.",
             "alternatives": [
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
@@ -16,6 +18,10 @@
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/qrcode"
+                },
+                {
+                    "name": "github.com/Linkxtr/laravel-qrcode-go",
+                    "url": "https://github.com/Linkxtr/laravel-qrcode-go"
                 }
             ]
         },
@@ -23,7 +29,17 @@
             "status": "ported",
             "name": "laravel-qrcode",
             "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
-            "notes": "Equivalent package, not a direct port."
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "linkxtr-qrcode",
+                    "url": "https://github.com/Linkxtr/linkxtr-qrcode"
+                },
+                {
+                    "name": "laravel-rust-qrcode",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-qrcode"
+                }
+            ]
         }
     }
 }

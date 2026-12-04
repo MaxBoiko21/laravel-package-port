@@ -24,6 +24,18 @@
                 {
                     "name": "laravel-localization",
                     "url": "https://github.com/RanaMoizHaider/laravel-localization"
+                },
+                {
+                    "name": "laralocale",
+                    "url": "https://github.com/edulazaro/laralocale-rust"
+                },
+                {
+                    "name": "laravel-rust-locale-cookie",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-locale-cookie"
+                },
+                {
+                    "name": "laravel-rust-i18n",
+                    "url": "https://github.com/kitze/laravel-rust-i18n"
                 }
             ]
         }

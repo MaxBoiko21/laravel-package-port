@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-mailcoach-sdk-go",
             "url": "https://github.com/spatie/laravel-mailcoach-sdk-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-mailcoach-sdk",
-            "url": "https://github.com/spatie/laravel-mailcoach-sdk-rust"
+            "url": "https://github.com/spatie/laravel-mailcoach-sdk-rust",
+            "official": true
         }
     }
 }

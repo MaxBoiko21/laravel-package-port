@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/opening-hours-go",
             "url": "https://github.com/spatie/opening-hours-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-opening-hours",
-            "url": "https://github.com/spatie/opening-hours-rust"
+            "url": "https://github.com/spatie/opening-hours-rust",
+            "official": true
         }
     }
 }

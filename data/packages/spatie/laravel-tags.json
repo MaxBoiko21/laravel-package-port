@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-tags-go",
             "url": "https://github.com/spatie/laravel-tags-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-tags",
             "url": "https://github.com/spatie/laravel-tags-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-tags",

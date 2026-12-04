@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Prepares a fresh Amp orb to build and test this app: PHP 8.5 (matching CI), Composer, npm, .env, and SQLite.
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+step() { echo "==> $1 ($(date +%T))"; }
+
+php_version=8.5
+php_packages=(php$php_version-cli php$php_version-curl php$php_version-intl php$php_version-mbstring php$php_version-sqlite3 php$php_version-xml php$php_version-zip)
+
+missing=()
+for package in "${php_packages[@]}"; do
+  dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q 'install ok installed' || missing+=("$package")
+done
+
+if ((${#missing[@]})); then
+  step "Installing ${missing[*]}"
+  if [ ! -f /etc/apt/sources.list.d/sury-php.list ]; then
+    curl -fsSL --compressed -o /tmp/debsuryorg-archive-keyring.deb https://packages.sury.org/debsuryorg-archive-keyring.deb
+    sudo DEBIAN_FRONTEND=noninteractive dpkg -i /tmp/debsuryorg-archive-keyring.deb >/dev/null
+    rm -f /tmp/debsuryorg-archive-keyring.deb
+    echo "deb [signed-by=/usr/share/keyrings/debsuryorg-archive-keyring.gpg] https://packages.sury.org/php/ $(. /etc/os-release && echo "$VERSION_CODENAME") main" \
+      | sudo tee /etc/apt/sources.list.d/sury-php.list >/dev/null
+  fi
+  sudo apt-get update -qq
+  sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends "${missing[@]}" >/dev/null
+fi
+sudo update-alternatives --set php "/usr/bin/php$php_version" >/dev/null
+
+if ! command -v composer >/dev/null; then
+  step "Installing Composer"
+  sudo curl -fsSL --compressed -o /usr/local/bin/composer https://getcomposer.org/download/latest-stable/composer.phar
+  sudo chmod +x /usr/local/bin/composer
+fi
+
+step "Installing Composer dependencies"
+composer install --no-interaction --prefer-dist --no-progress
+
+step "Installing npm dependencies and building assets"
+npm ci --no-audit --no-fund --loglevel=error
+npm run build
+
+step "Preparing .env and database"
+[ -f .env ] || cp -- .env.example .env
+grep -q '^APP_KEY=.\+' .env || php artisan key:generate --no-interaction
+[ -f database/database.sqlite ] || touch database/database.sqlite
+php artisan migrate --force --no-interaction
+
+step "Done"

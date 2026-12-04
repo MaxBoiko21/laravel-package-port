@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/emersion/go-imap/v2` is a general-purpose library, not a Laravel package. An IMAP client library.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-imap-go",
+            "url": "https://github.com/orhan17/laravel-imap-go",
             "alternatives": [
                 {
                     "name": "github.com/emersion/go-imap/v2",

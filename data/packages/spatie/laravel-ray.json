@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/ray-go",
             "url": "https://github.com/spatie/ray-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-ray",
             "url": "https://github.com/spatie/ray-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "ray-rust",

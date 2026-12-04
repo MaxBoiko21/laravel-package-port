@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/getsentry/sentry-go",
             "url": "https://github.com/getsentry/sentry-go",
+            "official": true,
             "notes": "Sentry's official Go SDK. Laravel for Go's logging docs show how to add its `slog` handler so errors reach Sentry, and traces can go to Sentry over OTLP."
         },
         "rust": {
             "status": "ported",
             "name": "sentry",
             "url": "https://github.com/getsentry/sentry-rust",
+            "official": true,
             "notes": "Sentry's official Rust SDK. Laravel for Rust's logging docs show how to add its `tracing` layer so every server failure reaches Sentry."
         }
     }

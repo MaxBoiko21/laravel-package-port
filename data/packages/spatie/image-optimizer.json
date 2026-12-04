@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/image-optimizer-go",
             "url": "https://github.com/spatie/image-optimizer-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-image-optimizer",
-            "url": "https://github.com/spatie/image-optimizer-rust"
+            "url": "https://github.com/spatie/image-optimizer-rust",
+            "official": true
         }
     }
 }

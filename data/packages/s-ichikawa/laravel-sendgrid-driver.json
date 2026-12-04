@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
                     "url": "https://github.com/sendgrid/sendgrid-go"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-sendgrid",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-sendgrid"
                 }
             ]
         },
@@ -21,7 +25,13 @@
             "status": "ported",
             "name": "laravel-sendgrid",
             "url": "https://github.com/ozkanozcan/laravel-sendgrid-rust",
-            "notes": "Equivalent package, not a direct port."
+            "notes": "Equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-sendgrid",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-sendgrid"
+                }
+            ]
         }
     }
 }

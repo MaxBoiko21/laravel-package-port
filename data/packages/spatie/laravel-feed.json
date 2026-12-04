@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-feed-go",
             "url": "https://github.com/spatie/laravel-feed-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-feed",
-            "url": "https://github.com/spatie/laravel-feed-rust"
+            "url": "https://github.com/spatie/laravel-feed-rust",
+            "official": true
         }
     }
 }

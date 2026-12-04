@@ -9,12 +9,20 @@
             "status": "ported",
             "name": "github.com/barryvdh/go-laravel-debugbar",
             "url": "https://github.com/barryvdh/go-laravel-debugbar",
-            "notes": "By the original author, using the same PHP Debug Bar frontend."
+            "official": true,
+            "notes": "By the original author, using the same PHP Debug Bar frontend.",
+            "alternatives": [
+                {
+                    "name": "github.com/pjadanowski/laravel-go-debugbar",
+                    "url": "https://github.com/pjadanowski/laravel-go-debugbar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
             "name": "laravel-debugbar",
             "url": "https://github.com/barryvdh/rust-laravel-debugbar",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-rust-debugbar",

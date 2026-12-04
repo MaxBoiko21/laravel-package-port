@@ -6,12 +6,15 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "The query builder has `WhereDate`/`WhereMonth` and `GroupBy`, but nothing fills in empty periods or builds trend series for you."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-trend-go",
+            "url": "https://github.com/orhan17/laravel-trend-go"
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "The query builder can group by `col(\"created_at\").date()` and extract `year`/`month`/`day`, but nothing fills in empty periods or builds trend series for you."
+            "status": "ported",
+            "name": "laravel-trend",
+            "url": "https://github.com/ozkanozcan/laravel-trend-rust",
+            "notes": "Community port with the same API, aggregates and period labels, filling empty periods with 0."
         }
     }
 }

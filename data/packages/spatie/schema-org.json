@@ -9,12 +9,14 @@
             "status": "ported",
             "name": "github.com/spatie/schema-org-go",
             "url": "https://github.com/spatie/schema-org-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-schema-org",
             "url": "https://github.com/spatie/schema-org-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "json-ld-for-laravel-rust",

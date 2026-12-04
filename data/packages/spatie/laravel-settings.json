@@ -12,7 +12,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-settings",
-            "url": "https://github.com/rivervo/laravel-settings"
+            "url": "https://github.com/rivervo/laravel-settings",
+            "alternatives": [
+                {
+                    "name": "key-value-for-laravel-rust",
+                    "url": "https://github.com/swissrust/key-value-for-laravel-rust"
+                }
+            ]
         }
     }
 }

@@ -9,16 +9,22 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-sitemap-go",
             "url": "https://github.com/spatie/laravel-sitemap-go",
+            "official": true,
             "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-sitemap",
             "url": "https://github.com/spatie/laravel-sitemap-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-sitemap",
                     "url": "https://github.com/rivervo/laravel-sitemap"
+                },
+                {
+                    "name": "laravel-rust-sitemaps",
+                    "url": "https://github.com/kitze/laravel-rust-sitemaps"
                 }
             ]
         }

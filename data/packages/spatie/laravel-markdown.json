@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-markdown-go",
             "url": "https://github.com/spatie/laravel-markdown-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -20,7 +21,14 @@
         "rust": {
             "status": "ported",
             "name": "spatie-laravel-markdown",
-            "url": "https://github.com/spatie/laravel-markdown-rust"
+            "url": "https://github.com/spatie/laravel-markdown-rust",
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "laravel-rust-markdown",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-markdown"
+                }
+            ]
         }
     }
 }

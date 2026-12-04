@@ -8,12 +8,14 @@
         "go": {
             "status": "ported",
             "name": "github.com/tighten/ziggy-go",
-            "url": "https://github.com/tighten/ziggy-go"
+            "url": "https://github.com/tighten/ziggy-go",
+            "official": true
         },
         "rust": {
             "status": "ported",
             "name": "tighten-ziggy",
             "url": "https://github.com/tighten/ziggy-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-rust-ziggy",

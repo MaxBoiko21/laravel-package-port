@@ -149,8 +149,12 @@ class PortCatalog
                 $fail("The {$languageKey} port needs a \"status\" of: {$allowed}.");
             }
 
-            if ($status->requiresUrl() && ! filter_var($port['url'] ?? null, FILTER_VALIDATE_URL)) {
+            if ($status->isPort() && ! filter_var($port['url'] ?? null, FILTER_VALIDATE_URL)) {
                 $fail("The {$languageKey} port is [{$status->value}], so it needs a valid \"url\".");
+            }
+
+            if (! is_bool($port['official'] ?? false)) {
+                $fail("The {$languageKey} port's \"official\" must be true or false.");
             }
 
             $alternatives = $port['alternatives'] ?? [];
@@ -163,6 +167,10 @@ class PortCatalog
                 if (! is_array($alternative) || ! is_string($alternative['name'] ?? null) || ! filter_var($alternative['url'] ?? null, FILTER_VALIDATE_URL)) {
                     $fail("The {$languageKey} port's alternative #{$index} needs a \"name\" and a valid \"url\".");
                 }
+
+                if (! is_bool($alternative['official'] ?? false)) {
+                    $fail("The {$languageKey} port's alternative #{$index} \"official\" must be true or false.");
+                }
             }
 
             $ports[$languageKey] = new Port(
@@ -171,9 +179,14 @@ class PortCatalog
                 url: $port['url'] ?? null,
                 notes: $port['notes'] ?? null,
                 alternatives: array_map(
-                    fn (array $alternative): array => ['name' => $alternative['name'], 'url' => $alternative['url']],
+                    fn (array $alternative): array => [
+                        'name' => $alternative['name'],
+                        'url' => $alternative['url'],
+                        'official' => $alternative['official'] ?? false,
+                    ],
                     $alternatives,
                 ),
+                official: $port['official'] ?? false,
             );
         }
 

@@ -6,8 +6,9 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Named string types with constants cover the states themselves, but not transitions."
+            "status": "ported",
+            "name": "laravel-model-states-go",
+            "url": "https://github.com/orhan17/laravel-model-states-go"
         },
         "rust": {
             "status": "ported",

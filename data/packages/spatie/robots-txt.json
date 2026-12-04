@@ -9,6 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/robots-txt-go",
             "url": "https://github.com/spatie/robots-txt-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
@@ -20,7 +21,8 @@
         "rust": {
             "status": "ported",
             "name": "spatie-robots-txt",
-            "url": "https://github.com/spatie/robots-txt-rust"
+            "url": "https://github.com/spatie/robots-txt-rust",
+            "official": true
         }
     }
 }

@@ -16,8 +16,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `mollie-rs` is a general-purpose library, not a Laravel package. A community SDK for the payments API; it doesn't include the Mollie Connect social login provider.",
+            "status": "ported",
+            "name": "laravel-mollie",
+            "url": "https://github.com/ozkanozcan/laravel-mollie-rust",
+            "notes": "Ports both the Laravel layer and the Mollie API client: payments, refunds, customers, mandates, subscriptions, orders, settlements, signed webhooks and Mollie Connect OAuth. Beta.",
             "alternatives": [
                 {
                     "name": "mollie-rs",

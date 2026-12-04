@@ -1,5 +1,6 @@
 <?php
 
+use App\Catalog\Port;
 use App\Catalog\PortCatalog;
 use App\Enums\PortStatus;
 use App\Exceptions\Catalog\InvalidCatalogData;
@@ -48,6 +49,33 @@ test('languages missing from a package default to needing a port', function () {
         ->and($quiet->portFor($go)->status)->toBe(PortStatus::NeedsPort);
 });
 
+test('ports and alternatives are community unless marked official', function () {
+    $catalog = fixtureCatalog();
+    [$rust, $go] = $catalog->languages()->all();
+    $popular = $catalog->packages()->firstWhere('name', 'acme/popular');
+
+    expect($popular->portFor($rust)->official)->toBeTrue()
+        ->and($popular->portFor($rust)->label())->toBe('Ported · Official')
+        ->and($popular->portFor($rust)->alternatives[0]['official'])->toBeFalse()
+        ->and($popular->portFor($go)->official)->toBeFalse()
+        ->and($popular->portFor($go)->label())->toBe('In progress · Community')
+        ->and($popular->portFor($go)->alternatives[0]['official'])->toBeTrue();
+});
+
+test('only ports say who made them', function () {
+    $quiet = fixtureCatalog()->packages()->firstWhere('name', 'acme/quiet');
+    [$rust, $go] = fixtureCatalog()->languages()->all();
+
+    expect($quiet->portFor($rust)->label())->toBe('Built in')
+        ->and($quiet->portFor($go)->label())->toBe('Needs port');
+});
+
+test('go module paths are shown without their github.com owner', function () {
+    expect(new Port(PortStatus::Ported, name: 'github.com/spatie/laravel-tags-go')->shortName())->toBe('laravel-tags-go')
+        ->and(new Port(PortStatus::Ported, name: 'github.com/ozkanozcan/ozsuite-go/laravelgo/slug')->shortName())->toBe('ozsuite-go/laravelgo/slug')
+        ->and(new Port(PortStatus::Ported, name: 'spatie/laravel-tags')->shortName())->toBe('spatie/laravel-tags');
+});
+
 test('summaries count each status per language', function () {
     [$rust, $go] = fixtureCatalog()->summaries()->all();
 
@@ -86,6 +114,16 @@ test('it rejects invalid package files with a helpful message', function (string
         'acme/new.json',
         ['name' => 'acme/new', 'description' => '', 'repository' => 'https://x.test', 'ports' => ['go' => ['status' => 'ported', 'url' => 'https://x.test', 'alternatives' => [['name' => 'other']]]]],
         'alternative #0 needs a "name" and a valid "url"',
+    ],
+    'official is not a boolean' => [
+        'acme/new.json',
+        ['name' => 'acme/new', 'description' => '', 'repository' => 'https://x.test', 'ports' => ['go' => ['status' => 'ported', 'url' => 'https://x.test', 'official' => 'yes']]],
+        'The go port\'s "official" must be true or false',
+    ],
+    'alternative official is not a boolean' => [
+        'acme/new.json',
+        ['name' => 'acme/new', 'description' => '', 'repository' => 'https://x.test', 'ports' => ['go' => ['status' => 'ported', 'url' => 'https://x.test', 'alternatives' => [['name' => 'other', 'url' => 'https://y.test', 'official' => 1]]]]],
+        'alternative #0 "official" must be true or false',
     ],
     'missing description' => [
         'acme/new.json',

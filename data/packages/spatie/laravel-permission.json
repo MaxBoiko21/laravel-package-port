@@ -9,11 +9,20 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-permission-go",
             "url": "https://github.com/spatie/laravel-permission-go",
+            "official": true,
             "notes": "Spatie's official Go port.",
             "alternatives": [
                 {
                     "name": "github.com/casbin/casbin/v3",
                     "url": "https://github.com/apache/casbin"
+                },
+                {
+                    "name": "github.com/Vitorpignataro/laravel-go-permission",
+                    "url": "https://github.com/Vitorpignataro/laravel-go-permission"
+                },
+                {
+                    "name": "github.com/amdad121/custodian-laravel-go",
+                    "url": "https://github.com/amdad121/custodian-laravel-go"
                 }
             ]
         },
@@ -21,10 +30,23 @@
             "status": "ported",
             "name": "spatie-laravel-permission",
             "url": "https://github.com/spatie/laravel-permission-rust",
+            "official": true,
             "alternatives": [
                 {
                     "name": "laravel-permission",
                     "url": "https://github.com/rivervo/laravel-permission"
+                },
+                {
+                    "name": "laravel-permission-role-rust",
+                    "url": "https://github.com/seragasantri/laravel-permission-role-rust"
+                },
+                {
+                    "name": "permission-for-laravel-rust",
+                    "url": "https://github.com/swissrust/permission-for-laravel-rust"
+                },
+                {
+                    "name": "custodian-laravel",
+                    "url": "https://github.com/amdad121/custodian-laravel-rust"
                 }
             ]
         }

@@ -44,6 +44,11 @@
                     "type": "string",
                     "format": "uri"
                 },
+                "official": {
+                    "description": "true when the package's original author made this port. Leave it out for community ports.",
+                    "type": "boolean",
+                    "default": false
+                },
                 "notes": { "type": "string" },
                 "alternatives": {
                     "description": "Other ports of the same package, listed under the main one",
@@ -54,7 +59,12 @@
                         "additionalProperties": false,
                         "properties": {
                             "name": { "type": "string" },
-                            "url": { "type": "string", "format": "uri" }
+                            "url": { "type": "string", "format": "uri" },
+                            "official": {
+                                "description": "true when the package's original author made this port. Leave it out for community ports.",
+                                "type": "boolean",
+                                "default": false
+                            }
                         }
                     }
                 }

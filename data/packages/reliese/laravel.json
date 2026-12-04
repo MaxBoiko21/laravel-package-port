@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No generator yet for `#[model]` structs from an existing database. Nice-to-have."
+            "notes": "No direct port yet. laravel-models-generator ports a different package (giacomomasseron/laravel-models-generator) but generates `#[model]` structs with relationships and factories from an existing database.",
+            "alternatives": [
+                {
+                    "name": "laravel-models-generator",
+                    "url": "https://github.com/giacomomasseron/laravel-rust-models-generator"
+                }
+            ]
         }
     }
 }
