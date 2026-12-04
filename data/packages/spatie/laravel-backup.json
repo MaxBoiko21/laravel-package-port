@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-backup-go",
             "url": "https://github.com/spatie/laravel-backup-go",
-            "official": true,
+            "official": true
         },
         "rust": {
             "status": "ported",
