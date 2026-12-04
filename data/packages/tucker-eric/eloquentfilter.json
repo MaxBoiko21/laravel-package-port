@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. `r.QueryInto` reads filters into a struct, but applying them to queries is up to you."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/modelfilter",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/modelfilter",
+            "notes": "Filter types that map input keys to methods, relation filters through WhereHas, blacklist, id suffix dropping, filtered pagination and the model:filter generator."
         },
         "rust": {
             "status": "ported",
