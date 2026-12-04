@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Nice-to-have for turning existing data into seeders."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/seedgen",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/seedgen",
+            "notes": "The `iseed` command with iSeed's options, writing Laravel for Go seeders from table rows and registering them in `seeders.go`."
         },
         "rust": {
             "status": "ported",
