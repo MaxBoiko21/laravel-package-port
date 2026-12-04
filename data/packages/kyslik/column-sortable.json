@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. `OrderBy` takes a column, but allowlisting `?sort=` and building sortable headers is up to you."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/columnsortable",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/columnsortable",
+            "notes": "Sortable queries with allowlisted columns, relation columns, aliases, default sort, and sortable link template functions with configurable icons."
         },
         "rust": {
             "status": "ported",
