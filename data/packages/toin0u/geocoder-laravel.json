@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/codingsince1985/geo-golang` is a general-purpose library, not a Laravel package. Geocoding and reverse geocoding across many providers.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/geocoder",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/geocoder",
+            "notes": "Geocode and reverse with chained providers (Google Maps, Nominatim, Mapbox, OpenCage, HERE, Bing, GeoPlugin), cache, limit, locale and GeoJSON, WKT, WKB, GPX and KML dumpers.",
             "alternatives": [
                 {
                     "name": "github.com/codingsince1985/geo-golang",
