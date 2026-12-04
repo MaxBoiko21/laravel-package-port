@@ -25,7 +25,7 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram.",
+            "notes": "No Laravel port yet. `teloxide` is a general-purpose library, not a Laravel package. For sending Telegram notifications only, see laravel-telegram. telegram-laravel is a Laravel for Rust bot framework built on frankenstein; equivalent package, not a direct port.",
             "alternatives": [
                 {
                     "name": "teloxide",
@@ -42,6 +42,10 @@
                 {
                     "name": "laravel-telegraph",
                     "url": "https://github.com/pepperfm/laravel-telegraph-rust"
+                },
+                {
+                    "name": "telegram-laravel",
+                    "url": "https://github.com/DavePodosyan/telegram-laravel-rust"
                 }
             ]
         }
