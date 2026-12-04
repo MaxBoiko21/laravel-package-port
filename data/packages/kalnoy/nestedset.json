@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Trees can be stored with a parent ID and queried with raw SQL, but nothing manages nested-set columns."
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/nestedset",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/nestedset",
+            "notes": "Nested set columns with migration helpers, insert and move operations, ancestor, descendant and sibling queries, depth, tree building, scoping, and check and fix commands. No soft-delete handling or custom column names."
         },
         "rust": {
             "status": "ported",
